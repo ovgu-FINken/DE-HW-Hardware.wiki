@@ -8,6 +8,6 @@ FINken Robot is the newest generation of  flying copters which has the following
 * Illuminating Sensor 
 ## Design ##
 There are three main steps involved in Developing the Hardware for FINken Robot.
-1)Schematic Design using KIcad
-2)BoardLayout Design
-3)Soldering and Testing of the Hardware
+* )Schematic Design using KIcad
+* 2)BoardLayout Design
+* 3)Soldering and Testing of the Hardware
