@@ -2,7 +2,7 @@
 FINken Robot is the newest generation of  flying copters which has the following specifications.
 * Optical flow sensor with sonar ranging towards ground 
 * Sonar ranging sensors
-* PaparazziUAV board (Lia 1.1)
+* PaparazziUAV board 
 * Bluetooth Low Energy communication module
 * RGB LEDs
 * Illuminating Sensor 
