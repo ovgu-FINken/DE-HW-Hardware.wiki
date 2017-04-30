@@ -20,7 +20,7 @@ The STM32F446RET6 devices operates in the –40 to +105 °C temperature range fr
 
 | Sl.No.       | Part Number           | Qty  | Schematic Reference        | Description          | Use  |
 | -------------|-----------------------| -----| ---------------------------|----------------------| -----|
-| 1     | STM32F446RET6      |   1 | U1 |The STM32F446RET6 device is based on the high-performance ARM Cortex-M4 32-bit RISC core operating at a frequency of up to 180 MHz. It has three 12-bit ADCs, two DACs, a low-power RTC, twelve general-purpose 16-bit timers including two PWM timers for motor control and two general-purpose 32-bit timers. It supports many advanced communication interfaces such as I2C, I2S, SPI, USART, UART, CAN etc.   |Due to more interfaces, we decided to choose this microcontroller.|  
+| 1     | STM32F446RET6       |   1 | U1 |The STM32F446RET6 device is based on the high-performance ARM Cortex-M4 32-bit RISC core operating at a frequency of up to 180 MHz. It has three 12-bit ADCs, two DACs, a low-power RTC, twelve general-purpose 16-bit timers including two PWM timers for motor control and two general-purpose 32-bit timers. It supports many advanced communication interfaces such as I2C, I2S, SPI, USART, UART, CAN etc.   |Due to more interfaces, we decided to choose this microcontroller.|  
 | 2      | TPSA475K016R2000    |   2 | C6,C11      | TPSA475K016R2000 is a polarised capacitor having the value of 4.7uF. It has Low ESR series of robust Mn02 solid electrolyte capacitors.  CV range: 0.15-1500μF / 2.5-50V.      | Especially, this capacitor has Low ESR values.      |   
 | 3      | 53261-0371      |   1 | P7    | 53261-0371 is a 3 pin Pico blade.     | The plug-in is fixed i.e. mechanically secured and it cannot be reversed. In order to avoid damage to the components, this picoblade is used.      | 
 | 4     | FTSH-105-01-L-DV      |   1 |  P9   | JTAG is used to provide access to the programming functions.      |  It is a programmer’s interface.     | 
@@ -35,6 +35,38 @@ The STM32F446RET6 devices operates in the –40 to +105 °C temperature range fr
 | 13    |   CC0603KRX7R9BB104   |   12 |C1,C2,C3,C4,C5,C7,C8,C9,C10,C12,C13,C14    |CC0603KRX7R9BB104 is a 100nF surface mount general purpose ceramic multilayer capacitor. Dielectric X7R series chip capacitors with lead free terminations. This capacitor tolerates voltage from 6.3v to 50v. It has a capacitance range of 100 pF to 22 µF and a capacitance tolerance of ±5%, ±10%, ±20%. RoHS compliant and Halogen free.       | It has high capacitance value.      | 
 | 14     |     PPTC041LGBN-RC     | 4   |   P1,P2,P3,P8  | PPTC041LGBN-RC Conn 1*4 are female right angle headers having 3 Amps current rating. This connectors having pin pitch 2.5 mm. Available in straight, right angle and SMT. Uses insulator material: PBT and Nylon.      |  These connectors are used for UART and I2C.     | 
 | 15      |   PPTC031LGBN-RC    | 4   |  P4,P5,P6,P7   | PPTC031LGBN-RC Conn 1*3 are female right angle headers with 2.54mm spacing and having 3 Amps current rating. RoHS compliant.      | These connectors are used for ADC, RGB and power.      | 
+
+References:
+
+[1] STM32F446RET6 -
+http://www.mouser.com/ds/2/389/stm32f446mc-956216.pdf
+
+[2] TPSA475K016R2000 -
+http://datasheet.octopart.com/TPSA475K016R2000-AVX-datasheet-65568172.pdf
+
+[3] B3S-1000P -
+http://datasheet.octopart.com/B3S-1000P-Omron-datasheet-10854676.pdf
+
+[4] WS2812 -
+http://datasheet.octopart.com/ADA1655-Adafruit-Industries-datasheet-32028139.pdf
+
+[5] 598-8120-107F -
+http://datasheet.octopart.com/598-8120-107F-Dialight-datasheet-547183.pdf
+
+[6] 598-8170-107F -
+http://datasheet.octopart.com/5988170107F-Dialight-datasheet-8392194.pdf
+
+[7] RC0603FR-0768R1L -
+http://datasheet.octopart.com/RC0603FR-0768R1L-Yageo-datasheet-118562.pdf
+
+[8] RC0603FR-07150RL -
+http://datasheet.octopart.com/RC0603FR-07150RL-Yageo-datasheet-8328172.pdf
+
+[9] PPTC041LGBN-RC -
+http://datasheet.octopart.com/PPTC041LGBN-RC-Sullins-datasheet-41308905.pdf
+
+[10] PPTC031LGBN-RC -
+http://datasheet.octopart.com/PPTC031LGBN-RC-Sullins-datasheet-11567.pdf
 
 
 
