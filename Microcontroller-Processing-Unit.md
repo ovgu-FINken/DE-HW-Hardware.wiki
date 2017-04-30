@@ -19,11 +19,11 @@ The STM32F446RET6 devices operates in the –40 to +105 °C temperature range fr
 ## List of Components ##
 
 
-| Tables        | Are           | Cool  |
+| Sl.No.        | Part Number          | Qty |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| 1     | STM32F446RET6 | 1|
+| 2     | TPSA475K016R2000     |   2 |
+| 3 | 53261-0371     |    1|
 
 
 ## Design ##
