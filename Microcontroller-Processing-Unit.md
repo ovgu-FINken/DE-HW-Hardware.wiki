@@ -17,4 +17,21 @@ They also feature standard and advanced communication interfaces.
 The STM32F446RET6 devices operates in the –40 to +105 °C temperature range from a 1.7 to 3.6 V power supply.The devices offer devices in 6 packages ranging from 64 pins to 144 pins. The set of included peripherals changes with the device chosen.
 
 ## List of Components ##
+{| class="wikitable"
+|-
+! Sl.no.
+! Part Number
+! Qty
+! Schematic Reference
+! Description
+! Usage
+|-
+| row 1, cell 1
+| row 1, cell 2
+| row 1, cell 3
+|-
+| row 2, cell 1
+| row 2, cell 2
+| row 2, cell 3
+|}
 ## Design ##
