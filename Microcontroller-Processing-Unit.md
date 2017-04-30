@@ -20,12 +20,10 @@ The STM32F446RET6 devices operates in the –40 to +105 °C temperature range fr
 
 {| class="wikitable"
 |-
-! Sl.no.
+! Sl.No.
 ! Part Number
 ! Qty
-! Schematic Reference
-! Description
-! Usage
+
 |-
 | row 1, cell 1
 | row 1, cell 2
