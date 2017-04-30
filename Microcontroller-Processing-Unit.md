@@ -17,11 +17,10 @@ They also feature standard and advanced communication interfaces:-
 The STM32F446RET6 devices operates in the –40 to +105 °C temperature range from a 1.7 to 3.6 V power supply.The devices offer devices in 6 packages ranging from 64 pins to 144 pins. The set of included peripherals changes with the device chosen.
 
 ## List of Components ##
-
-| Sl.No.       | Part Number           | Qty  | Schematic Reference        | Description          | Use  |
-| -------------|-----------------------| -----| ---------------------------|----------------------| -----|
+|Sl.No.|Part Number|Qty|Schematic Reference|Description|Use|
+|-----|------|----|-------|----------------|------------|
 | 1     | STM32F446RET6       |   1 | U1 |The STM32F446RET6 device is based on the high-performance ARM Cortex-M4 32-bit RISC core operating at a frequency of up to 180 MHz. It has three 12-bit ADCs, two DACs, a low-power RTC, twelve general-purpose 16-bit timers including two PWM timers for motor control and two general-purpose 32-bit timers. It supports many advanced communication interfaces such as I2C, I2S, SPI, USART, UART, CAN etc.   |Due to more interfaces, we decided to choose this microcontroller.|  
-| 2      | TPSA475K016R2000    |   2 | C6,C11      | TPSA475K016R2000 is a polarised capacitor having the value of 4.7uF. It has Low ESR series of robust Mn02 solid electrolyte capacitors.  CV range: 0.15-1500μF / 2.5-50V.      | Especially, this capacitor has Low ESR values.      |   
+| 2      | TPSA475K016R2000    |   2 | C6,C11| TPSA475K016R2000 is a polarised capacitor having the value of 4.7uF. It has Low ESR series of robust Mn02 solid electrolyte capacitors.  CV range: 0.15-1500μF / 2.5-50V.      | Especially, this capacitor has Low ESR values.      |   
 | 3      | 53261-0371      |   1 | P7    | 53261-0371 is a 3 pin Pico blade.     | The plug-in is fixed i.e. mechanically secured and it cannot be reversed. In order to avoid damage to the components, this picoblade is used.      | 
 | 4     | FTSH-105-01-L-DV      |   1 |  P9   | JTAG is used to provide access to the programming functions.      |  It is a programmer’s interface.     | 
 | 5      | B3S-1000P      |   2 |  SW1,SW2   |  B3S-1000P is a Surface Mount Tactile Switch for High Density Packaging. It has Surface-mounting terminals for high-density mounting and ground terminal is available to protect against static electricity.    | These switch buttons are pressed according to the program and are used to interact with the board.      | 
