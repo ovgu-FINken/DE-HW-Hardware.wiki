@@ -18,7 +18,7 @@ There are three main steps involved in developing the PCB Hardware for FINken Ro
 * Telemetry
 
 ## Microcontroller Processing unit :- ##
-This PCB is a major part of our Project and the design includes many electronic components like microcontroller, Polarised capacitors, Jtag, switch buttons, RGB LED, 3.3v and 5v LED, different type of resistors, Ceramic capacitors and female header connectors.
+This PCB is a major part of our Project and the design includes many electronic components like microcontroller, Polarised and Un Polarised capacitors, JTAG, switch buttons, RGB LED, 3.3v and 5v LED, different type of resistors, Ceramic capacitors and female header connectors.
 ## Power Distribution Board :- ##
 Power Distribution Board is very important because it provides the required power for motors and to other PCBs i.e. microcontroller processing unit and telemetry. In this board 3.3v and 5v of 1 Amp voltage regulators are used with respective connectors. 
 ## Telemetry :- ##
