@@ -1,6 +1,5 @@
 ## Overview ##
-The STM32f44RET6 devices are based on the high-Performance ARM®Cortex®-M4 32-BIT RISC core operating at a frequency of up to 180MHz. The Cortex-M4 core features a Floating point unit (FPU)single precision which supports all ARM®single precision data processing instructions and data types.It also implements a full set of DSP instructions and a memory protection unit (MPU)which enhances application security.The STM32F446RET6 devices incorporate high-speed embedded memories up to 4 Kbytes of backup SRAM and an extensive range of enhanced I/Os and peripherals connected to two APB buses, two AHB buses and a 32-bit multi-AHB bus matrix.All devices offer three 12-bit ADCs,two DACs,a low-power RTC,twelve general-purpose 16-bit timers including two PWM timers for motor control and two general-purpose 32-bit timers.
-They also feature standard and advanced communication interfaces:- 
+The Microcontroller Processing Unit is the main board in which micro controller along with electrical components are placed.The STM32f44RET6 Micro controller is the main functional unit combined with appropriate Capacitors and Resistors and some important components.
 1) Four I2Cs
 2) Four SPIs,
 3) Three I2Ss full simplex. 
