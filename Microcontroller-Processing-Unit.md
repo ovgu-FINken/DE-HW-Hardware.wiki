@@ -45,6 +45,15 @@ The List of STM32F446RET6 Pins used are the following
 1. SWD
 1. VDD
 
+I2C: 
+Two I2C bus interfaces are used that can opearte in multimaster and slave modes.These support the standard(up to 100KHz ) and fast (up to 400 KHz)modes.
+I2C1: It is used for Sonar sensor 
+Gnd (ground) is the reference potential
+5V supplies power to the sensor.
+SCL is the clock line, synchronizing the transaction between the two units.
+SDA is the data line, which is the line carrying the data exchanged between the two units.
+Along the Path line Resistors of Capacity 5k
+
 ## List of Components ##
 |S.No.|Part Number|Qty|Schematic Reference|Description|Use|
 |-----|------|----|-------|----------------|------------|
