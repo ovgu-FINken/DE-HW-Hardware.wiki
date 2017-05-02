@@ -71,3 +71,6 @@ http://datasheet.octopart.com/PPTC031LGBN-RC-Sullins-datasheet-11567.pdf
 
 
 ## Design ##
+
+![Schematic of Micro-Controller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Microcontroller%20Processing%20board-page-001.jpg)
+
