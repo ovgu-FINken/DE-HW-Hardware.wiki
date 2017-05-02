@@ -1,6 +1,7 @@
 
-**Home**
-* [Hardware Development for Finken Robot](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Hardware-Development-for-FINKEN-Robot)
+**Hardware Development**   
+
+[Hardware Development for Finken Robot](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Hardware-Development-for-FINKEN-Robot)
    
 **Development Phases**
 * [Micro-controller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Microcontroller-Processing-Unit)
