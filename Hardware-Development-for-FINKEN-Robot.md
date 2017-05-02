@@ -8,16 +8,14 @@ FINken Robot is the newest generation of  flying copters which has the following
 * RGB LEDs
 * Illuminating Sensor 
 ## Design ##
-PCB design :- A PCB is a thin board made of fiber glass, composite epoxy or other laminate material. Conductive paths are etched or printed on to board connecting different components on the board such as transistors, resistors and other integrated circuits. It works on the copper films/assembly/circuit that are placed inside of it to provide a pathway for the flow of current. A PCB can hold various electronic components that may be soldered without using visible wires, which facilitates its use.
-      
-PCB's are found in nearly every electronic and computing device, including motherboards, network cards and graphics cards to internal circuitry found in hard/CD-ROM drives.
-
-There are three main steps involved in developing the PCB Hardware for FINken Robot. They are :- 
-* Microcontroller Processing unit
+PCB design :A printed circuit board (PCB) mechanically supports and electrically connects electronic components using conductive tracks, pads and other features etched from copper sheets laminated onto a non-conductive substrate. A PCB is a thin board made of fiber glass, composite epoxy or other laminate material. Conductive paths are etched or printed on to board connecting different components on the board such as transistors, resistors and other integrated circuits. It works on the copper films/assembly/circuit that are placed inside of it to provide a pathway for the flow of current. A PCB can hold various electronic components that may be soldered without using visible wires, which facilitates its use.
+    
+There are three main steps involved in developing the PCB Hardware for FINken Robot. They are the following.
+* Microcontroller Processing Board
 * Power Distribution Board
 * Telemetry
 
-## Microcontroller Processing unit :- ##
+## Microcontroller Processing Board ##
 This PCB is a major part of our Project and the design includes many electronic components like microcontroller, Polarised and Un Polarised capacitors, JTAG, switch buttons, RGB LED, 3.3v and 5v LED, different type of resistors, Ceramic capacitors and female header connectors.
 ## Power Distribution Board :- ##
 Power Distribution Board is very important because it provides the required power for motors and to other PCBs i.e. microcontroller processing unit and telemetry. In this board 3.3v and 5v of 1 Amp voltage regulators are used with respective connectors. 
