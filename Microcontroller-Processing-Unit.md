@@ -45,14 +45,27 @@ The List of STM32F446RET6 Pins used are the following
 1. SWD
 1. VDD
 
-I2C: 
-Two I2C bus interfaces are used that can opearte in multimaster and slave modes.These support the standard(up to 100KHz ) and fast (up to 400 KHz)modes.
-I2C1: It is used for Sonar sensor 
-Gnd (ground) is the reference potential
-5V supplies power to the sensor.
-SCL is the clock line, synchronizing the transaction between the two units.
-SDA is the data line, which is the line carrying the data exchanged between the two units.
-Along the Path line Resistors of Capacity 5k
+# I2C: #   
+Two I2C bus interfaces are used that can opearte in multimaster and slave modes.These support the standard(up to 100KHz ) and fast (up to 400 KHz)modes.   
+I2C1: It is used for Sonar sensor   
+FI2C1:It is used for optical flow sensor   
+* Gnd (ground) is the reference potential
+* 5V supplies power to the sensor.
+* SCL is the clock line, synchronizing the transaction between the two units.
+* SDA is the data line, which is the line carrying the data exchanged between the two units.
+* Along the Path line Resistors of  2k ohms and voltage of 5V are connceted.   
+# UART: #
+The devices embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and four universal asynchronous receiver transmitters (UART4, and UART5).   
+UART1: It is connected to IR Distance Sensor    
+UART4: It is connected to Auto pilot board
+* Gnd (ground) is the reference potential
+* 5V supplies power to the sensor.
+* All operations of the UART hardware are controlled by a clock signal which runs at a multiple of the data rate,typically 
+  8 times the bit rate. The receiver tests the state of the incoming signal on each clock pulse, looking for the beginning of the start bit. If the apparent start bit lasts at least one-half of the bit time, it is valid and signals the start of a new character.
+* SDA is the data line, which is the line carrying the data exchanged between the two units.
+* Along the Path line Resistors of  2k ohms and voltage of 5V are connceted. 
+
+
 
 ## List of Components ##
 |S.No.|Part Number|Qty|Schematic Reference|Description|Use|
