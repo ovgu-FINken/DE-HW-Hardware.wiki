@@ -1,20 +1,20 @@
-## Overview ##
+1. ## Overview ##
 The Microcontroller Processing Unit is the main board in which micro controller along with electrical components are placed.The STM32F44RET6 Micro controller is the main functional unit combined with appropriate Capacitors and Resistors and some important components.The components and connections that are present on the board are the following.
-1)STM32F44RET6
-2)Polarised capacitor(4.7u)
-3)Pico blade(3Pin)
-4)JTAG
-5)Surface Mount Tactile Switch 
-6)WS2812B
-7)LED
-8)Resistors(3.3V&5V)
-9)Resistors(10k & 2k)Ohms
-10)Capacitor (100nF)
-11)Female Right angled Header connections (1*3&1*4).
+1. STM32F44RET6
+1. Polarised capacitor(4.7u)
+1. Pico blade(3Pin)
+1. JTAG
+1. Surface Mount Tactile Switch 
+1. WS2812B(RGB LED's)
+1. LED
+1. Resistors(3.3V&5V)
+1. Resistors(10k & 2k)Ohms
+1. Capacitor (100nF)
+1. Female Right angled Header connections (1 * 3& 1 * 4).
 
 
-
-
+The STM32F446RET6 devices are based on the high-performance ARM® Cortex®-M4 32-bit RISC core operating at a frequency of up to 180 MHz. The Cortex-M4 core features a Floating point unit (FPU) single precision which supports all ARM® single-precision data-processing instructions and data types. It also implements a full set of DSP instructions and a memory protection unit (MPU) which enhances application security.   
+They also feature standard and advanced communication interfaces.
 1) Four I2Cs
 2) Four SPIs,
 3) Three I2Ss full simplex. 
