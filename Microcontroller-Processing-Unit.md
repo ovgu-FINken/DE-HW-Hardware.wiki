@@ -1,4 +1,4 @@
-1. ## Overview ##
+## Overview ##
 The Microcontroller Processing Unit is the main board in which micro controller along with electrical components are placed.The STM32F44RET6 Micro controller is the main functional unit combined with appropriate Capacitors and Resistors and some important components.The components and connections that are present on the board are the following.
 1. STM32F44RET6
 1. Polarised capacitor(4.7u)
@@ -26,9 +26,24 @@ They also feature standard and advanced communication interfaces.
 9) Camera interface
 10) HDMI-CEC
 11) SPDIF Receiver 
-12) QuadSPI.
-***
-The STM32F446RET6 devices operates in the –40 to +105 °C temperature range from a 1.7 to 3.6 V power supply.The devices offer devices in 6 packages ranging from 64 pins to 144 pins. The set of included peripherals changes with the device chosen.
+12) QuadSPI   
+
+   The STM32F446RET6 devices operates in the –40 to +105 °C temperature range from a 1.7 to 3.6 V power supply.The devices offer devices in 6 packages ranging from 64 pins to 144 pins. The set of included peripherals changes with the device chosen.
+## Design & Description ##
+
+![Schematic of Micro-Controller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Microcontroller%20Processing%20board-page-001%20(1).jpg)
+
+The List of STM32F446RET6 Pins used are the following 
+1. I2C 
+1. UART
+1. SPI
+1. NRST
+1. BOOT
+1. VCAP
+1. ADC
+1. GND
+1. SWD
+1. VDD
 
 ## List of Components ##
 |S.No.|Part Number|Qty|Schematic Reference|Description|Use|
@@ -85,7 +100,5 @@ http://datasheet.octopart.com/PPTC031LGBN-RC-Sullins-datasheet-11567.pdf
 
 
 
-## Design ##
 
-![Schematic of Micro-Controller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Microcontroller%20Processing%20board-page-001%20(1).jpg)
 
