@@ -1,5 +1,20 @@
 ## Overview ##
-The Microcontroller Processing Unit is the main board in which micro controller along with electrical components are placed.The STM32f44RET6 Micro controller is the main functional unit combined with appropriate Capacitors and Resistors and some important components.
+The Microcontroller Processing Unit is the main board in which micro controller along with electrical components are placed.The STM32F44RET6 Micro controller is the main functional unit combined with appropriate Capacitors and Resistors and some important components.The components and connections that are present on the board are the following.
+1)STM32F44RET6
+2)Polarised capacitor(4.7u)
+3)Pico blade(3Pin)
+4)JTAG
+5)Surface Mount Tactile Switch 
+6)WS2812B
+7)LED
+8)Resistors(3.3V&5V)
+9)Resistors(10k & 2k)Ohms
+10)Capacitor (100nF)
+11)Female Right angled Header connections (1*3&1*4).
+
+
+
+
 1) Four I2Cs
 2) Four SPIs,
 3) Three I2Ss full simplex. 
@@ -26,7 +41,7 @@ The STM32F446RET6 devices operates in the –40 to +105 °C temperature range fr
 | 6      | 1655     | 4 | D5,D6,D7,D8 | WS2812B is a intelligent control LED light source that the control circuit and RGB chip are integrated in a package of 5050 components. It internally included intelligent digital port data latch and signal reshaping amplification drive circuit.     |  LED with low driving voltage, high brightness, scattering angle is large, good consistency, low power and has other advantages. This is used because it is easily programmable.    | 
 | 7      | 598-8120-107F      |   2 | D1,D3   | 598-8120-107F is a surface mount single color LED i.e. red.  It has a forward DC current of 30mA and power dissipation of 100mW. At operating temperature of 25 °c, it provides forward voltage up to 2.6v and a reverse voltage of minimum 5v. Available as a lead free product - RoHS compliant.    | Incorporates latest LED technology, specially designed for surface mounting.      | 
 | 8      | 598-8170-107F      |  2  | D2,D4    |  598-8170-107F is a surface mount micro LED i.e. Green color. It provides maximum forward voltage of 2.4V. RoHS compliant.     |Uses latest AllnGaP and INGaN technology.       | 
-| 9    | RC0603FR-0768R1L      |  3  |  R7,R8,R10   |   RC0603FR-0768R1L is a resistor for led which has a voltage of 3.3v and a general purpose chip resistor. This specification describes RC0603 series chip resistors with lead-free terminations made by thick film process. Maximum working voltage is 50v. The operating temperature range is between -55 °c to +155 °c.| Resistor 3.3v      | 
+| 9    | RC0603FR-0768R1L      |  3  |  R7,R8,R10   |   RC0603FR-0768R1L is a resistor for LED which has a voltage of 3.3v and a general purpose chip resistor. This specification describes RC0603 series chip resistors with lead-free terminations made by thick film process. Maximum working voltage is 50v. The operating temperature range is between -55 °c to +155 °c.| Resistor 3.3v      | 
 | 10      |   RC0603FR-07150RL   | 1   |   R9  |  RC0603FR-07150RL is a resistor for led which has a voltage of 5v and it is a general purpose chip resistor. This specification describes RC0603 series chip resistors with lead-free terminations made by thick film process. Maximum working voltage is 50v. The operating temperature range is between -55 °c to +155 °c. RoHS compliant.    |High component and equipment reliability. Also saves pcb space.       | 
 | 11     |   RC0603FR-0710KL    |  4  | R1,R2,R11,R12    |  RC0603FR-0710K is a 10K Ohms resistor. This specification describes RC0603 series chip resistors with lead-free terminations made by thick film process.    |      | 
 | 12      | RC0805JR-072KL      |  4  | R3,R4,R5,R6    | RC0805JR-072KL is a 2K Ohms resistor. RoHS compliant. |     | 
