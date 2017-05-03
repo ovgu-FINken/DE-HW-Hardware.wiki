@@ -87,10 +87,11 @@ Analog-to-digital converters (ADCs)there are three 12-bit analog-to-digital conv
 
 The ADC can be served by the DMA controller. An analog watchdog feature allows very precise monitoring of the converted voltage of one, some or all selected channels. An interrupt is generated when the converted voltage is outside the programmed thresholds.
 ## List of Components ##
+
 |Part Number|Qty|Schematic Reference|Description|Use|
 |------|----|-------|----------------|------------|
 | [STM32F446RET6](http://www.mouser.com/ds/2/389/stm32f446mc-956216.pdf) | 1 | U1 | It is a ARM®Cortex®-M4 32-bit  RISC core processor. It supports many advanced communication interfaces such as I2C, SPI, USART and UART etc.|Due to more interfaces, we decided to choose this microcontroller.| 
-| [TPSA475K016R2000](http://datasheet.octopart.com/TPSA475K016R2000-AVX-datasheet-65568172.pdf)| 2 | C6| It is a polarised capacitor having the value of 4.7uF. It has Low ESR series.  CV range: 0.15-1500μF / 2.5-50V.| Especially, this capacitor has Low ESR values.|   
+| [TPSA475K016R2000](http://datasheet.octopart.com/TPSA475K016R2000-AVX-datasheet-65568172.pdf)| 2 | C6| It is a polarised capacitor having the value of 4.7uF. It has Low ESR series.  CV range: 0.15-1500μF / 2.5-50V.| This capacitor has Low ESR values.|   
 | 53261-0371| 1 | P7| It is a 3 pin Picoblade.| The plug-in is fixed i.e. mechanically secured and it cannot be reversed. In order to avoid damage to the components, this Picoblade is used.| 
 | FTSH-105-01-L-DV| 1 |  P9   | JTAG is used to provide access to the programming functions.|It is a programmer’s interface.| 
 | [B3S-1000P](http://datasheet.octopart.com/B3S-1000P-Omron-datasheet-10854676.pdf)| 2 | SW1,SW2|It is a Surface Mount Tactile Switch for High Density Packaging.| These switch buttons are pressed according to the program and are used to interact with the board.| 
