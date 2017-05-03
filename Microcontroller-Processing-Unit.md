@@ -65,12 +65,12 @@ UART4: It is connected to Auto pilot board
 # SPI #
 The Serial Peripheral Interface bus (SPI) is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1, and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s.   
 SPI1:It is used for the ranging sensor.   
-_GND_(ground) is the reference potential   
-_3.3V_supplies power to the sensor.
-_NSS_Slave Select (often active low, output from master)
-_SCK_ Serial Clock (output from master).
-_MISO_Master Input Slave Output, or Master In Slave Out (data output from slave)   
-_MOSI_Master Output Slave Input, or Master Out Slave In (data output from master).
+* _GND_(ground) is the reference potential   
+* _3.3V_supplies power to the sensor.
+* _NSS_Slave Select (often active low, output from master)
+* _SCK_ Serial Clock (output from master).
+* _MISO_Master Input Slave Output, or Master In Slave Out (data output from slave)   
+* _MOSI_Master Output Slave Input, or Master Out Slave In (data output from master).
 # NRST #
 * NRST is the reset pin
 * It has an internal pullup and does not require an external connection
