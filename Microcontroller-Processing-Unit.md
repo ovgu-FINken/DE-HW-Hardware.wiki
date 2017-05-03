@@ -116,7 +116,9 @@ A JTAG interface is a special interface added to a chip. Depending on the versio
 | 13    |   CC0603KRX7R9BB104   |   12 |C1,C2,C3,C4,C5,C7,C8,C9,C10,C12,C13,C14    |CC0603KRX7R9BB104 is a 100nF surface mount general purpose ceramic multilayer capacitor. Dielectric X7R series chip capacitors with lead free terminations. This capacitor tolerates voltage from 6.3v to 50v. It has a capacitance range of 100 pF to 22 µF and a capacitance tolerance of ±5%, ±10%, ±20%. RoHS compliant and Halogen free.       | It has high capacitance value.      | 
 | 14     |     PPTC041LGBN-RC     | 4   |   P1,P2,P3,P8  | PPTC041LGBN-RC Conn 1*4 are female right angle headers having 3 Amps current rating. This connectors having pin pitch 2.5 mm. Available in straight, right angle and SMT. Uses insulator material: PBT and Nylon.      |  These connectors are used for UART and I2C.     | 
 | 15      |   PPTC031LGBN-RC    | 4   |  P4,P5,P6,P7   | PPTC031LGBN-RC Conn 1*3 are female right angle headers with 2.54mm spacing and having 3 Amps current rating. RoHS compliant.      | These connectors are used for ADC, RGB and power.      |   
- ![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPB%20-1.jpg)   ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPB-2.jpg)
+ 
+# Printed Board #
+![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPB%20-1.jpg)   ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPB-2.jpg)
 
 
 
