@@ -41,7 +41,6 @@ The List of STM32F446RET6 Pins used are the following
 1. BOOT
 1. VCAP
 1. ADC
-1. GND
 1. SWD
 1. VDD
 
@@ -97,7 +96,17 @@ A JTAG interface is a special interface added to a chip. Depending on the versio
 
   
 * The STM32 has built the needed resistors built in. 
-* The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.
+* The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
+# ADC #
+Analog-to-digital converters (ADCs)there are three 12-bit analog-to-digital converters are embedded and each ADC shares up to 16 external channels, performing conversions in the single-shot or scan mode. In scan mode, automatic conversion is performed on a selected group of analog inputs.Additional logic functions embedded in the ADC interface allow:
+* Simultaneous sample and hold
+* Interleaved sample and hold   
+
+The ADC can be served by the DMA controller. An analog watchdog feature allows very precise monitoring of the converted voltage of one, some or all selected channels. An interrupt is generated when the converted voltage is outside the programmed thresholds.   
+# SWD #
+Serial Wire Debug (SWD) provides a debug port for severely pin limited packages, often the case for small package microcontrollers but also complex ASICs where limiting pin-count is critical and can be the controlling factor in device costs.   
+SWD provides an easy and risk free migration from JTAG as the two signals, SWDIO and SWCLK, are overlaid on the TMS and TCK pins, allowing for bi-modal devices that provide the other JTAG signals.   
+ These extra JTAG pins are available for other uses when in SWD mode.
 ## List of Components ##
 |S.No.|Part Number|Qty|Schematic Reference|Description|Use|
 |-----|------|----|-------|----------------|------------|
