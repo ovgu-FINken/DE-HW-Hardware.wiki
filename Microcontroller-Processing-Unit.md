@@ -78,12 +78,11 @@ Pins BOOT0 and BOOT1 select how the STM32 starts.
 A JTAG interface is a special interface added to a chip. Depending on the version of JTAG, two, four, or five pins are added. The four and five pin interfaces are designed so that multiple chips on a board can have their JTAG lines daisy-chained together if specific conditions are met.The two pin interface is designed so that multiple chips can be connected in a star topology. In either case a test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.
 * _VCC_ supplies power 3.3v
 * _GND_(ground) is the reference potential
-* _TDI_ is the Test Data In
 * _TDO_ is Test Data Out
 * _TCK_ is the Test Clock
 * _TMS_ is the Test Mode Select
 * _TRST_ is the  Test Reset) optional.
-
+Nrst button is pushed to Reset at the end 
   
 * The STM32 has built the needed resistors built in. 
 * The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
