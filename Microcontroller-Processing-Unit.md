@@ -1,5 +1,5 @@
 ## Overview ##
-The Microcontroller Processing Unit is the main board in which micro controller along with electrical components are placed.The STM32F44RET6 Micro controller is the main functional unit combined with appropriate Capacitors and Resistors and some important components.The components and connections that are present on the board are the following.
+The Microcontroller processing board is the main unit in which micro controller along with electrical components are placed.The STM32F44RET6 Micro controller is the main functional unit combined with appropriate Capacitors and Resistors and some important components.The components and connections that are present on the board are the following.
 1. STM32F44RET6
 1. Polarised capacitor(4.7u)
 1. Pico blade(3Pin)
@@ -71,6 +71,19 @@ _NSS_Slave Select (often active low, output from master)
 _SCK_ Serial Clock (output from master).
 _MISO_Master Input Slave Output, or Master In Slave Out (data output from slave)   
 _MOSI_Master Output Slave Input, or Master Out Slave In (data output from master).
+# NRST #
+* NRST is the reset pin
+* It has an internal pullup and does not require an external connection
+* It's an Input and Output: it pulls low externally on all system resets
+# BOOT #
+Pins BOOT0 and BOOT1 select how the STM32 starts.   
+
+| BOOT1 | BOOT0 | Boot mode |   
+|-----|------|----|
+| X 	| 0 |User Flash memory |
+| 0	| 1 |System memory (bootloader) |
+| 1 	| 1 |Embedded SRAM |
+
 
 ## List of Components ##
 |S.No.|Part Number|Qty|Schematic Reference|Description|Use|
