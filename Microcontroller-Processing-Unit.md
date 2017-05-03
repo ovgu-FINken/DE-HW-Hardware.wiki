@@ -65,12 +65,12 @@ UART4: It is connected to Auto pilot board
 # SPI #
 The Serial Peripheral Interface bus (SPI) is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1, and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s.   
 SPI1:It is used for the ranging sensor.   
-* _GND_(ground) is the reference potential   
-* _3.3V_supplies power to the sensor.
-* _NSS_Slave Select (often active low, output from master)
+* _GND_ (ground) is the reference potential   
+* _3.3V_ supplies power to the sensor.
+* _NSS_ Slave Select (often active low, output from master)
 * _SCK_ Serial Clock (output from master).
-* _MISO_Master Input Slave Output, or Master In Slave Out (data output from slave)   
-* _MOSI_Master Output Slave Input, or Master Out Slave In (data output from master).
+* _MISO_ Master Input Slave Output, or Master In Slave Out (data output from slave)   
+* _MOSI_ Master Output Slave Input, or Master Out Slave In (data output from master).
 # NRST #
 * NRST is the reset pin
 * It has an internal pullup and does not require an external connection
@@ -84,7 +84,20 @@ Pins BOOT0 and BOOT1 select how the STM32 starts.
 | 0	| 1 |System memory (bootloader) |
 | 1 	| 1 |Embedded SRAM |
 
+# VCAP #
+# JTAG #
+A JTAG interface is a special interface added to a chip. Depending on the version of JTAG, two, four, or five pins are added. The four and five pin interfaces are designed so that multiple chips on a board can have their JTAG lines daisy-chained together if specific conditions are met.The two pin interface is designed so that multiple chips can be connected in a star topology. In either case a test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.
+* _VCC_ supplies power 3.3v
+* _GND_(ground) is the reference potential
+* _TDI_ is the Test Data In
+* _TDO_ is Test Data Out
+* _TCK_ is the Test Clock
+* _TMS_ is the Test Mode Select
+* _TRST_ is the  Test Reset) optional.
 
+  
+* The STM32 has built the needed resistors built in. 
+* The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.
 ## List of Components ##
 |S.No.|Part Number|Qty|Schematic Reference|Description|Use|
 |-----|------|----|-------|----------------|------------|
@@ -138,7 +151,13 @@ http://datasheet.octopart.com/PPTC031LGBN-RC-Sullins-datasheet-11567.pdf
 
 
 
-
+# Power #
+* 3.3volt power supply
+* VBat pin for secondary external/backup battery supply
+* Connect all the supply pins to power or ground.
+* Put a 0.1uF decouple capacitor on each positive supply pin, and put it as close to the chip on your PCB as possible.
+* The 4.7uF decouple capacitor has to be near and connected to the VDD3 pin (see the respective power supply scheme in the datasheet of the exact chip you are using)
+* Important: even if you are not using the analog part of the chip you have to connect the power supply to the VDDA and VCCA pins otherwise the chip will have unpredicted behaviour
 
 
 
