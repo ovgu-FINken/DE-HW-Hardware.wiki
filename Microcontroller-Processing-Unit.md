@@ -7,7 +7,7 @@ The Microcontroller processing board is the main unit in which micro controller 
 1. Surface Mount Tactile Switch 
 1. WS2812B(RGB LED's)
 1. LED
-1. Resistors(3.3V&5V)
+1. Resistance (3.3V&5V)
 1. Resistors(10k & 2k)Ohms
 1. Capacitor (100nF)
 1. Female Right angled Header connections (1 * 3& 1 * 4).
@@ -18,8 +18,13 @@ The Microcontroller processing board is the main unit in which micro controller 
 
 The STM32F446RET6 devices are based on the high-performance ARM® Cortex®-M4 32-bit RISC core operating at a frequency of up to 180 MHz. The Cortex-M4 core features a Floating point unit (FPU) single precision which supports all ARM® single-precision data-processing instructions and data types. It also implements a full set of DSP instructions and a memory protection unit (MPU) which enhances application security.   
 They also feature standard and advanced communication interfaces.
+Why u used it?
+Link to data sheet
+operating frquency
+Floating point 
+Size of cach
+we used internal clock so cant go to 180
 
-   The STM32F446RET6 devices operates in the –40 to +105 °C temperature range from a 1.7 to 3.6 V power supply.The devices offer devices in 6 packages ranging from 64 pins to 144 pins. The set of included peripherals changes with the device chosen.
 ## Design & Description ##
 
 ![Schematic of Micro-Controller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Microcontroller%20Processing%20board-page-001%20(1).jpg)
@@ -46,8 +51,6 @@ FI2C1:It is used for optical flow sensor
 * Along the Path line Resistors of  2k ohms and voltage of 5V are connceted.   
 ## UART ##
 The devices embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and four universal asynchronous receiver transmitters (UART4, and UART5).   
-UART1: It is connected to IR Distance Sensor    
-UART4: It is connected to Auto pilot board
 * _Gnd_ (ground) is the reference potential
 * _3.3V_ supplies power to the sensor.
 * _RX(Receiver)_:All operations of the UART hardware are controlled by a clock signal which runs at a multiple of the data rate,typically 8 times the bit rate. The receiver tests the state of the incoming signal on each clock pulse, looking for the beginning of the start bit. If the apparent start bit lasts at least one-half of the bit time, it is valid and signals the start of a new character.
@@ -74,7 +77,7 @@ Pins BOOT0 and BOOT1 select how the STM32 starts.
 | 0	| 1 |System memory (bootloader) |
 | 1 	| 1 |Embedded SRAM |
 
-## JTAG ##
+## JTAG & SWD ##
 A JTAG interface is a special interface added to a chip. Depending on the version of JTAG, two, four, or five pins are added. The four and five pin interfaces are designed so that multiple chips on a board can have their JTAG lines daisy-chained together if specific conditions are met.The two pin interface is designed so that multiple chips can be connected in a star topology. In either case a test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.
 * _VCC_ supplies power 3.3v
 * _GND_(ground) is the reference potential
