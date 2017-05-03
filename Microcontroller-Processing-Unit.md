@@ -29,17 +29,6 @@ we used internal clock so cant go to 180
 
 ![Schematic of Micro-Controller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Microcontroller%20Processing%20board-page-001%20(1).jpg)
 
-The List of STM32F446RET6 Pins used are the following 
-1. I2C 
-1. UART
-1. SPI
-1. NRST
-1. BOOT
-1. VCAP
-1. ADC
-1. SWD
-1. VDD
-
 ## I2C ##   
 Two I2C bus interfaces are used that can opearte in multimaster and slave modes.These support the standard(up to 100KHz ) and fast (up to 400 KHz)modes.   
 I2C1: It is used for Sonar sensor   
