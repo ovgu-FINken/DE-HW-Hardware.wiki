@@ -17,13 +17,8 @@ The Microcontroller processing board is the main unit in which micro controller 
 
 
 
-They also feature standard and advanced communication interfaces.
-Why u used it?
-Link to data sheet
-operating frquency
-Floating point 
-Size of cach
-we used internal clock so cant go to 180
+The STM32F446RET6 Micro Controller  devices are based on the high-performance ARM Cortex-M4 32-bit
+which has the operating Frequency 180 MHz and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support Flash Programability,can be surface mounted and Uses CMOS technology
 
 ## Design & Description ##
 
