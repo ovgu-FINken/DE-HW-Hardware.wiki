@@ -49,23 +49,28 @@ The List of STM32F446RET6 Pins used are the following
 Two I2C bus interfaces are used that can opearte in multimaster and slave modes.These support the standard(up to 100KHz ) and fast (up to 400 KHz)modes.   
 I2C1: It is used for Sonar sensor   
 FI2C1:It is used for optical flow sensor   
-* Gnd (ground) is the reference potential
-* 5V supplies power to the sensor.
-* SCL is the clock line, synchronizing the transaction between the two units.
-* SDA is the data line, which is the line carrying the data exchanged between the two units.
+* _Gnd_ (ground) is the reference potential
+* _5V_ supplies power to the sensor.
+* _SCL_ is the clock line, synchronizing the transaction between the two units.
+* _SDA_ is the data line, which is the line carrying the data exchanged between the two units.
 * Along the Path line Resistors of  2k ohms and voltage of 5V are connceted.   
 # UART: #
 The devices embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and four universal asynchronous receiver transmitters (UART4, and UART5).   
 UART1: It is connected to IR Distance Sensor    
 UART4: It is connected to Auto pilot board
-* Gnd (ground) is the reference potential
-* 5V supplies power to the sensor.
-* All operations of the UART hardware are controlled by a clock signal which runs at a multiple of the data rate,typically 
-  8 times the bit rate. The receiver tests the state of the incoming signal on each clock pulse, looking for the beginning of the start bit. If the apparent start bit lasts at least one-half of the bit time, it is valid and signals the start of a new character.
-* SDA is the data line, which is the line carrying the data exchanged between the two units.
-* Along the Path line Resistors of  2k ohms and voltage of 5V are connceted. 
-
-
+* _Gnd_ (ground) is the reference potential
+* _3.3V_ supplies power to the sensor.
+* _RX(Receiver)_:All operations of the UART hardware are controlled by a clock signal which runs at a multiple of the data rate,typically 8 times the bit rate. The receiver tests the state of the incoming signal on each clock pulse, looking for the beginning of the start bit. If the apparent start bit lasts at least one-half of the bit time, it is valid and signals the start of a new character.
+* _TX(Transmitter)_:Transmission operation is simpler as the timing does not have to be determined from the line state, nor is it bound to any fixed timing intervals. As soon as the sending system deposits a character in the shift register (after completion of the previous character), the UART generates a start bit, shifts the required number of data bits out to the line, generates and sends the parity bit (if used), and sends the stop bits.   
+# SPI #
+The Serial Peripheral Interface bus (SPI) is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1, and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s.   
+SPI1:It is used for the ranging sensor.   
+_GND_(ground) is the reference potential   
+_3.3V_supplies power to the sensor.
+_NSS_Slave Select (often active low, output from master)
+_SCK_ Serial Clock (output from master).
+_MISO_Master Input Slave Output, or Master In Slave Out (data output from slave)   
+_MOSI_Master Output Slave Input, or Master Out Slave In (data output from master).
 
 ## List of Components ##
 |S.No.|Part Number|Qty|Schematic Reference|Description|Use|
