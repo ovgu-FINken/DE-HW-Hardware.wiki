@@ -11,6 +11,9 @@ The Microcontroller processing board is the main unit in which micro controller 
 1. Resistors(10k & 2k)Ohms
 1. Capacitor (100nF)
 1. Female Right angled Header connections (1 * 3& 1 * 4).
+# Printed Board #
+![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPB%20-1.jpg)   ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPB-2.jpg)
+
 
 
 The STM32F446RET6 devices are based on the high-performance ARM® Cortex®-M4 32-bit RISC core operating at a frequency of up to 180 MHz. The Cortex-M4 core features a Floating point unit (FPU) single precision which supports all ARM® single-precision data-processing instructions and data types. It also implements a full set of DSP instructions and a memory protection unit (MPU) which enhances application security.   
@@ -125,12 +128,6 @@ SWD provides an easy and risk free migration from JTAG as the two signals, SWDIO
 | 14     |     PPTC041LGBN-RC     | 4   |   P1,P2,P3,P8  | PPTC041LGBN-RC Conn 1*4 are female right angle headers having 3 Amps current rating. This connectors having pin pitch 2.5 mm. Available in straight, right angle and SMT. Uses insulator material: PBT and Nylon.      |  These connectors are used for UART and I2C.     | 
 | 15      |   PPTC031LGBN-RC    | 4   |  P4,P5,P6,P7   | PPTC031LGBN-RC Conn 1*3 are female right angle headers with 2.54mm spacing and having 3 Amps current rating. RoHS compliant.      | These connectors are used for ADC, RGB and power.      |   
  
-# Printed Board #
-![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPB%20-1.jpg)   ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPB-2.jpg)
-
-
-
-
 
 References:
 
