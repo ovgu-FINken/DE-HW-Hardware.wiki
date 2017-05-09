@@ -17,13 +17,12 @@ _TDO_ Test Data out
 _TMS_ Test Mode Select   
 _NC_ Power Supply to JTAG    
 _TDI_ Test data In       
-_VCC_ Power Supply   
-USART
+_VCC_ Power Supply      
+_GND_ used as reference potential    
 _RXDO_ Receive Data   
 _TXDO_ Transmit Data   
 _XCKO_ Serial Clock   
 _RSTN_ Reset button   
 
-## List of Components ##
 ## Design ##
 ![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetry.png)
