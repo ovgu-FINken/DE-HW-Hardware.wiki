@@ -1,4 +1,28 @@
 ## Overview ##
+A telemetry board is a device used to remotely measure any quantity. It consists of a sensor, a transmission path, and a display, recording, or control device. Telemeters are the physical devices used in telemetry. Electronic devices are widely used in telemetry and can be wireless and  analog or digital.
+[deRFmega128-22A02](http://people.inf.ethz.ch/mkovatsc/wiki/_media/general:atmel:derfmega128_22a00.pdf) is the radio module used in the telemetry board.it offer the following features:
+* Compact size: 30 x 22.7 mm 
+* Pluggable: 2 male connectors,23 pins per row, 1.27mm pitch
+* RF shielding
+* Usable signals: power supply, peripheral, programming, debugging, tracing, ADC,GPIO
+* Application interfaces: 2xUART, 1xTWI
+* Debug/Programming interfaces: 1 x SPI, 1 x JTAG
+* Onboard a coaxial receptacle (U.FL) for connecting an external antenna 2.4GHz
+* Onboard EEPROM for firmware update over-the-air and/or process data storing.   
+
+The deRFmega128-22A02 devices are  programmable over JTAG(Joint Test Action Group) interface (TDI, TDO, TCK, TMS). If the JTAG-ICE mkII programmer will be used, no external pull-up resistors are necessary.   
+
+_TCK_ Test clock   
+_TDO_ Test Data out   
+_TMS_ Test Mode Select   
+_NC_ Power Supply to JTAG    
+_TDI_ Test data In       
+_VCC_ Power Supply   
+USART
+_RXDO_ Receive Data   
+_TXDO_ Transmit Data   
+_XCKO_ Serial Clock   
+_RSTN_ Reset button   
 
 ## List of Components ##
 ## Design ##
