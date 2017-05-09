@@ -18,7 +18,7 @@ The Microcontroller processing board is the main unit in which micro controller 
 
 
 The STM32F446RET6 Micro Controller  devices are based on the high-performance ARM Cortex-M4 32-bit
-which has the operating Frequency 180 MHz and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support Flash Programability,can be surface mounted and Uses CMOS technology
+which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support Flash Programability,can be surface mounted and Uses CMOS technology
 
 ## Design & Description ##
 
