@@ -20,6 +20,8 @@ _TMS_ Test Mode Select
 _NC_ Power Supply to JTAG    
 _TDI_ Test data In       
 _VCC_ Power Supply 3.3V   
+_GND_ used as reference potential    
+_RST_ Reset button
   ### UART ###
 _GND_ used as reference potential   
 _3.3v_ Power supply    
