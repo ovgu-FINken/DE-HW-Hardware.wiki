@@ -11,7 +11,8 @@ A telemetry board is a device used to remotely measure any quantity. It consists
 * Onboard EEPROM for firmware update over-the-air and/or process data storing.   
 
 The deRFmega128-22A02 devices are  programmable over JTAG(Joint Test Action Group) interface (TDI, TDO, TCK, TMS). If the JTAG-ICE mkII programmer will be used, no external pull-up resistors are necessary.   
-
+## Design ##
+![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetry.png)
 _TCK_ Test clock   
 _TDO_ Test Data out   
 _TMS_ Test Mode Select   
@@ -23,6 +24,3 @@ _RXDO_ Receive Data
 _TXDO_ Transmit Data   
 _XCKO_ Serial Clock   
 _RSTN_ Reset button   
-
-## Design ##
-![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetry.png)
