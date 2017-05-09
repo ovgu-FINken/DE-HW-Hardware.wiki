@@ -12,15 +12,17 @@ A telemetry board is a device used to remotely measure any quantity. It consists
 
 The deRFmega128-22A02 devices are  programmable over JTAG(Joint Test Action Group) interface (TDI, TDO, TCK, TMS). If the JTAG-ICE mkII programmer will be used, no external pull-up resistors are necessary.   
 ## Design ##
-![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetry.png)
+![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetry.png)   
+ # JTAG #
 _TCK_ Test clock   
 _TDO_ Test Data out   
 _TMS_ Test Mode Select   
 _NC_ Power Supply to JTAG    
 _TDI_ Test data In       
-_VCC_ Power Supply      
-_GND_ used as reference potential    
+_VCC_ Power Supply 3.3V   
+  # UART #
+_GND_ used as reference potential
+_3.3v_ Power supply    
 _RXDO_ Receive Data   
 _TXDO_ Transmit Data   
-_XCKO_ Serial Clock   
-_RSTN_ Reset button   
+_XCKO_ Serial Clock     
