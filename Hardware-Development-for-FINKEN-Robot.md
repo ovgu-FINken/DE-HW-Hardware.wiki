@@ -1,12 +1,3 @@
-## Overview ##
-FINken Robot is the newest generation of  flying copters which has the following specifications:-
-
-* Optical flow sensor with sonar ranging towards ground 
-* Sonar ranging sensors
-* PaparazziUAV board 
-* Bluetooth Low Energy communication module
-* RGB LEDs
-* Illuminating Sensor 
 ## Design ##
 PCB design :A printed circuit board (PCB) mechanically supports and electrically connects electronic components using conductive tracks, pads and other features etched from copper sheets laminated onto a non-conductive substrate. A PCB is a thin board made of fiber glass, composite epoxy or other laminate material. Conductive paths are etched or printed on to board connecting different components on the board such as transistors, resistors and other integrated circuits. It works on the copper films/assembly/circuit that are placed inside of it to provide a pathway for the flow of current. A PCB can hold various electronic components that may be soldered without using visible wires, which facilitates its use.
     
