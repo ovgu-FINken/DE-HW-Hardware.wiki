@@ -1,6 +1,6 @@
 ## Overview ##
-* This section is power supply for whole copter which is poewerd by the 12V battery. 
-* First External battery supply power for Power distirbution board.
+* This section is power supply for whole copter which is powered by the 12V battery. 
+* First External battery supply power for Power distribution board.
 * The 12v is then converted into 5V and 3.3V using the regulators.
 * The board then powers Microcontroller processing board,Telemetry board and Motors.
 * The board is designed with six ports.
