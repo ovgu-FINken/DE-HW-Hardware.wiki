@@ -69,9 +69,9 @@ A JTAG interface is a special interface added to a chip. Depending on the versio
 * _TCK_ is the Test Clock
 * _TMS_ is the Test Mode Select
 * _TRST_ is the  Test Reset) optional.
-Nrst button is pushed to Reset at the end 
+Nrst button is pushed to Reset at the end. 
   
-* The STM32 has built the needed resistors built in. 
+
 * The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
 Serial Wire Debug (SWD)provides an easy and risk free migration from JTAG as the two signals, SWDIO and SWCLK, are overlaid on the TMS and TCK pins, allowing for bi-modal devices that provide the other JTAG signals.   
  These extra JTAG pins are available for other uses when in SWD mode.
