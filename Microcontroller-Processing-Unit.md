@@ -52,7 +52,7 @@ SPI1:It is used for the ranging sensor.
 * NRST is the reset pin
 * It has an internal pullup and does not require an external connection
 * It's an Input and Output: it pulls low externally on all system resets
-# BOOT #
+## BOOT ##
 Pins BOOT0 and BOOT1 select how the STM32 starts.   
 
 | BOOT1 | BOOT0 | Boot mode |   
