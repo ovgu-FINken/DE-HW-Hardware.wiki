@@ -18,7 +18,13 @@ _12_ direct power supply from battery
 
 
 # Design #
+
+## Power Distribution Board Layouts ##
+
 ![Power Distribution Board ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB.png)
+
+![ PDB layout ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20layout1.jpg)
+
 ## List of Components ##
 
 |Sl.No.| Part Number | Qty | Schematic Reference | Description | Use|
