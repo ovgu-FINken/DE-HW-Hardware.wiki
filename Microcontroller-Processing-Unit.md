@@ -21,6 +21,9 @@ The Microcontroller processing board is the main unit in which micro controller 
 ## Back View ##
 ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%202.png)
 
+## PIN Functions ##
+![Pin functions 2](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20funtions%202.jpg)
+
 
 
 
