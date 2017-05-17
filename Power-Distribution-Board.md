@@ -23,7 +23,7 @@ _12_ direct power supply from battery
 
 ![Power Distribution Board ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB.png)
 
-![ PDB layout ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20layout1.jpg)
+![ PDB layout ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20PDB%20layout%20.jpg)
 
 ## List of Components ##
 
