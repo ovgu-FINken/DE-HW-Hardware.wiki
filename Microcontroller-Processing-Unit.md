@@ -104,8 +104,8 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
 | [598-8170-107F](http://datasheet.octopart.com/5988170107F-Dialight-datasheet-8392194.pdf)|2|D2, D4|It is a surface mount micro Green LED . It provides maximum forward voltage of 2.4V.|Uses latest AllnGaP and INGaN technology.| 
 | [RC0603FR-0768R1L](http://datasheet.octopart.com/RC0603FR-0768R1L-Yageo-datasheet-118562.pdf)|3|R7, R8, R10| It is an 68.1 Ohms resistor and provides resistance of 3.3V for LED. Maximum working voltage is 50V.| It is used for 3.3V LEDS| 
 | [RC0603FR-07150RL](http://datasheet.octopart.com/RC0603FR-07150RL-Yageo-datasheet-8328172.pdf)| 1 |R9| It is a 150 Ohms resistor and provides resistance of 5V to LED. Maximum working voltage is 50V. | High component and equipment reliability. Also saves pcb space.| 
-| RC0603FR-0710KL |4| R1, R2, R11, R12|It is a 10K Ohms resistor.|     | 
-| RC0805JR-072KL |4| R3, R4, R5, R6 | It is a 2K Ohms resistor.  |     | 
+| RC0603FR-0710KL |4| R1, R2, R11, R12|It is a 10K Ohms resistor.|    | 
+| RC0805JR-072KL |4| R3, R4, R5, R6 | It is a 2K Ohms resistor.  |  It provides resistance to sonar and optical flow sensors via I2C interface   | 
 | CC0603KRX7R9BB104|12 |C1, C2, C3, C4, C5, C7, C8, C9, C10, C12, C13, C14|It is a 100nF surface mount general purpose ceramic multilayer capacitor. This capacitor tolerates voltage from 6.3v to 50v. It has a capacitance range of 100 pF to 22 µF.| It has high capacitance value.| 
 |[PPTC041LGBN-RC](http://datasheet.octopart.com/PPTC041LGBN-RC-Sullins-datasheet-41308905.pdf)| 4| P1, P2, P3, P8| It is a  1*4 female right angle conn header having 3 Amps current rating. This connectors having pin pitch 2.5 mm. Available in straight, right angle and SMT.|These connectors are used for UART and I2C.| 
 |[PPTC031LGBN-RC](http://datasheet.octopart.com/PPTC031LGBN-RC-Sullins-datasheet-11567.pdf)|4|P4, P5, P6, P7|It is a 1*3 female right angle conn header with 2.54mm spacing and having 3 Amps current rating.| These connectors are used for ADC, RGB and power.      |   
