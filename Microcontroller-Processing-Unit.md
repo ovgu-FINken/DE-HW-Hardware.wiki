@@ -41,7 +41,7 @@ FI2C1:It is used for optical flow sensor
 * _5V_ supplies power to the sensor.
 * _SCL_ is the clock line, synchronizing the transaction between the two units.
 * _SDA_ is the data line, which is the line carrying the data exchanged between the two units.
-* Along the Path line Resistors of  2k ohms and voltage of 5V are connceted.   
+* Along the Path line Resistors of  2k ohms and voltage of 5V are connected.   
 ## UART ##
 The devices embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and four universal asynchronous receiver transmitters (UART4, and UART5).   
 * _Gnd_ (ground) is the reference potential
