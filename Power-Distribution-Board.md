@@ -1,7 +1,7 @@
 ## Overview ##
 * This section is power supply for whole copter which is powered by the 12V battery. 
 * First External battery supply power for Power distribution board.
-* The 12v is then converted into 5V and 3.3V using the regulators.
+* The 12V is then converted into 5V and 3.3V using the regulators.
 * The board then powers Microcontroller processing board,Telemetry board and Motors.
 * The board is designed with six ports.
 * The board is designed in a way such that each connecting port has all the four important connections such that any of the boards can be connected to one of the port.   
@@ -14,7 +14,7 @@ _3V_ used for autopilot,ranging sensor,IR distance sensor and also JTAG ,BOOT co
 
 _5V_ used for sonar sensor and Optical flow sensor and powers RGB Leds
 
-_12_ direct power supply from battery   
+_12V_ direct power supply from battery   
 
 
 # Design #
