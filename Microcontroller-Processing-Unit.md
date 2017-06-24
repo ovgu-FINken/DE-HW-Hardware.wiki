@@ -43,7 +43,7 @@ FI2C1:It is used for optical flow sensor
 * _SDA_ is the data line, which is the line carrying the data exchanged between the two units.
 * Along the Path line Resistors of  2k ohms and voltage of 5V are connected.   
 ## UART ##
-The devices embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and four universal asynchronous receiver transmitters (UART4, and UART5).   
+The devices embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
 * _Gnd_ (ground) is the reference potential
 * _3.3V_ supplies power to the sensor.
 * _RX(Receiver)_:All operations of the UART hardware are controlled by a clock signal which runs at a multiple of the data rate,typically 8 times the bit rate. The receiver tests the state of the incoming signal on each clock pulse, looking for the beginning of the start bit. If the apparent start bit lasts at least one-half of the bit time, it is valid and signals the start of a new character.
