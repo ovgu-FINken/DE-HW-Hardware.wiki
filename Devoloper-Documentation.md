@@ -74,5 +74,9 @@ A strong pull-up (small resistor) prevents the I2C pin on an IC from being able 
 Rpmin	=Minimum resistor value    
 Vcc	= Input voltage   
 Vol	= Voltage output    
-Iol 	= Induced current 
-
+Iol 	= Induced current   
+[Rpmax   =Tr/(0.8473*Cb )](https://rheingoldheavy.com/i2c-pull-resistors/)   
+Rpmax	= Maximum resistor value    
+Tr 	= Rise time of both SDA and SCL signals   
+Cb 	= Capacitive load for each bus line   
+We can select any available resistor value between Rpmin and Rpmax.The value we select should always be higher than Rpmin because of induced current.
