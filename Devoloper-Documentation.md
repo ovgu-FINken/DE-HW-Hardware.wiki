@@ -42,5 +42,19 @@ The STM32F446RET6 Micro Controller devices are based on the high-performance ARM
 |Supply Voltage (V) max|3.6|
 |Supply Current (µA) (Lowest power mode) type|1.12|
 |Supply Current (µA) (Run mode (per Mhz)) type|167|
+***
+### Why Internal Clock?
+* Internal synchronization is usually done through sync protocols which allow a compute cluster to sync up their local clocks. The machines agree on using a common time.
+* STM32F446 series MCUs have ALL 16MHz RC oscillator inside which can be used for PLL input clock.
+* No need of Extra connections.
+* On reset the 16 MHz internal RC oscillator is selected as the default CPU clock. The application can then select as system clock either the RC oscillator or an external 4-26 MHz clock source.   
+* This clock can be monitored for failure. If a failure is detected, the system automatically switches back to the internal RC oscillator and a software interrupt is generated.    
+* This results in the delay of message and may lead to error.Finally, message omissions and process crashes contribute to the difficulty of the clock. Such a bound cannot be guaranteed in asynchronous distributed systems which are characterized by having no a priori known maximum message transmission delay.   
+* In order to prevent these problems we used internal clock in which a software interrupt cannot be generated.
+### Why not External clock?
+* The oscillator frequency only ranges between 4MHz to 26MHz.   
+* Need one Resistor , two Capacitors  and a crystal to  design.   
+* Need more efforts to connect near to the Micro controller.
+
 
 
