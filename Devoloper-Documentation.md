@@ -70,7 +70,7 @@ Pull-up resistors are resistors used in logic circuits to ensure a well-defined 
 In bipolar logic families which operate at operating at 5V, the typical pull-up resistor value is 1-5 kΩ.   
 ### Pull up Resistor Value Calculation
 A strong pull-up (small resistor) prevents the I2C pin on an IC from being able to drive low. The VOL level that can be read as a valid logical low by the input buffers of an IC determines the minimum pull-up resistance [RP (min)]. RP (min) is a function of VCC, VOL (max), and IOL.   
-R_pmin=(Vcc-Vol(max) )/Iol(max)[http://www.ti.com/lit/an/slva689/slva689.pdf]     
+[R_pmin=(Vcc-Vol(max) )/Iol(max)](http://www.ti.com/lit/an/slva689/slva689.pdf)     
 Rpmin	=Minimum resistor value    
 Vcc	= Input voltage   
 Vol	= Voltage output    
