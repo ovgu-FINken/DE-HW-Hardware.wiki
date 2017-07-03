@@ -15,3 +15,8 @@ For fast computing, large number of timer and ADC's then ARM is perfectly suitab
 ***
   ###
 The STM32F446RET6 Micro Controller devices are based on the high-performance ARM Cortex-M4 32-bit which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB & Ram 128kB.These devices have 64 terminals and support Flash Programability,can be surface mounted and Uses CMOS technology.
+***
+
+|Part Number|Qty|
+|------|----|
+
