@@ -61,6 +61,18 @@ The STM32F446RET6 Micro Controller devices are based on the high-performance ARM
 
 | I2C | USART/UART |SPI|  NRST | JTAG | SWD | ADC | BOOT |
 |----|----|---|----|----|----|---|----|
-
-
+***
+## I2C:
+It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. Out of Four I2C bus interfaces two are used that can operate in MultiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.
+Pull-up resistors of value 2KOhms are connected in series.
+### Why Pull up Resistor?
+Pull-up resistors are resistors used in logic circuits to ensure a well-defined logical level at a pin under all conditions. Digital logic circuits have three logic states: high, low and floating (or high impedance).Pull-up resistors are not a special kind of resistors; they are simple fixed-value resistors connected between the voltage supply (usually +5V) and the appropriate pin, which results in defining the input or output voltage in the absence of a driving signal.
+In bipolar logic families which operate at operating at 5V, the typical pull-up resistor value is 1-5 kΩ.   
+### Pull up Resistor Value Calculation
+A strong pull-up (small resistor) prevents the I2C pin on an IC from being able to drive low. The VOL level that can be read as a valid logical low by the input buffers of an IC determines the minimum pull-up resistance [RP (min)]. RP (min) is a function of VCC, VOL (max), and IOL.   
+R_pmin=(Vcc-Vol(max) )/Iol(max)[http://www.ti.com/lit/an/slva689/slva689.pdf]     
+Rpmin	=Minimum resistor value    
+Vcc	= Input voltage   
+Vol	= Voltage output    
+Iol 	= Induced current 
 
