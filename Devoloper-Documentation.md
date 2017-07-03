@@ -80,3 +80,38 @@ Rpmax	= Maximum resistor value
 Tr 	= Rise time of both SDA and SCL signals   
 Cb 	= Capacitive load for each bus line   
 We can select any available resistor value between Rpmin and Rpmax.The value we select should always be higher than Rpmin because of induced current.
+The capacitive load for each bus is calculated using the calculator 
+BOOT0
+BOOT1
+http://www.st.com/content/ccc/resource/technical/document/application_note/76/f9/c8/10/8a/33/4b/f0/DM00115714.pdf/files/DM00115714.pdf/jcr:content/translations/en.DM00115714.pdf
+
+We can select any available resistor value between Rpmin and Rpmax.
+## USART/UART
+The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
+Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
+USART1 is connected to IR Distance Sensor 
+UART4 is connected to Autopilot board.
+USART provides the interface necessary for communication with other serial devices. 
+A USART offers the option of synchronous mode. 
+Synchronous mode requires both data and a clock. 
+Asynchronous mode requires only data.
+### Additional Components and their Specifications 
+### Capacitors:
+The power supply pair (VDD/VSS, VDDA/VSSA...) decoupled with filtering ceramic capacitors These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation of the device.
+
+### Why decoupling Capacitor?
+A decoupling capacitor’s job is to suppress high-frequency noise in power supply signals. They take tiny voltage ripples, which could otherwise be harmful to delicate ICs, out of the voltage supply. A decoupling capacitor can briefly supply power at the correct voltage. They can temporarily act as a power source, bypassing the power supply.
+
+### Why different capacitors?
+ It’s not uncommon to use two or more different-valued, even different types of capacitors to bypass the power supply, because some capacitor values will be better than others at filtering out certain frequencies of noise.
+### Why Un-Polarized capacitors?
+A Un-polarized ("non polar") capacitor is a type of capacitor that has no implicit polarity it can be connected either way in a circuit. Ceramic, mica and some electrolytic capacitors are non-polarized. 
+### Why Polarized capacitor?
+A polarized ("polar") capacitor is a type of capacitor that have implicit polarity. It can only be connected one way in a circuit. Polarized capacitors are generally electrolytic.
+
+### Decisions made on Reading Data sheet of STM32F446RET6   
+* When we are using a Single V_CAP pin the Capacitance of external capacitor 4.7µF   
+* All main power (VDD, VDDA) and ground (VSS, VSSA) pins are connected to the external power supply, in the permitted range.   
+* VDDA and VSSA must are connected to VDD and VSS, respectively.   
+* The external capacitor on NRST placed as close as possible to the device.
+
