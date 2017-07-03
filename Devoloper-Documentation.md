@@ -55,6 +55,12 @@ The STM32F446RET6 Micro Controller devices are based on the high-performance ARM
 * The oscillator frequency only ranges between 4MHz to 26MHz.   
 * Need one Resistor , two Capacitors  and a crystal to  design.   
 * Need more efforts to connect near to the Micro controller.
+***
+## Interfaces Used in Micro controller for this project 
+
+
+| I2C | USART/UART |SPI|  NRST | JTAG | SWD | ADC | BOOT |
+|----|----|---|----|----|----|---|----|
 
 
 
