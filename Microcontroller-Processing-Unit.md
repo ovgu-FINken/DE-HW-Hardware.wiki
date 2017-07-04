@@ -13,15 +13,13 @@ The Microcontroller processing board is the main unit in which micro controller 
 1. Female Right angled Header connections (1 * 3& 1 * 4).
 # Printed Board #
 ## Front View ##
-![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%201.png) 
+![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Front%20View.png) 
+## Back View ##
+![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Back%20View.png)
 
 ## PIN Interfaces ## 
 ![Pin functions 1](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20frontview.jpg)
 
-## Back View ##
-![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%202.png)
-
-## PIN Interfaces ##
 ![Pin functions 2](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20backview.jpg)
 
 
