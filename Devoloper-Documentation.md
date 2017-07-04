@@ -114,3 +114,36 @@ A polarized ("polar") capacitor is a type of capacitor that have implicit polari
 * VDDA and VSSA must are connected to VDD and VSS, respectively.   
 * The external capacitor on NRST placed as close as possible to the device.
 
+## LED   
+D1, D3  are surface mounted Red LED’s. They have a forward DC current of 30mA providing forward voltage up to 2.6v and a reverse voltage of minimum 5v.These LED’s are connected to 3.3V and 5V in order to know current flow. The Led and GND are connected with the Resistors R7&R9 respectively.   
+D2,D4 it is a surface mount micro Green LED . It provides maximum forward voltage of 2.4V. Uses latest AllnGaP and INGaN technology.These LED’s are connected to PC0 and PC1 Resistors R8 and R10 are connected between GND and the LED.
+D5,D6,D7,D8 are WS2812B LED’s which are  intelligent control LED light sources that the control circuit and RGB chip are integrated in a package of 5050 components. It internal include intelligent digital port data latch and signal reshaping amplification drive circuit.
+### Why Resistor in LED?   
+To limit the current in the LED to a safe value we use resistors for LED’s.   
+
+
+Their resistor value for LED is estimated using the formula    
+R=((V-1.8)/I) ohms   
+R=Resistance to be calculated   
+V= Input Voltage    
+1.8 is the lowest power supply    
+I= induced current 
+### Voltage Regulator:   
+MP1700T-3002E/TT is the voltage regulator selected.   
+Why?   
+Because,    
+VIn Range  = 2.3V to 6.0V   
+VOut Range = 1.2V to 5.0V   
+* Low Drop Out voltage    
+* Standard out put options    
+* Stable with 1.0µF Ceramic output capacitor    
+* Short Circuit Protection.
+### Connectors:    
+* 1*4 female right angle conn header having 3 Amps current rating.    
+ Usage: UART and I2C   
+* 1*3 female right angle conn header having 3 Amps current rating.    
+Usage: ADC, RGB and power.   
+Reasons for choosing:   
+* Easy to connect   
+* Appropriate space for soldering.
+* Availability is Right angled and straight 
