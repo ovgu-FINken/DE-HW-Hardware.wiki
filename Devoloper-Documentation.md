@@ -87,7 +87,8 @@ Resistor for user Button and Reset button are calculated using the values in dat
 
 Resistors for BOOT0 and BOOT1 values are determined using the data sheet [AN4488](http://www.st.com/content/ccc/resource/technical/document/application_note/76/f9/c8/10/8a/33/4b/f0/DM00115714.pdf/files/DM00115714.pdf/jcr:content/translations/en.DM00115714.pdf)page number:27   
 
-### USART/UART
+## USART/UART
+   ###
 The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
 Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
 USART1 is connected to IR Distance Sensor 
@@ -172,8 +173,8 @@ Inputs:
 * Trace Length = 50.800mm   
 The trace width is calculated as follows:   
 First, the Area is calculated:   
-Area[mils^2] = (Current[Amps]/(k * (Temp_Rise[deg. C])^b))^(1/c)   
-                      = (2.5/0.048 * (10^0.44))^(1/0.725)   
+Area[mils^2] = (Current[Amps]/(k * (Temp_Rise[deg. C])^b))^(1/c)      
+             = (2.5/0.048 * (10^0.44))^(1/0.725)   
                       = 57.67   
 Then, the Width is calculated:   
 Width[mils] = Area[mils^2]/(Thickness[oz] * 1.378[mils/oz])   
@@ -201,4 +202,41 @@ Width[mils] = Area[mils^2]/(Thickness[oz] * 1.378[mils/oz])
 So, the required trace width for external layers = 0.150mm  
 For IPC-2221 external layers: k = 0.048, b = 0.44, c = 0.725    
 where k, b, and c are constants resulting from curve fitting to the IPC-2221 curves   
-The required trace widths are calculated from:[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
+The required trace widths are calculated from:[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
+### Why pololu voltage regulators are preferred?
+* Pololu is a step down voltage regulator.
+* They are switching regulators (also called switched-mode power supplies (SMPS) or DC-to-DC converters) with typical efficiencies between 80% and 93%, which is much more efficient than linear voltage regulators, especially when the difference between the input and output voltage is large.
+* These regulators have a power-save mode that activates at light loads and a low quiescent (no load) current draw, which make them well suited for applications that are run from a battery. 
+* The regulators feature short-circuit/over-current protection, and thermal shutdown helps prevent damage from overheating.   
+# Telemetry 
+Telemetry (deRFmega128-22A02) is the automatic measurement and wireless transmission of data from remote sources.   Telemetry Specifications:-
+* Board Length – 49.530 mm
+* Board Width – 39.370 mm
+* JTAG – It is a Programmable interface
+* 1*4 Socket strip angled – Used to connect Auto-pilot board.   
+**Calculation of trace width**   
+Inputs:
+* Current = 1 Amp
+* Thickness = 2oZ/ft^2
+* Temperature rise = 10 degree Celsius
+* Ambient temperature = 25 degree Celsius
+* Trace Length = 49.530mm   
+The trace width is calculated as follows:   
+First, the Area is calculated:   
+Area[mils^2] = (Current[Amps]/(k*(Temp_Rise[deg. C])^b))^(1/c)    
+                      = (1/0.048*(10^0.44))^(1/0.725)   
+                      = 16.29   
+Then, the Width is calculated:   
+Width[mils] = Area[mils^2]/(Thickness[oz]*1.378[mils/oz])   
+                    = 16.296 /2*1.378   
+                    = 5.912mils   
+                    = 0.150mm  
+So, the required trace width for external layers = 0.150mm   
+For IPC-2221 external layers: k = 0.048, b = 0.44, c = 0.725   
+where k, b, and c are constants resulting from curve fitting to the IPC-2221 curves      
+The required trace widths are calculated from:[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
+### Why Power Distribution Board and Telemetry is not placed on microcontroller processing board?   
+* Due to less Space
+* Easy Understanding 
+
+ 
