@@ -148,7 +148,19 @@ Usage: ADC, RGB and power.
 Reasons for choosing:   
 * Easy to connect   
 * Appropriate space for soldering.
-* Availability is Right angled and straight 
+* Availability is Right angled and straight   
+## Dimensions and Calculations.
+The Current Micro controller processing Board is having dimensions of 6 * 4.5 cm.   
+**Trace Width**    
+The required trace widths are calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
+using the following as inputs   
+Current = 2.5Amps       
+Thickness = 2.8 mill   
+Temperature rise = 10 degree Celsius      
+Ambient temperature = 25 degree Celsius      
+Trace Length = 70um        
+
+
 # **Power distribution board**
 * PDB distributes power throughout the quadcopter.
 * A voltage regulator on PDB provides a convenient way to power auxiliary equipment on quadcopter such as to LED's, WS2812B, JTAG, autopilot, sensors, telemetry and microcontroller.
