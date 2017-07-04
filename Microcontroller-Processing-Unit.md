@@ -31,7 +31,7 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 
 ## Design & Description ##
 
-![Schematic of Micro-Controller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Microcontroller%20Processing%20board-page-001%20(1).jpg)
+![Schematic of Micro-Controller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pdf)
 
 ## I2C ##   
 Two I2C bus interfaces are used that can opearte in multimaster and slave modes.These support the standard(up to 100KHz ) and fast (up to 400 KHz)modes.   
