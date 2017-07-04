@@ -159,7 +159,7 @@ PDB specifications:-
 * Resistivity of a copper trace is calculated by :-    
 R = ρ l/A   
 Where  ρ= 1.68×10−8 ohm meter.
-* Number of female header pins:- 6( 1*4), 1(1*2) and 4 GND pads.
+* Number of female header pins:- 6( 1 * 4), 1(1 * 2) and 4 GND pads.
 * Pololu Voltage regulators ( step-down)   
 D24V10F3 - 3.3V   
 D24V10F5 – 5V   
@@ -172,12 +172,12 @@ Inputs:
 * Trace Length = 50.800mm   
 The trace width is calculated as follows:   
 First, the Area is calculated:   
-Area[mils^2] = (Current[Amps]/(k*(Temp_Rise[deg. C])^b))^(1/c)   
-                      = (2.5/0.048*(10^0.44))^(1/0.725)   
+Area[mils^2] = (Current[Amps]/(k * (Temp_Rise[deg. C])^b))^(1/c)   
+                      = (2.5/0.048 * (10^0.44))^(1/0.725)   
                       = 57.67   
 Then, the Width is calculated:   
-Width[mils] = Area[mils^2]/(Thickness[oz]*1.378[mils/oz])   
-                    = 57.67/2*1.378    
+Width[mils] = Area[mils^2]/(Thickness[oz] * 1.378[mils/oz])   
+                    = 57.67/2 * 1.378    
                     = 20.92 mils   
                     = 0.532mm    
 So, the required trace width for external layers = 0.532mm      
@@ -190,12 +190,12 @@ where k, b, and c are constants resulting from curve fitting to the IPC-2221 cur
 * Trace Length = 50.800mm
 The trace width is calculated as follows:   
 First, the Area is calculated:    
-Area[mils^2] = (Current[Amps]/(k*(Temp_Rise[deg. C])^b))^(1/c)    
-                      = (1/0.048*(10^0.44))^(1/0.725)    
+Area[mils^2] = (Current[Amps]/(k * (Temp_Rise[deg. C])^b))^(1/c)    
+                      = (1/0.048 * (10^0.44))^(1/0.725)    
                       = 16.29   
 Then, the Width is calculated:    
-Width[mils] = Area[mils^2]/(Thickness[oz]*1.378[mils/oz])   
-                    = 16.296 /2*1.378   
+Width[mils] = Area[mils^2]/(Thickness[oz] * 1.378[mils/oz])   
+                    = 16.296 /2 * 1.378   
                     = 5.912mils   
                     = 0.150mm   
 So, the required trace width for external layers = 0.150mm  
