@@ -93,7 +93,7 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
 ## List of Components ##
 
 |Part Number|      Qty     |     Schematic Reference    |                 Description    |                   Use    |
-|-------------|------------|----------------------------|------------------------------------------------|--------------------------|
+|-----------|--------------|----------------------------|--------------------------------|--------------------------|
 | [STM32F446RET6](http://www.mouser.com/ds/2/389/stm32f446mc-956216.pdf) | 1 | U1 | It is a ARM®Cortex®-M4 32-bit  RISC core processor. It supports many advanced communication interfaces such as I2C, SPI, USART and UART etc.|Due to more interfaces, we decided to choose this microcontroller.| 
 | [TPSA475K016R2000](http://datasheet.octopart.com/TPSA475K016R2000-AVX-datasheet-65568172.pdf)| 2 | C6| It is a polarised capacitor having the value of 4.7uF. It has Low ESR series.  CV range: 0.15-1500μF / 2.5-50V.| This capacitor has Low ESR values.|   
 | 53261-0371| 1 | P7| It is a 3 pin Picoblade.| The plug-in is fixed i.e. mechanically secured and it cannot be reversed. In order to avoid damage to the components, this Picoblade is used.| 
