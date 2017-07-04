@@ -178,7 +178,7 @@ D24V10F3 - 3.3V
 D24V10F5 – 5V   
 ### Calculation of trace width   
 Inputs:   
-* Current = 2.5Amps   
+1) Current = 2.5Amps   
 * Thickness = 2oZ/ft^2   
 * Temperature rise = 10 degree Celsius   
 * Ambient temperature = 25 degree Celsius   
@@ -196,7 +196,8 @@ Width[mils] = Area[mils^2]/(Thickness[oz] * 1.378[mils/oz])
 So, the required trace width for external layers = 0.532mm      
 For IPC-2221 external layers: k = 0.048, b = 0.44, c = 0.725   
 where k, b, and c are constants resulting from curve fitting to the IPC-2221 curves   
-* Current = 1 Amp
+
+2) Current = 1 Amp
 * Thickness = 2oZ/ft^2
 * Temperature rise = 10 degree Celsius
 * Ambient temperature = 25 degree Celsius
@@ -213,8 +214,10 @@ Width[mils] = Area[mils^2]/(Thickness[oz] * 1.378[mils/oz])
                     = 0.150mm   
 So, the required trace width for external layers = 0.150mm  
 For IPC-2221 external layers: k = 0.048, b = 0.44, c = 0.725    
-where k, b, and c are constants resulting from curve fitting to the IPC-2221 curves   
-The required trace widths are calculated from:[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
+where k, b, and c are constants resulting from curve fitting to the IPC-2221 curves
+   
+The required trace widths are calculated from:[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
+  
 ### Why pololu voltage regulators are preferred?
 * Pololu is a step down voltage regulator.
 * They are switching regulators (also called switched-mode power supplies (SMPS) or DC-to-DC converters) with typical efficiencies between 80% and 93%, which is much more efficient than linear voltage regulators, especially when the difference between the input and output voltage is large.
