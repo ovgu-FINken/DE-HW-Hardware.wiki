@@ -78,14 +78,14 @@ Iol 	= Induced current
 [Rpmax   =Tr/(0.8473*Cb )](https://rheingoldheavy.com/i2c-pull-resistors/)   
 Rpmax	= Maximum resistor value    
 Tr 	= Rise time of both SDA and SCL signals   
-Cb 	= Capacitive load for each bus line   
-We can select any available resistor value between Rpmin and Rpmax.The value we select should always be higher than Rpmin because of induced current.
-The capacitive load for each bus is calculated using the calculator 
-BOOT0
-BOOT1
-http://www.st.com/content/ccc/resource/technical/document/application_note/76/f9/c8/10/8a/33/4b/f0/DM00115714.pdf/files/DM00115714.pdf/jcr:content/translations/en.DM00115714.pdf
+Cb 	= Capacitive load for each bus line    
+The capacitive load for each bus is calculated using the calculator [WWW.Calculator.de]    
+We can select any available resistor value between Rpmin and Rpmax.The resistor which  we select should always be higher than Rpmin because of burnout issues.   
+We can select any available resistor value between Rpmin and Rpmax.   
+Resistor for user Button and Reset button are calculated using the values in data sheet of [STM32](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)page number:123 
 
-We can select any available resistor value between Rpmin and Rpmax.
+Resistors for BOOT0 and BOOT1 values are determined using the data sheet [AN4488](http://www.st.com/content/ccc/resource/technical/document/application_note/76/f9/c8/10/8a/33/4b/f0/DM00115714.pdf/files/DM00115714.pdf/jcr:content/translations/en.DM00115714.pdf)page number:27   
+
 ## USART/UART
 The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
 Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
@@ -107,11 +107,10 @@ A decoupling capacitor’s job is to suppress high-frequency noise in power supp
 ### Why Un-Polarized capacitors?
 A Un-polarized ("non polar") capacitor is a type of capacitor that has no implicit polarity it can be connected either way in a circuit. Ceramic, mica and some electrolytic capacitors are non-polarized. 
 ### Why Polarized capacitor?
-A polarized ("polar") capacitor is a type of capacitor that have implicit polarity. It can only be connected one way in a circuit. Polarized capacitors are generally electrolytic.
-
-### Decisions made on Reading Data sheet of STM32F446RET6   
-* When we are using a Single V_CAP pin the Capacitance of external capacitor 4.7µF   
-* All main power (VDD, VDDA) and ground (VSS, VSSA) pins are connected to the external power supply, in the permitted range.   
+A polarized ("polar") capacitor is a type of capacitor that have implicit polarity. It can only be connected one way in a circuit. Polarized capacitors are generally electrolytic.    
+ ### Decisions made on Reading Data sheet of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)   
+* When we are using a Single V_CAP pin the Capacitance of external capacitor 4.7µF (Pg no:79)  
+* All main power (VDD, VDDA) and ground (VSS, VSSA) pins are connected to the external power supply, in the permitted range. (Pg no:146)  
 * VDDA and VSSA must are connected to VDD and VSS, respectively.   
 * The external capacitor on NRST placed as close as possible to the device.
 
