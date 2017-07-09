@@ -1,18 +1,24 @@
 # **Microcontroller Processing Board**
 
 ***
+## Why STM32?
+* STM provide a massive set of libraries for each of their processors. 
+* STM32 have the Read protect functionality, which can help you protect your IP to some extent.
+* STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
+* The STM32 platform provide debugging capability which severely limits the development of more complex systems.
+* Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.
+* This component family includes dozens of distinct con- figurations providing wide-ranging choices in memory sizes, available peripherals, performance, and power. 
+* Supports a real-time operating system.
+* The components are sufficiently inexpensive.
+* The STM32 is cheaper and compatible with our requirement.
+* We had selected Package	LQFP 64 10x10x0.5mm because it perfectly met our requirement.
+
 ### Why Internal Clock?
-* Internal synchronization is usually done through sync protocols which allow a compute cluster to sync up their local clocks. The machines agree on using a common time.
-* STM32F446 series MCUs have ALL 16MHz RC oscillator inside which can be used for PLL input clock.
-* No need of Extra connections.
-* On reset the 16 MHz internal RC oscillator is selected as the default CPU clock. The application can then select as system clock either the RC oscillator or an external 4-26 MHz clock source.   
-* This clock can be monitored for failure. If a failure is detected, the system automatically switches back to the internal RC oscillator and a software interrupt is generated.    
-* This results in the delay of message and may lead to error.Finally, message omissions and process crashes contribute to the difficulty of the clock. Such a bound cannot be guaranteed in asynchronous distributed systems which are characterized by having no a priori known maximum message transmission delay.   
-* In order to prevent these problems we used internal clock in which a software interrupt cannot be generated.
-### Why not External clock?
-* The oscillator frequency only ranges between 4MHz to 26MHz.   
-* Need one Resistor , two Capacitors  and a crystal to  design.   
+We had opted for internal clock because if we use external clock then it has the following conditions 
+* The oscillator frequency only ranges between 4MHz to 26MHz.
+* Need one Resistor , two Capacitors and a crystal to design.
 * Need more efforts to connect near to the Micro controller.
+
 ***
 ## Interfaces Used in Micro controller for this project 
 
