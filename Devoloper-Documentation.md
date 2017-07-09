@@ -14,9 +14,9 @@
 * We had selected Package	LQFP 64 10x10x0.5mm because it perfectly met our requirement.
 
 ### Why Internal Clock?
-We had opted for internal clock because if we use external clock then it has the following conditions 
+We opted for internal clock because if we use external clock then it has the following conditions 
 * The oscillator frequency only ranges between 4MHz to 26MHz.
-* Need one Resistor , two Capacitors and a crystal to design.
+* Need for one Resistor , two Capacitors and a crystal to design.
 * Need more efforts to connect near to the Micro controller.
 
 ***
@@ -62,7 +62,14 @@ In order to eliminate a higher speed because of smaller RC delay, and a larger l
 * Synchronous mode requires both data and a clock. 
 * Asynchronous mode requires only data.
 ## SPI   
-
+* SPI1 can communicate at up to 45 Mbits/s.
+* The 3-bit prescaler gives 8 master mode frequencies and the frame is configurable to 8 bits or 16 bits. 
+* The hardware CRC generation/verification supports basic SD Card/MMC modes.
+SPI1 is connected to Ranging Sensor.
+* Arbitrary choice of message size, content, and purpose
+* Extremely simple hardware interfacing & software implementation
+* Typically lower power requirements,no need of Transceivers
+* Signals are unidirectional
 ## Additional Components and their Specifications 
 ### Capacitors:
 The power supply pair (VDD/VSS, VDDA/VSSA...) decoupled with filtering ceramic capacitors These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation of the device.
