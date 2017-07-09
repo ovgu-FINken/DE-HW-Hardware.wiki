@@ -28,38 +28,41 @@ We had opted for internal clock because if we use external clock then it has the
 ***
 ## I2C:
 It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. Out of Four I2C bus interfaces two are used that can operate in MultiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.
-Pull-up resistors of value 2KOhms are connected in series.
-### Why Pull up Resistor?
-Pull-up resistors are resistors used in logic circuits to ensure a well-defined logical level at a pin under all conditions. Digital logic circuits have three logic states: high, low and floating (or high impedance).Pull-up resistors are not a special kind of resistors; they are simple fixed-value resistors connected between the voltage supply (usually +5V) and the appropriate pin, which results in defining the input or output voltage in the absence of a driving signal.
-In bipolar logic families which operate at operating at 5V, the typical pull-up resistor value is 1-5 kΩ.   
+It is used for Sonar sensor and Optical flow sensor.    
 ### Pull up Resistor Value Calculation
 A strong pull-up (small resistor) prevents the I2C pin on an IC from being able to drive low. The VOL level that can be read as a valid logical low by the input buffers of an IC determines the minimum pull-up resistance [RP (min)]. RP (min) is a function of VCC, VOL (max), and IOL.   
 [R_pmin=(Vcc-Vol(max) )/Iol(max)](http://www.ti.com/lit/an/slva689/slva689.pdf)     
 Rpmin	=Minimum resistor value    
-Vcc	= Input voltage   
+Vcc	= Input voltage    
 Vol	= Voltage output    
 Iol 	= Induced current   
-[Rpmax   =Tr/(0.8473*Cb )](https://rheingoldheavy.com/i2c-pull-resistors/)   
-Rpmax	= Maximum resistor value    
-Tr 	= Rise time of both SDA and SCL signals   
-Cb 	= Capacitive load for each bus line    
-The capacitive load for each bus is calculated using the calculator [WWW.Calculator.de]    
-We can select any available resistor value between Rpmin and Rpmax.The resistor which  we select should always be higher than Rpmin because of burnout issues.   
-We can select any available resistor value between Rpmin and Rpmax.   
-Resistor for user Button and Reset button are calculated using the values in data sheet of [STM32](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)page number:123 
-
-Resistors for BOOT0 and BOOT1 values are determined using the data sheet [AN4488](http://www.st.com/content/ccc/resource/technical/document/application_note/76/f9/c8/10/8a/33/4b/f0/DM00115714.pdf/files/DM00115714.pdf/jcr:content/translations/en.DM00115714.pdf)page number:27   
+[V=I.R](https://learn.sparkfun.com/tutorials/pull-up-resistors)   
+Rpmax=V/I      
+Rpmax=Maximum resistor value    
+V=Voltage   
+I= Induced Current   
+By calculating we had the values Rpmin=1533ohms;Rpmax=2500ohms.   
+ Rpmin<R<Rpmax   
+Where R is the required resistor value.     
+We can select any value between Rpmin and Rpmax as R but eventually it should satisfy the trade-off between Speed and Power supply.    
+We had the options of available resistors  like 1.8Kohms,2.0Kohms,2.2Kohms.   
+Since 1.8Kohms is very much near to Rpmin and 2.2kohms is near to Rpmax which eventually creates  strong pull-up and  a weak pull-up.   
+In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption we selected 2K ohms resistor which gives the best output.   
+   
+# Resistors for BOOT0 and BOOT1 values are determined using the data sheet [AN4488](http://www.st.com/content/ccc/resource/technical/document/application_note/76/f9/c8/10/8a/33/4b/f0/DM00115714.pdf/files/DM00115714.pdf/jcr:content/translations/en.DM00115714.pdf)page number:27   
 
 ## USART/UART
    ###
-The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
-Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
-USART1 is connected to IR Distance Sensor 
-UART4 is connected to Autopilot board.
-USART provides the interface necessary for communication with other serial devices. 
-A USART offers the option of synchronous mode. 
-Synchronous mode requires both data and a clock. 
-Asynchronous mode requires only data.
+* The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
+* Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
+* USART1 is connected to IR Distance Sensor 
+* UART4 is connected to Autopilot board.
+* USART provides the interface necessary for communication with other serial devices. 
+* A USART offers the option of synchronous mode. 
+* Synchronous mode requires both data and a clock. 
+* Asynchronous mode requires only data.
+## SPI   
+
 ## Additional Components and their Specifications 
 ### Capacitors:
 The power supply pair (VDD/VSS, VDDA/VSSA...) decoupled with filtering ceramic capacitors These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation of the device.
