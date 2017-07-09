@@ -21,15 +21,13 @@ We opted for internal clock because if we use external clock then it has the fol
 
 ***
 ## Interfaces Used in Micro controller for this project 
-
-
-| I2C | USART/UART |SPI|  NRST | JTAG | SWD | ADC | BOOT |
-|----|----|---|----|----|----|---|----|
-***
 ## I2C:
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
 * It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. 
-* Out of Four I2C bus interfaces two are used that can operate in MultiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.
+* Out of Four I2C bus interfaces two are used that can operate in MultiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.   
+* I2C requires a mere two wires but those two wires can support up to 1008 slave devices.
+* I2C can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
+* It can be fairly trivially implemented in software.
 ### Pull up Resistor Value Calculation
 A strong pull-up (small resistor) prevents the I2C pin on an IC from being able to drive low. The VOL level that can be read as a valid logical low by the input buffers of an IC determines the minimum pull-up resistance [RP (min)]. RP (min) is a function of VCC, VOL (max), and IOL.   
 [R_pmin=(Vcc-Vol(max) )/Iol(max)](http://www.ti.com/lit/an/slva689/slva689.pdf)     
@@ -68,7 +66,8 @@ onnected to IR Distance Sensor
 * Arbitrary choice of message size, content, and purpose
 * Extremely simple hardware interfacing & software implementation
 * Typically lower power requirements,no need of Transceivers
-* Signals are unidirectional
+* Signals are unidirectional   
+
 ## Additional Components and their Specifications 
 ### Capacitors:
 The power supply pair (VDD/VSS, VDDA/VSSA...) decoupled with filtering ceramic capacitors These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation of the device.
