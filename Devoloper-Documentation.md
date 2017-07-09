@@ -49,8 +49,7 @@ Since 1.8Kohms is very much near to Rpmin and 2.2kohms is near to Rpmax which ev
 In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption we selected 2K ohms resistor which gives the best output.   
 ## USART/UART
    ###
-* USART1 is c
-onnected to IR Distance Sensor 
+* USART1 is connected to IR Distance Sensor 
 * UART4 is connected to Autopilot board.
 * The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
 * Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
@@ -66,11 +65,28 @@ onnected to IR Distance Sensor
 * Arbitrary choice of message size, content, and purpose
 * Extremely simple hardware interfacing & software implementation
 * Typically lower power requirements,no need of Transceivers
-* Signals are unidirectional   
+* Signals are unidirectional  
+## JTAG
+* The JTAG connection provides direct access to the otherwise hidden CPU core
+* The JTAG interface consumes no system I/O ports
+* The JTAG debug method uses little or no system memory allocation
+* There is no monitor to crash along with a system crash
+* The JTAG connection does not require target system power
+* A JTAG debug session can reset and/or initialize the system
+## BOOT
+## Decoupling capacitors
+* The power supply pair (VDD/VSS, VDDA/VSSA...) decoupled with filtering ceramic capacitors These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation of the device.
+## LED
+D1, D3  are surface mounted Red LED’s. They have a forward DC current of 30mA providing forward voltage up to 2.6v and a reverse voltage of minimum 5v.These LED’s are connected to 3.3V and 5V in order to know current flow. The Led and GND are connected with the Resistors R7&R9 respectively.   
+D2,D4 it is a surface mount micro Green LED . It provides maximum forward voltage of 2.4V. Uses latest AllnGaP and INGaN technology.These LED’s are connected to PC0 and PC1 Resistors R8 and R10 are connected between GND and the LED.
+D5,D6,D7,D8 are WS2812B LED’s which are  intelligent control LED light sources that the control circuit and RGB chip are integrated in a package of 5050 components. It internal include intelligent digital port data latch and signal reshaping amplification drive circuit.
+
+
+ 
 
 ## Additional Components and their Specifications 
 ### Capacitors:
-The power supply pair (VDD/VSS, VDDA/VSSA...) decoupled with filtering ceramic capacitors These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation of the device.
+
 
 ### Why decoupling Capacitor?
 A decoupling capacitor’s job is to suppress high-frequency noise in power supply signals. They take tiny voltage ripples, which could otherwise be harmful to delicate ICs, out of the voltage supply. A decoupling capacitor can briefly supply power at the correct voltage. They can temporarily act as a power source, bypassing the power supply.
