@@ -27,8 +27,9 @@ We opted for internal clock because if we use external clock then it has the fol
 |----|----|---|----|----|----|---|----|
 ***
 ## I2C:
-It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. Out of Four I2C bus interfaces two are used that can operate in MultiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.
-It is used for Sonar sensor and Optical flow sensor.    
+* I2C is connected to  Sonar sensor and Optical flow sensor.   
+* It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. 
+* Out of Four I2C bus interfaces two are used that can operate in MultiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.
 ### Pull up Resistor Value Calculation
 A strong pull-up (small resistor) prevents the I2C pin on an IC from being able to drive low. The VOL level that can be read as a valid logical low by the input buffers of an IC determines the minimum pull-up resistance [RP (min)]. RP (min) is a function of VCC, VOL (max), and IOL.   
 [R_pmin=(Vcc-Vol(max) )/Iol(max)](http://www.ti.com/lit/an/slva689/slva689.pdf)     
@@ -48,24 +49,22 @@ We can select any value between Rpmin and Rpmax as R but eventually it should sa
 We had the options of available resistors  like 1.8Kohms,2.0Kohms,2.2Kohms.   
 Since 1.8Kohms is very much near to Rpmin and 2.2kohms is near to Rpmax which eventually creates  strong pull-up and  a weak pull-up.   
 In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption we selected 2K ohms resistor which gives the best output.   
-   
-# Resistors for BOOT0 and BOOT1 values are determined using the data sheet [AN4488](http://www.st.com/content/ccc/resource/technical/document/application_note/76/f9/c8/10/8a/33/4b/f0/DM00115714.pdf/files/DM00115714.pdf/jcr:content/translations/en.DM00115714.pdf)page number:27   
-
 ## USART/UART
    ###
+* USART1 is c
+onnected to IR Distance Sensor 
+* UART4 is connected to Autopilot board.
 * The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
 * Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
-* USART1 is connected to IR Distance Sensor 
-* UART4 is connected to Autopilot board.
 * USART provides the interface necessary for communication with other serial devices. 
 * A USART offers the option of synchronous mode. 
 * Synchronous mode requires both data and a clock. 
 * Asynchronous mode requires only data.
 ## SPI   
+* SPI1 is connected to Ranging Sensor.
 * SPI1 can communicate at up to 45 Mbits/s.
 * The 3-bit prescaler gives 8 master mode frequencies and the frame is configurable to 8 bits or 16 bits. 
-* The hardware CRC generation/verification supports basic SD Card/MMC modes.
-SPI1 is connected to Ranging Sensor.
+* The hardware CRC generation/verification supports basic SD Card/MMC modes.   
 * Arbitrary choice of message size, content, and purpose
 * Extremely simple hardware interfacing & software implementation
 * Typically lower power requirements,no need of Transceivers
