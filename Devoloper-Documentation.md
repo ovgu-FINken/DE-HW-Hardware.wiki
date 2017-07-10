@@ -137,15 +137,19 @@ Reasons for choosing:
 * Appropriate space for soldering.
 * Availability is Right angled and straight   
 ## Dimensions and Calculations.
-The Current Micro controller processing Board is having dimensions of 6 * 4.5 cm.   
+The Current Micro controller processing Board Dimensions
+* Board length = 60.000 mm  
+* Board width = 45.000 mm
 **Trace Width**    
-The required trace widths are calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
-using the following as inputs   
-Current = 2.5Amps       
-Thickness = 2.8 mill   
+Inputs:-
+Current = 1 Amp       
+Thickness = 2oZ/ft^2   
 Temperature rise = 10 degree Celsius      
 Ambient temperature = 25 degree Celsius      
-Trace Length = 70um        
+Trace Length = 60.000 mm
+Output:-
+The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
+Trace width = 0.150 mm          
 
 
 # **Power distribution board**
@@ -156,9 +160,6 @@ Trace Length = 70um
 PDB specifications:-
 * Board Length - 50.800mm
 * Board Width - 30.400mm
-* Resistivity of a copper trace is calculated by :-    
-R = ρ l/A   
-Where  ρ= 1.68×10−8 ohm meter.
 * Number of female header pins:- 6( 1 * 4), 1(1 * 2) and 4 GND pads.
 * Pololu Voltage regulators ( step-down)   
 D24V10F3 - 3.3V   
@@ -170,40 +171,18 @@ Inputs:
 * Temperature rise = 10 degree Celsius   
 * Ambient temperature = 25 degree Celsius   
 * Trace Length = 50.800mm   
-The trace width is calculated as follows:   
-First, the Area is calculated:   
-Area[mils^2] = (Current[Amps]/(k * (Temp_Rise[deg. C])^b))^(1/c)      
-             = (2.5/0.048 * (10^0.44))^(1/0.725)   
-                      = 57.67   
-Then, the Width is calculated:   
-Width[mils] = Area[mils^2]/(Thickness[oz] * 1.378[mils/oz])   
-                    = 57.67/2 * 1.378    
-                    = 20.92 mils   
-                    = 0.532mm    
+Output:-
+The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)  
 So, the required trace width for external layers = 0.532mm      
-For IPC-2221 external layers: k = 0.048, b = 0.44, c = 0.725   
-where k, b, and c are constants resulting from curve fitting to the IPC-2221 curves   
 
 2) Current = 1 Amp
 * Thickness = 2oZ/ft^2
 * Temperature rise = 10 degree Celsius
 * Ambient temperature = 25 degree Celsius
-* Trace Length = 50.800mm
-The trace width is calculated as follows:   
-First, the Area is calculated:    
-Area[mils^2] = (Current[Amps]/(k * (Temp_Rise[deg. C])^b))^(1/c)    
-                      = (1/0.048 * (10^0.44))^(1/0.725)    
-                      = 16.29   
-Then, the Width is calculated:    
-Width[mils] = Area[mils^2]/(Thickness[oz] * 1.378[mils/oz])   
-                    = 16.296 /2 * 1.378   
-                    = 5.912mils   
-                    = 0.150mm   
+* Trace Length = 50.800mm  
+Output:-  
+The required trace widths are calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
 So, the required trace width for external layers = 0.150mm  
-For IPC-2221 external layers: k = 0.048, b = 0.44, c = 0.725    
-where k, b, and c are constants resulting from curve fitting to the IPC-2221 curves
-   
-The required trace widths are calculated from:[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
   
 ### Why pololu voltage regulators are preferred?
 * Pololu is a step down voltage regulator.
