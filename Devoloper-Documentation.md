@@ -66,48 +66,51 @@ In order to eliminate a higher speed because of smaller RC delay, and a larger l
 * Extremely simple hardware interfacing & software implementation
 * Typically lower power requirements,no need of Transceivers
 * Signals are unidirectional  
-## JTAG
+## BOOT
+* The embedded boot loader is located in the System memory and is programmed by ST during production.
+* It is used to reprogram the Flash memory using one of the following serial interfaces.
+* Boot from user Flash or system memory or embedded SRAM
+* BOOT0 and BOOT1 are connected to VDD via Resistor on order to never leave them floating.  
+* In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
+## Debug management
+* The Host/Target interface is the hardware equipment that connects the host to the application board. 
+* SWJ debug port (serial wire and JTAG) debug port that combines a JTAG-DP (5-pin) interface and a SW-DP (2-pin) interface.
+* The JTAG debug port (JTAG-DP) provides a 5-pin standard JTAG interface to the AHPAPport
+* JTAG connector - for programming and debugging.
 * The JTAG connection provides direct access to the otherwise hidden CPU core
 * The JTAG interface consumes no system I/O ports
 * The JTAG debug method uses little or no system memory allocation
-* There is no monitor to crash along with a system crash
 * The JTAG connection does not require target system power
 * A JTAG debug session can reset and/or initialize the system
-## BOOT
-## Decoupling capacitors
-* The power supply pair (VDD/VSS, VDDA/VSSA...) decoupled with filtering ceramic capacitors These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation of the device.
-## LED
-D1, D3  are surface mounted Red LED’s. They have a forward DC current of 30mA providing forward voltage up to 2.6v and a reverse voltage of minimum 5v.These LED’s are connected to 3.3V and 5V in order to know current flow. The Led and GND are connected with the Resistors R7&R9 respectively.   
-D2,D4 it is a surface mount micro Green LED . It provides maximum forward voltage of 2.4V. Uses latest AllnGaP and INGaN technology.These LED’s are connected to PC0 and PC1 Resistors R8 and R10 are connected between GND and the LED.
-D5,D6,D7,D8 are WS2812B LED’s which are  intelligent control LED light sources that the control circuit and RGB chip are integrated in a package of 5050 components. It internal include intelligent digital port data latch and signal reshaping amplification drive circuit.
-
-
- 
-
-## Additional Components and their Specifications 
-### Capacitors:
-
-
-### Why decoupling Capacitor?
-A decoupling capacitor’s job is to suppress high-frequency noise in power supply signals. They take tiny voltage ripples, which could otherwise be harmful to delicate ICs, out of the voltage supply. A decoupling capacitor can briefly supply power at the correct voltage. They can temporarily act as a power source, bypassing the power supply.
-
-### Why different capacitors?
- It’s not uncommon to use two or more different-valued, even different types of capacitors to bypass the power supply, because some capacitor values will be better than others at filtering out certain frequencies of noise.
-### Why Un-Polarized capacitors?
-A Un-polarized ("non polar") capacitor is a type of capacitor that has no implicit polarity it can be connected either way in a circuit. Ceramic, mica and some electrolytic capacitors are non-polarized. 
-### Why Polarized capacitor?
-A polarized ("polar") capacitor is a type of capacitor that have implicit polarity. It can only be connected one way in a circuit. Polarized capacitors are generally electrolytic.    
- ### Decisions made on Reading Data sheet of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)   
-* When we are using a Single V_CAP pin the Capacitance of external capacitor 4.7µF (Pg no:79)  
-* All main power (VDD, VDDA) and ground (VSS, VSSA) pins are connected to the external power supply, in the permitted range. (Pg no:146)  
-* VDDA and VSSA must are connected to VDD and VSS, respectively.   
+## Tactile Switch
+* The NRST pin input driver uses CMOS technology.
+* It is connected to a permanent pull-up resistor, RPU
+* NRST connection includes a 100nF capacitor to ground.
 * The external capacitor on NRST placed as close as possible to the device.
+* The reset network protects the device against parasitic resets.
+* The user must ensure that the level on the NRST pin can go below the VIL(NRST) max level 3.6V and above1.7V.Otherwise the reset is not taken into account by the device.
+## Power Supply Scheme
+* The V_DD pins must be connected to VDD with external decoupling capacitors: one single Tantalum or Ceramic capacitor (min. 4.7 μF typ.10 μF) for the package + one 100 nF Ceramic capacitor for each V_DD pin.
+* The VBAT pin can be connected to the external battery (1.65 V < VBAT < 3.6 V). If no external battery is used, it is recommended to connect this pin to VDD with a 100 nF external ceramic decoupling capacitor.
+* The V_DDA pin must be connected to two external decoupling capacitors (100 nF Ceramic + 1 μF Tantalum or Ceramic).
+* The V_REF+ pin can be connected to the VDDA external power supply. When external reference voltage is applied on VREF+, a 100 nF and a 1 μF capacitors must be connected on this pin. In all cases, VREF+ must be kept between (V_DDA-1.2 V) and VDDA with minimum of 1.7 V.
+* These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation of the 
+* When the voltage regulator is enabled, VCAP1 pins must be connected to  1*4.7 μF LowESR < 1Ω Ceramic capacitor.
+VBAT_1
+The VBAT pin allows to power the device VBAT domain from an external battery, an external supercapacitor, or from VDD when no external battery and an external supercapacitor are present.
+VBAT operation is activated when VDD is not present.
+The VBAT pin supplies the RTC, the backup registers and the backup SRAM.
+When PDR_ON pin is not connected to VDD (Internal Reset OFF), the VBAT functionality is no more available and VBAT pin should be connected to VDD.
+
+
+## LED
+D1, D3 are surface mounted Red LED’s. 
+D2, D4 it is a surface mount micro Green LED 
+D5,D6,D7,D8 are WS2812B LED’s which are  intelligent control LED light sources that the control circuit and RGB chip are integrated in a package of 5050 components. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.
+
 
 ## LED   
-D1, D3  are surface mounted Red LED’s. They have a forward DC current of 30mA providing forward voltage up to 2.6v and a reverse voltage of minimum 5v.These LED’s are connected to 3.3V and 5V in order to know current flow. The Led and GND are connected with the Resistors R7&R9 respectively.   
-D2,D4 it is a surface mount micro Green LED . It provides maximum forward voltage of 2.4V. Uses latest AllnGaP and INGaN technology.These LED’s are connected to PC0 and PC1 Resistors R8 and R10 are connected between GND and the LED.
-D5,D6,D7,D8 are WS2812B LED’s which are  intelligent control LED light sources that the control circuit and RGB chip are integrated in a package of 5050 components. It internal include intelligent digital port data latch and signal reshaping amplification drive circuit.
-### Why Resistor in LED?   
+
 To limit the current in the LED to a safe value we use resistors for LED’s.   
 
 
