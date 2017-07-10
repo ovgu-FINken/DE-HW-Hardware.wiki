@@ -132,7 +132,7 @@ Usage: ADC, RGB and power.
 Reasons for choosing:   
 * Easy to connect   
 * Appropriate space for soldering.
-* Availability is Right angled and straight   
+* Availability in Right angled and straight   
 ## Dimensions and Calculations.   
 The Current Micro controller processing Board Dimensions   
 * Board length = 60.000 mm  
