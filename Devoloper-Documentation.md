@@ -121,11 +121,11 @@ D2, D4 it is a surface mount micro Green LED
 D5,D6,D7,D8 are WS2812B LED’s which are  intelligent control LED light sources that the control circuit and RGB chip are integrated in a package of 5050 components. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
 To limit the current in the LED to a safe value we use resistors for LED’s.      
 Their resistor value for LED is estimated using the formula    
-R=((V-1.8)/I) ohms   
-R=Resistance to be calculated   
-V= Input Voltage    
-1.8 is the lowest power supply    
-I= induced current 
+R=((Vs-Vf)/I) ohms   
+R=Resistance to be calculated    
+i = LED forward current in Amps (found in the datasheet)   
+Vf = LED forward voltage drop in Volts (found in the datasheet)   
+Vs = supply voltage    
 ## Connectors:    
 * 1*4 female right angle conn header having 3 Amps current rating.    
  Usage: UART and I2C   
