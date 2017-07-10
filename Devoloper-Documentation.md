@@ -20,16 +20,16 @@ We opted for internal clock because if we use external clock then it has the fol
 * Need more efforts to connect near to the Micro controller.
 
 ***
-## Interfaces Used in Micro controller for this project 
+## Interfaces of  Micro controller. 
 ## I2C:
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
 * It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. 
 * Out of Four I2C bus interfaces two are used that can operate in MultiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.   
 * I2C requires a mere two wires but those two wires can support up to 1008 slave devices.
 * I2C can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
-* It can be fairly trivially implemented in software.
-### Pull up Resistor Value Calculation
-A strong pull-up (small resistor) prevents the I2C pin on an IC from being able to drive low. The VOL level that can be read as a valid logical low by the input buffers of an IC determines the minimum pull-up resistance [RP (min)]. RP (min) is a function of VCC, VOL (max), and IOL.   
+* It can be fairly trivially implemented in software.   
+****Pull up Resistor Value Calculation****   
+> A strong pull-up (small resistor) prevents the I2C pin on an IC from being able to drive low. The VOL level that can be read as a valid logical low by the input buffers of an IC determines the minimum pull-up resistance [RP (min)]. RP (min) is a function of VCC, VOL (max), and IOL.   
 [R_pmin=(Vcc-Vol(max) )/Iol(max)](http://www.ti.com/lit/an/slva689/slva689.pdf)     
 Rpmin	=Minimum resistor value    
 Vcc	= Input voltage    
@@ -89,6 +89,18 @@ In order to eliminate a higher speed because of smaller RC delay, and a larger l
 * The external capacitor on NRST placed as close as possible to the device.
 * The reset network protects the device against parasitic resets.
 * The user must ensure that the level on the NRST pin can go below the VIL(NRST) max level 3.6V and above1.7V.Otherwise the reset is not taken into account by the device.
+## Voltage Regulator:   
+MP1700T-3002E/TT is the voltage regulator selected.   
+Why?   
+Because,    
+VIn Range  = 2.3V to 6.0V   
+VOut Range = 1.2V to 5.0V   
+* Low Drop Out voltage    
+* Standard out put options    
+* Stable with 1.0µF Ceramic output capacitor    
+* Short Circuit Protection.
+
+***
 ## Power Supply Scheme
 * The V_DD pins must be connected to VDD with external decoupling capacitors: one single Tantalum or Ceramic capacitor (min. 4.7 μF typ.10 μF) for the package + one 100 nF Ceramic capacitor for each V_DD pin.
 * The VBAT pin can be connected to the external battery (1.65 V < VBAT < 3.6 V). If no external battery is used, it is recommended to connect this pin to VDD with a 100 nF external ceramic decoupling capacitor.
@@ -114,16 +126,6 @@ R=Resistance to be calculated
 V= Input Voltage    
 1.8 is the lowest power supply    
 I= induced current 
-## Voltage Regulator:   
-MP1700T-3002E/TT is the voltage regulator selected.   
-Why?   
-Because,    
-VIn Range  = 2.3V to 6.0V   
-VOut Range = 1.2V to 5.0V   
-* Low Drop Out voltage    
-* Standard out put options    
-* Stable with 1.0µF Ceramic output capacitor    
-* Short Circuit Protection.
 ## Connectors:    
 * 1*4 female right angle conn header having 3 Amps current rating.    
  Usage: UART and I2C   
