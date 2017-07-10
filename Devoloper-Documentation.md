@@ -116,16 +116,19 @@ When PDR_ON pin is not connected to VDD (Internal Reset OFF), the VBAT functiona
 
 
 ## LED
-D1, D3 are surface mounted Red LED’s      
-D2, D4 it is a surface mount micro Green LED    
+* D1, D3 are surface mounted Red LED’s      
+* D2, D4 it is a surface mount micro Green LED    
+* A typical red or green LED drops about 2 volts. 
+* Blue LEDs drop more, typically around 3 volts. 
+* In order to decrease the Voltage drop in the circuit we choosed only Red and Green.
 D5,D6,D7,D8 are WS2812B LED’s which are  intelligent control LED light sources that the control circuit and RGB chip are integrated in a package of 5050 components. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
 To limit the current in the LED to a safe value we use resistors for LED’s.      
 Their resistor value for LED is estimated using the formula    
-R=((Vs-Vf)/I) ohms   
-R=Resistance to be calculated    
-i = LED forward current in Amps (found in the datasheet)   
-Vf = LED forward voltage drop in Volts (found in the datasheet)   
-Vs = supply voltage    
+> R=((Vs-Vf)/I) ohms   
+> R=Resistance to be calculated    
+> i = LED forward current in Amps (found in the datasheet)   
+> Vf = LED forward voltage drop in Volts (found in the datasheet)   
+> Vs = supply voltage    
 ## Connectors:    
 * 1*4 female right angle conn header having 3 Amps current rating.    
  Usage: UART and I2C   
@@ -141,11 +144,11 @@ The Current Micro controller processing Board Dimensions
 * Board width = 45.000 mm   
 **Trace Width**    
 Inputs:-
-Current = 1 Amp       
-Thickness = 2oZ/ft^2   
-Temperature rise = 10 degree Celsius      
-Ambient temperature = 25 degree Celsius      
-Trace Length = 60.000 mm   
+> Current = 1 Amp       
+> Thickness = 2oZ/ft^2   
+> Temperature rise = 10 degree Celsius      
+> Ambient temperature = 25 degree Celsius      
+> Trace Length = 60.000 mm   
 Output:-
 The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)
 Trace width = 0.150mm          
