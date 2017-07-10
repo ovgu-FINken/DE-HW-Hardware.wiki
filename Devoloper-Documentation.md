@@ -173,7 +173,7 @@ Inputs:
 * Trace Length = 50.800mm   
 Output:-
 The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)  
-So, the required trace width for external layers = 0.532mm      
+Trace width = 0.532mm      
 
 2) Current = 1 Amp
 * Thickness = 2oZ/ft^2
@@ -181,8 +181,8 @@ So, the required trace width for external layers = 0.532mm
 * Ambient temperature = 25 degree Celsius
 * Trace Length = 50.800mm  
 Output:-  
-The required trace widths are calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
-So, the required trace width for external layers = 0.150mm  
+The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
+Trace width = 0.150mm  
   
 ### Why pololu voltage regulators are preferred?
 * Pololu is a step down voltage regulator.
