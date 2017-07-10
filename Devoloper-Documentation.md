@@ -147,9 +147,9 @@ Thickness = 2oZ/ft^2
 Temperature rise = 10 degree Celsius      
 Ambient temperature = 25 degree Celsius      
 Trace Length = 60.000 mm
+
 Output:-
-The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
-  
+The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
 Trace width = 0.150 mm          
 
 
@@ -172,9 +172,9 @@ Inputs:
 * Temperature rise = 10 degree Celsius   
 * Ambient temperature = 25 degree Celsius   
 * Trace Length = 50.800mm   
+
 Output:-
 The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
- 
 Trace width = 0.532mm      
 
 2) Current = 1 Amp
@@ -182,9 +182,9 @@ Trace width = 0.532mm
 * Temperature rise = 10 degree Celsius
 * Ambient temperature = 25 degree Celsius
 * Trace Length = 50.800mm  
+
 Output:-  
 The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
-
 Trace width = 0.150mm  
   
 ### Why pololu voltage regulators are preferred?
@@ -192,6 +192,7 @@ Trace width = 0.150mm
 * They are switching regulators (also called switched-mode power supplies (SMPS) or DC-to-DC converters) with typical efficiencies between 80% and 93%, which is much more efficient than linear voltage regulators, especially when the difference between the input and output voltage is large.
 * These regulators have a power-save mode that activates at light loads and a low quiescent (no load) current draw, which make them well suited for applications that are run from a battery. 
 * The regulators feature short-circuit/over-current protection, and thermal shutdown helps prevent damage from overheating.   
+
 # Telemetry 
 Telemetry (deRFmega128-22A02) is the automatic measurement and wireless transmission of data from remote sources.   Telemetry Specifications:-
 * Board Length – 49.530 mm
@@ -205,9 +206,9 @@ Inputs:
 * Temperature rise = 10 degree Celsius
 * Ambient temperature = 25 degree Celsius
 * Trace Length = 49.530mm   
+
 Output:-  
 The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
-
 Trace width = 0.150mm  
 
 ### Why Power Distribution Board and Telemetry is not placed on microcontroller processing board?   
