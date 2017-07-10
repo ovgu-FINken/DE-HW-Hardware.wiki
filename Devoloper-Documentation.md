@@ -184,6 +184,7 @@ Trace width = 0.532mm
 * Trace Length = 50.800mm  
 Output:-  
 The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
+
 Trace width = 0.150mm  
   
 ### Why pololu voltage regulators are preferred?
@@ -204,20 +205,11 @@ Inputs:
 * Temperature rise = 10 degree Celsius
 * Ambient temperature = 25 degree Celsius
 * Trace Length = 49.530mm   
-The trace width is calculated as follows:   
-First, the Area is calculated:   
-Area[mils^2] = (Current[Amps]/(k*(Temp_Rise[deg. C])^b))^(1/c)    
-                      = (1/0.048*(10^0.44))^(1/0.725)   
-                      = 16.29   
-Then, the Width is calculated:   
-Width[mils] = Area[mils^2]/(Thickness[oz]*1.378[mils/oz])   
-                    = 16.296 /2*1.378   
-                    = 5.912mils   
-                    = 0.150mm  
-So, the required trace width for external layers = 0.150mm   
-For IPC-2221 external layers: k = 0.048, b = 0.44, c = 0.725   
-where k, b, and c are constants resulting from curve fitting to the IPC-2221 curves      
-The required trace widths are calculated from:[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
+Output:-  
+The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
+
+Trace width = 0.150mm  
+
 ### Why Power Distribution Board and Telemetry is not placed on microcontroller processing board?   
 * Due to less Space
 * Easy Understanding 
