@@ -106,7 +106,7 @@ VOut Range = 1.2V to 5.0V
 * The VBAT pin can be connected to the external battery (1.65 V < VBAT < 3.6 V). If no external battery is used, it is recommended to connect this pin to VDD with a 100 nF external ceramic decoupling capacitor.
 * The V_DDA pin must be connected to two external decoupling capacitors (100 nF Ceramic + 1 μF Tantalum or Ceramic).
 * The V_REF+ pin can be connected to the VDDA external power supply. When external reference voltage is applied on VREF+, a 100 nF and a 1 μF capacitors must be connected on this pin. In all cases, VREF+ must be kept between (V_DDA-1.2 V) and VDDA with minimum of 1.7 V.
-* These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation of the 
+* These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation.
 * When the voltage regulator is enabled, VCAP1 pins must be connected to  1*4.7 μF LowESR < 1Ω Ceramic capacitor.
 VBAT_1
 The VBAT pin allows to power the device VBAT domain from an external battery, an external supercapacitor, or from VDD when no external battery and an external supercapacitor are present.
