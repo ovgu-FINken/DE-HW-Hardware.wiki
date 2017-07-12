@@ -1,3 +1,8 @@
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU.jpg)
+
+
+
+
 ## Overview ##
 The Microcontroller processing board is the main unit in which micro controller along with electrical components are placed.The STM32F446RET6 Micro controller is the main functional unit combined with appropriate capacitors, resistors and some important components.The components and connections that are placed on the board are the following:-
 1. STM32F446RET6
