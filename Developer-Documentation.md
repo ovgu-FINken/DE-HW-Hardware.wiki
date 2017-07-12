@@ -150,7 +150,7 @@ Inputs:-
 > Ambient temperature = 25 degree Celsius      
 > Trace Length = 60.000 mm   
 Output:-
-The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)
+The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
 Trace width = 0.150mm          
 
 
