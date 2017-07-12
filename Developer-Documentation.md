@@ -3,9 +3,9 @@
 ***
 ## Why STM32?
 * STM provide a massive set of libraries for each of their processors. 
-* STM32 have the Read protect functionality, which can help you protect your IP to some extent.
+* STM32 have the Read protect functionality, which can help to protect our  IP to some extent.
 * STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
-* The STM32 platform provide debugging capability which severely limits the development of more complex systems.
+* The STM32 platform provide debugging capability .
 * Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.
 * This component family includes dozens of distinct con- figurations providing wide-ranging choices in memory sizes, available peripherals, performance, and power. 
 * Supports a real-time operating system.
@@ -102,14 +102,14 @@ VOut Range = 1.2V to 5.0V
 
 ***
 ## Power Supply Scheme
-* The V_DD pins must be connected to VDD with external decoupling capacitors: one single Tantalum or Ceramic capacitor (min. 4.7 μF typ.10 μF) for the package + one 100 nF Ceramic capacitor for each V_DD pin.
-* The VBAT pin can be connected to the external battery (1.65 V < VBAT < 3.6 V). If no external battery is used, it is recommended to connect this pin to VDD with a 100 nF external ceramic decoupling capacitor.
-* The V_DDA pin must be connected to two external decoupling capacitors (100 nF Ceramic + 1 μF Tantalum or Ceramic).
-* The V_REF+ pin can be connected to the VDDA external power supply. When external reference voltage is applied on VREF+, a 100 nF and a 1 μF capacitors must be connected on this pin. In all cases, VREF+ must be kept between (V_DDA-1.2 V) and VDDA with minimum of 1.7 V.
+* The V_DD pins are connected to VDD with external decoupling capacitors. one single Tantalum or Ceramic capacitor (min. 4.7 μF typ.10 μF) for the package + one 100 nF Ceramic capacitor for each V_DD pin.
+* The VBAT pin is  connected to the external battery (1.65 V < VBAT < 3.6 V). If no external battery is used, it is recommended to connect this pin to VDD with a 100 nF external ceramic decoupling capacitor.
+* The V_DDA pin is connected to two external decoupling capacitors (100 nF Ceramic + 1 μF Tantalum or Ceramic).
+* The V_REF+ pin ís connected to the VDDA external power supply. When external reference voltage is applied on VREF+, a 100 nF and a 1 μF capacitors must be connected on this pin. In all cases, VREF+ must be kept between (V_DDA-1.2 V) and VDDA with minimum of 1.7 V.
 * These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation.
-* When the voltage regulator is enabled, VCAP1 pins must be connected to  1*4.7 μF LowESR < 1Ω Ceramic capacitor.
-VBAT_1
-The VBAT pin allows to power the device VBAT domain from an external battery, an external supercapacitor, or from VDD when no external battery and an external supercapacitor are present.
+* When the voltage regulator is enabled, VCAP1 pins is connected to  1*4.7 μF LowESR < 1Ω Ceramic capacitor.
+## VBAT_1
+The VBAT pin allows to power the device VBAT domain from an external battery, an external super capacitor, or from VDD when no external battery and an external super capacitor are present.
 VBAT operation is activated when VDD is not present.
 The VBAT pin supplies the RTC, the backup registers and the backup SRAM.
 When PDR_ON pin is not connected to VDD (Internal Reset OFF), the VBAT functionality is no more available and VBAT pin should be connected to VDD.
