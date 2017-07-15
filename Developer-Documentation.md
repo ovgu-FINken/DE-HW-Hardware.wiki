@@ -16,28 +16,25 @@ We opted for internal clock because if we use external clock then it has the fol
 ***
 ## Interfaces of  Micro controller. 
 ## I2C:
-I2C is used for  Sonar sensor and Optical flow sensor.     
-It makes simple and efficient communication possible between a micro controller and sensors.   
-It can be fairly trivially implemented in software.   
-****Pull up Resistor Value Calculation****   
-> A strong pull-up (small resistor) prevents the I2C pin on an IC from being able to drive low. The VOL level that can be read as a valid logical low by the input buffers of an IC determines the minimum pull-up resistance [RP (min)]. RP (min) is a function of VCC, VOL (max), and IOL.   
+I2C is used for  Sonar sensor and Optical flow sensor.       
+I2C also offers better support for communication with on-board devices that are accessed on an occasional basis.Since Sonar and optical Sensor are devices that are occasionally accessed and requires data transmission we have connected those devices to I2C interface.I2C interface be fairly trivially implemented in software.   
+****Pull up Resistor Value Calculation****     
 [R_pmin=(Vcc-Vol(max) )/Iol(max)](http://www.ti.com/lit/an/slva689/slva689.pdf)     
 Rpmin	=Minimum resistor value    
-Vcc	= Input voltage    
-Vol	= Voltage output    
+Vcc	= Input voltage  
+Vol	= Voltage output 
 Iol 	= Induced current   
-[V=I.R](https://learn.sparkfun.com/tutorials/pull-up-resistors)   
-Rpmax=V/I      
+_Input_: Vcc=5V; Vol=0.4V; Iol=3mA   
+_output_: Rpmin=1533 Ohms  
+Rpmax=(Tr/0.8473*Cb)    
 Rpmax=Maximum resistor value    
-V=Voltage   
-I= Induced Current   
-By calculating we had the values Rpmin=1533ohms;Rpmax=2500ohms.   
- Rpmin<R<Rpmax   
+Tr= Rise time of both SDA and SCL signals       
+Cb= Capacitive load for each bus line      
+_Input_: Tr=1000nS; Cb=400 pF   
+_Output_: Rpmax=2950 Ohms    
+By calculating we had the values Rpmin=1533ohms;Rpmax=2950ohms. Rpmin<R<Rpmax      
 Where R is the required resistor value.     
-We can select any value between Rpmin and Rpmax as R but eventually it should satisfy the trade-off between Speed and Power supply.    
-We had the options of available resistors  like 1.8Kohms,2.0Kohms,2.2Kohms.   
-Since 1.8Kohms is very much near to Rpmin and 2.2kohms is near to Rpmax which eventually creates  strong pull-up and  a weak pull-up.   
-In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption we selected 2K ohms resistor which gives the best output.   
+We can select any value between Rpmin and Rpmax as R but eventually it should satisfy the trade-off between Speed and Power supply.We had the options of available resistors  like 1.8Kohms,2.0Kohms,2.2Kohms and 2.7Kohms.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption we selected 2K ohms resistor.
 ## USART/UART
    ###
 * USART1 is connected to IR Distance Sensor 
