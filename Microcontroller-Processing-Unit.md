@@ -40,6 +40,7 @@ The STM32F446RET6 Micro Controller  devices are based on the high-performance AR
 which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support Flash Programability,can be surface mounted and Uses CMOS technology
 
 ## Design & Description ##
+![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
 ## I2C ##   
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
 * It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. 
