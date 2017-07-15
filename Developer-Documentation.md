@@ -1,17 +1,10 @@
 # **Microcontroller Processing Board**
 
 ***
-## Why STM32?
-* STM provide a massive set of libraries for each of their processors. 
-* STM32 have the Read protect functionality, which can help to protect our  IP to some extent.
-* STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
-* The STM32 platform provide debugging capability .
-* Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.
-* This component family includes dozens of distinct con- figurations providing wide-ranging choices in memory sizes, available peripherals, performance, and power. 
-* Supports a real-time operating system.
-* The components are sufficiently inexpensive.
-* The STM32 is cheaper and compatible with our requirement.
-* We had selected Package	LQFP 64 10x10x0.5mm because it perfectly met our requirement.
+## STM32   
+STM32F446RE6 Provides massive set of libraries.   
+It is cheap and  less than 10$.   
+The complex software can be easily implemented.   
 
 ### Why Internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions 
@@ -22,12 +15,9 @@ We opted for internal clock because if we use external clock then it has the fol
 ***
 ## Interfaces of  Micro controller. 
 ## I2C:
-* I2C is connected to  Sonar sensor and Optical flow sensor.   
-* It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. 
-* Out of Four I2C bus interfaces two are used that can operate in MultiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.   
-* I2C requires a mere two wires but those two wires can support up to 1008 slave devices.
-* I2C can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
-* It can be fairly trivially implemented in software.   
+I2C is used for  Sonar sensor and Optical flow sensor.     
+It makes simple and efficient communication possible between a micro controller and sensors.   
+It can be fairly trivially implemented in software.   
 ****Pull up Resistor Value Calculation****   
 > A strong pull-up (small resistor) prevents the I2C pin on an IC from being able to drive low. The VOL level that can be read as a valid logical low by the input buffers of an IC determines the minimum pull-up resistance [RP (min)]. RP (min) is a function of VCC, VOL (max), and IOL.   
 [R_pmin=(Vcc-Vol(max) )/Iol(max)](http://www.ti.com/lit/an/slva689/slva689.pdf)     
@@ -53,10 +43,7 @@ In order to eliminate a higher speed because of smaller RC delay, and a larger l
 * UART4 is connected to Autopilot board.
 * The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
 * Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
-* USART provides the interface necessary for communication with other serial devices. 
-* A USART offers the option of synchronous mode. 
-* Synchronous mode requires both data and a clock. 
-* Asynchronous mode requires only data.
+
 ## SPI   
 * SPI1 is connected to Ranging Sensor.
 * SPI1 can communicate at up to 45 Mbits/s.
