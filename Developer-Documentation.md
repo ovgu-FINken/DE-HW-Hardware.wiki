@@ -4,7 +4,7 @@
 ## STM32   
 STM32F446RET6 Provides massive set of libraries.   
 It is cheap and  less than 10$.   
-The complex software can be easily implemented.
+The complex software can be easily implemented.    
 The LQFP package  is used because it is having 64pins.   
 
 ### Why Internal Clock?
