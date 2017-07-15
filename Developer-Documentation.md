@@ -2,7 +2,7 @@
 
 ***
 ## STM32   
-STM32F446RE6 Provides massive set of libraries.   
+STM32F446RET6 Provides massive set of libraries.   
 It is cheap and  less than 10$.   
 The complex software can be easily implemented.   
 
