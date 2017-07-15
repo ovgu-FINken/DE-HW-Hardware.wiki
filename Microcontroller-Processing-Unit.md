@@ -4,7 +4,14 @@
 
 
 ## Overview ##
-The Microcontroller processing board is the main unit in which micro controller along with electrical components are placed.The STM32F446RET6 Micro controller is the main functional unit combined with appropriate capacitors, resistors and some important components.The components and connections that are placed on the board are the following:-
+The Microcontroller processing board is the main unit in which micro controller along with electrical components are placed.The STM32F446RET6 Micro controller is the main functional unit combined with appropriate capacitors, resistors and some important components.
+* STM provide a massive set of libraries for each of their processors. 
+* STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
+* The STM32 platform provide debugging capability .
+* Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.
+* This component family includes dozens of distinct con- figurations providing wide-ranging choices in memory sizes, available peripherals, performance, and power.    
+* Supports a real-time operating system.   
+The components and connections that are placed on the board are the following:-   
 1. STM32F446RET6
 1. Polarised capacitor(4.7u)
 1. Pico blade(3Pin)
@@ -37,23 +44,40 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 ![Microcontroller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.jpg)
 
 ## I2C ##   
-Two I2C bus interfaces are used that can opearte in multimaster and slave modes.These support the standard(up to 100KHz ) and fast (up to 400 KHz)modes.   
-I2C1: It is used for Sonar sensor   
-FI2C1:It is used for optical flow sensor   
+* I2C is connected to  Sonar sensor and Optical flow sensor.   
+* It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. 
+* Out of Four I2C bus interfaces two are used that can operate in MultiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.   
+* I2C requires a mere two wires but those two wires can support up to 1008 slave devices.
+* I2C can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
+* It can be fairly trivially implemented in software.   
 * _Gnd_ (ground) is the reference potential
 * _5V_ supplies power to the sensor.
 * _SCL_ is the clock line, synchronizing the transaction between the two units.
 * _SDA_ is the data line, which is the line carrying the data exchanged between the two units.
 * Along the Path line Resistors of  2k ohms and voltage of 5V are connected.   
 ## UART ##
-The devices embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
+* USART1 is connected to IR Distance Sensor 
+* UART4 is connected to Autopilot board.
+* The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
+* Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
+* USART provides the interface necessary for communication with other serial devices. 
+* A USART offers the option of synchronous mode. 
+* Synchronous mode requires both data and a clock. 
+* Asynchronous mode requires only data.The devices embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
 * _Gnd_ (ground) is the reference potential
 * _3.3V_ supplies power to the sensor.
 * _RX(Receiver)_:All operations of the UART hardware are controlled by a clock signal which runs at a multiple of the data rate,typically 8 times the bit rate. The receiver tests the state of the incoming signal on each clock pulse, looking for the beginning of the start bit. If the apparent start bit lasts at least one-half of the bit time, it is valid and signals the start of a new character.
 * _TX(Transmitter)_:Transmission operation is simpler as the timing does not have to be determined from the line state, nor is it bound to any fixed timing intervals. As soon as the sending system deposits a character in the shift register (after completion of the previous character), the UART generates a start bit, shifts the required number of data bits out to the line, generates and sends the parity bit (if used), and sends the stop bits.   
 ## SPI ##
-The Serial Peripheral Interface bus (SPI) is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1, and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s.   
-SPI1:It is used for the ranging sensor.   
+The Serial Peripheral Interface bus (SPI) is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1, and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s.
+* SPI1 is connected to Ranging Sensor.
+* SPI1 can communicate at up to 45 Mbits/s.
+* The 3-bit prescaler gives 8 master mode frequencies and the frame is configurable to 8 bits or 16 bits. 
+* The hardware CRC generation/verification supports basic SD Card/MMC modes.   
+* Arbitrary choice of message size, content, and purpose
+* Extremely simple hardware interfacing & software implementation
+* Typically lower power requirements,no need of Transceivers
+* Signals are unidirectional     
 * _GND_ (ground) is the reference potential   
 * _3.3V_ supplies power to the sensor.
 * _NSS_ Slave Select (often active low, output from master)
@@ -62,6 +86,12 @@ SPI1:It is used for the ranging sensor.
 * _MOSI_ Master Output Slave Input, or Master Out Slave In (data output from master).
 ## NRST ##
 * NRST is the reset pin
+* The NRST pin input driver uses CMOS technology.
+* It is connected to a permanent pull-up resistor, RPU
+* NRST connection includes a 100nF capacitor to ground.
+* The external capacitor on NRST placed as close as possible to the device.
+* The reset network protects the device against parasitic resets.
+* The user must ensure that the level on the NRST pin can go below the VIL(NRST) max level 3.6V and above1.7V.Otherwise the reset is not taken into account by the device.
 * It has an internal pullup and does not require an external connection
 * It's an Input and Output: it pulls low externally on all system resets
 ## BOOT ##
