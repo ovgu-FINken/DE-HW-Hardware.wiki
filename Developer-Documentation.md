@@ -43,14 +43,8 @@ We can select any value between Rpmin and Rpmax as R but eventually it should sa
 * Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
 
 ## SPI   
-* SPI1 is connected to Ranging Sensor.
-* SPI1 can communicate at up to 45 Mbits/s.
-* The 3-bit prescaler gives 8 master mode frequencies and the frame is configurable to 8 bits or 16 bits. 
-* The hardware CRC generation/verification supports basic SD Card/MMC modes.   
-* Arbitrary choice of message size, content, and purpose
-* Extremely simple hardware interfacing & software implementation
-* Typically lower power requirements,no need of Transceivers
-* Signals are unidirectional  
+SPI1 is used to  connect Ranging Sensor. Because  SPI interface can transfer  data at higher speed between the chips on board and It is  Unidirectional through which significant margin for delays and mismatches in speed are eliminated.
+ 
 ## BOOT
 * The embedded boot loader is located in the System memory and is programmed by ST during production.
 * It is used to reprogram the Flash memory using one of the following serial interfaces.
