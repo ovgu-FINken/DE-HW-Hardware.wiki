@@ -10,7 +10,7 @@ It works with the  voltage supply of 3.3V which is given through vdd pins.
 
 ### Why Internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions 
-* The oscillator frequency only ranges between 4MHz to 26MHz.
+* The oscillator frequency only ranges between 4 MHz to 26 MHz.
 * Need for one Resistor , two Capacitors and a crystal to design.
 * Need more efforts to connect near to the Micro controller.
 
@@ -18,9 +18,9 @@ We opted for internal clock because if we use external clock then it has the fol
 ## Interfaces of  Micro controller. 
 ## I2C:
 I2C is used for  Sonar sensor and Optical flow sensor.       
-I2C also offers better support for communication with on-board devices that are accessed on an occasional basis.Since Sonar and optical Sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface.I2C interface be fairly trivially implemented in software.  
+I2C also offers better support for communication with on-board devices that are accessed on an occasional basis.Since Sonar and optical Sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface. I2C interface be fairly trivially implemented in software.  
 **Pullup Resistor Value calculation**   
-Rpmin=((Vcc- Volmax)/Iol)   
+Rpmin=((Vcc- Volmax)/Iol)    
 Vcc= Input Voltage;Vol= Lowlevel output ;Iol=Induced current sink   
 Vcc= 5V; Vol= 0.4V; Iol=3mA (Values from datasheet)    
 Rpmin=1533Ohms   
@@ -42,7 +42,7 @@ BOOT pin used for boot loading purpose.It is used to Flash the main memory and S
 ## Debug management
 JTAG connector is used   for programming and debugging Micro controller and Telemetry boards.JTAG connection does not require target system power.It connects the host and application on board.
 ## Tactile Switch
-In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device againgst parasitic resets.It is connected to a permanent pull-up resistor, RPU.NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.
+In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device against parasitic resets.It is connected to a permanent pull-up resistor, RPU.NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.switches uses 10k ohm resistors because , The resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable, at best. If it is  connected directly to VCC, then a pushed down button would cause a short circuit between VCC and GND and is likely to damage something.
 
 ## Voltage Regulator:   
 MP1700T-3002E/TT is the voltage regulator selected.   
@@ -72,14 +72,8 @@ Their resistor value for LED is estimated using the formula
 > Vs = supply voltage (All values from Data sheet)
  i = 20Amp; Vf =2V; Vs =5;R=150ohms    
 ## Connectors:    
-* 1*4 female right angle conn header having 3 Amps current rating.    
- Usage: UART and I2C   
-* 1*3 female right angle conn header having 3 Amps current rating.    
-Usage: ADC, RGB and power.   
-Reasons for choosing:   
-* Easy to connect   
-* Appropriate space for soldering.
-* Availability in Right angled and straight   
+Different types of connectors are used to connect the Interfaces and devices.
+ 1*4 female right angle connector is used to conncet the device to  UART and I2C .1*3 female right angle connector is used to connect devices to ADC, RGB and power.When we use angled connectors we can connect easily and we can use less space of the board for connecting.Complexity for connecting can be eliminated. 
 ## Dimensions and Calculations.   
 The Current Micro controller processing Board Dimensions   
 * Board length = 60.000 mm  
