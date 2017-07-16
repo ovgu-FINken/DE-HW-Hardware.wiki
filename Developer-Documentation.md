@@ -57,24 +57,20 @@ VOut Range = 1.2V to 5.0V
 
 ***
 ## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
-VDD=3.3V; VSS= 5V,VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with 100nF filtering ceramic capacitors.The ploarised To ensure good operation of the device we can place these capacitors as close as possible or below, the appropriate pins on the underside of the PCB.If we do not use these capacitors it may cause incorrect operation of the device.Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
+VDD=3.3V; VSS= 5V,VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with 100nF filtering ceramic capacitors.A polarised capacitor of 4.7uF is connected between VDD and GND.To ensure good operation of the device we should place these capacitors as close as possible or below, the appropriate pins on the underside of the PCB.If we do not use these capacitors it may cause incorrect operation of the device.Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
 
 
 
 ## LED
-* D1, D3 are surface mounted Red LED’s      
-* D2, D4 it is a surface mount micro Green LED    
-* A typical red or green LED drops about 2 volts. 
-* Blue LEDs drop more, typically around 3 volts. 
-* In order to decrease the Voltage drop in the circuit we choosed only Red and Green.
-D5,D6,D7,D8 are WS2812B LED’s which are  intelligent control LED light sources that the control circuit and RGB chip are integrated in a package of 5050 components. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
-To limit the current in the LED to a safe value we use resistors for LED’s.      
+RED and GREEN Leds are used.These different colours are choosed in order to identitfy the difference.Out of which one of the Led indicate the power supply to the board.In order to decrease the Voltage drop in the circuit we choosed only Red and Green. WS2812B LEDs are to be connected as per the requirement of the project. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
+In order to imit the current in the LED to a safe value we use resistors.      
 Their resistor value for LED is estimated using the formula    
 > R=((Vs-Vf)/I) ohms   
 > R=Resistance to be calculated    
 > i = LED forward current in Amps (found in the datasheet)   
 > Vf = LED forward voltage drop in Volts (found in the datasheet)   
-> Vs = supply voltage    
+> Vs = supply voltage 
+ i = 20Amp; Vf =2V; Vs =5;R=150ohms    
 ## Connectors:    
 * 1*4 female right angle conn header having 3 Amps current rating.    
  Usage: UART and I2C   
