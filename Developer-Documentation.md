@@ -39,16 +39,12 @@ We can select any value between Rpmin and Rpmax as R but eventually it should sa
 ## USART/UART
    ###
 * USART1 is connected to IR Distance Sensor.USART can do all of the serial communication during high and low power mode.This interface is able to communicate at higher speeds compared to UART.USART interface has ability to generate clocked data.The data can be serially transferred. 
-* UART4 is connected to Autopilot board.A UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream by using the start bit transition.The UART peripheral can handle low speed communications while offering a reduced energy footprint.
+* UART4 is connected to Autopilot board.A UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream by using the start bit transition.The UART peripheral can handle low speed communications.
 ## SPI   
 SPI1 is used to  connect Ranging Sensor. Because  SPI interface can transfer  data at higher speed between the chips on board and It is  Unidirectional through which significant margin for delays and mismatches in speed are eliminated.
  
 ## BOOT
-* The embedded boot loader is located in the System memory and is programmed by ST during production.
-* It is used to reprogram the Flash memory using one of the following serial interfaces.
-* Boot from user Flash or system memory or embedded SRAM
-* BOOT0 and BOOT1 are connected to VDD via Resistor on order to never leave them floating.  
-* In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
+BOOT pin used for boot loading purpose.It is used to  reprogram the Flash memory and System memory.BOOT0 and BOOT1 are connected to VDD via Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
 ## Debug management
 * The Host/Target interface is the hardware equipment that connects the host to the application board. 
 * SWJ debug port (serial wire and JTAG) debug port that combines a JTAG-DP (5-pin) interface and a SW-DP (2-pin) interface.
