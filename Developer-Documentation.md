@@ -73,7 +73,7 @@ Their resistor value for LED is estimated using the formula
  i = 20Amp; Vf =2V; Vs =5;R=150ohms    
 ## Connectors:    
 Different types of connectors are used to connect the Interfaces and devices.
- 1*4 female right angle connector is used to conncet the device to  UART and I2C .1*3 female right angle connector is used to connect devices to ADC, RGB and power.When we use angled connectors we can connect easily and we can use less space of the board for connecting.Complexity for connecting can be eliminated. 
+ 1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power.When we use angled connectors we can connect easily and we can use less space of the board for connecting.Complexity for connecting can be eliminated. 
 ## Dimensions and Calculations.   
 The Current Micro controller processing Board Dimensions   
 * Board length = 60.000 mm  
