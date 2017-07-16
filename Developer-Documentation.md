@@ -38,7 +38,7 @@ If the selected  resistor value is too high, the line may not rise to a logical 
 SPI1 is used to  connect Ranging Sensor. Because, SPI interface can transfer  data at higher speed between the chips on board and It is  Unidirectional through which significant margin for delays and mismatches in speed are eliminated.
  
 ## BOOT
-BOOT pin used for boot loading purpose.It is used to  reprogram the Flash memory and System memory.BOOT0 and BOOT1 are connected to VDD via 10K Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
+BOOT pin used for boot loading purpose.It is used to Flash the main memory and System memory.BOOT0 and BOOT1 are connected to VDD via 10K Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
 ## Debug management
 JTAG connector is used   for programming and debugging Micro controller and Telemetry boards.JTAG connection does not require target system power.It connects the host and application on board.
 ## Tactile Switch
