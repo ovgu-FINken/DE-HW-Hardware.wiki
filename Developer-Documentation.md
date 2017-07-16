@@ -32,8 +32,8 @@ tr value should be taken from data sheet.Cb is the total bus capacitance.Bus cap
 If the selected  resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration.The resistor which we select has to  satisfy the trade-off between Speed and power.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption and design considerations we selected 2K ohms resistor.   
 ## USART/UART
    ###
-* USART1 is connected to IR Distance Sensor.USART can do all of the serial communication during high and low power mode.This interface is able to communicate at higher speeds compared to UART.USART interface has ability to generate clocked data.The data can be serially transferred. 
-* UART4 is connected to Autopilot board.A UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream by using the start bit transition.The UART peripheral can handle low speed communications.
+* USART1 is connected to IR Distance Sensor.IR Distance Sensor works better with serial communication. USART can do all of the serial communication during high and low power mode.This interface is able to communicate at higher speeds compared to UART.USART interface has ability to generate clocked data.The data can be serially transferred so we connected IR Distance sensor to USART1. 
+* UART4 is connected to Autopilot board.Autopilot board should be able to communicate during low speed.As UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream by using the start bit transition and  UART peripheral can handle low speed communications.We connected Auto pilot to UART4.
 ## SPI   
 SPI1 is used to  connect Ranging Sensor. Because, SPI interface can transfer  data at higher speed between the chips on board and It is  Unidirectional through which significant margin for delays and mismatches in speed are eliminated.
  
@@ -57,7 +57,7 @@ VOut Range = 1.2V to 5.0V
 
 ***
 ## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
-VDD=3.3V; VSS= 5V,VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with 100nF filtering ceramic capacitors.To ensure good operation of the device we can place these capacitors as close as possible or below, the appropriate pins on the underside of the PCB.If we do not use these capacitors it may cause incorrect operation of the device.Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
+VDD=3.3V; VSS= 5V,VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with 100nF filtering ceramic capacitors.The ploarised To ensure good operation of the device we can place these capacitors as close as possible or below, the appropriate pins on the underside of the PCB.If we do not use these capacitors it may cause incorrect operation of the device.Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
 
 
 
