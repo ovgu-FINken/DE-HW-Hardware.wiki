@@ -45,11 +45,7 @@ JTAG connector is used   for programming and debugging Micro controller and Tele
 In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device against parasitic resets.It is connected to a permanent pull-up resistor, RPU.NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.switches uses 10k ohm resistors because , The resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable, at best. If it is  connected directly to VCC, then a pushed down button would cause a short circuit between VCC and GND and is likely to damage something.
 
 ## Voltage Regulator:   
-MP1700T-3002E/TT is the voltage regulator selected.   
-Why?   
-Because,    
-VIn Range  = 2.3V to 6.0V   
-VOut Range = 1.2V to 5.0V   
+MP1700T-3002E/TT is the voltage regulator selected.     
 * Low Drop Out voltage    
 * Standard out put options    
 * Stable with 1.0µF Ceramic output capacitor    
@@ -57,7 +53,7 @@ VOut Range = 1.2V to 5.0V
 
 ***
 ## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
-VDD=3.3V; VSS= 5V,VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with 100nF filtering ceramic capacitors.A polarised capacitor of 4.7uF is connected between VDD and GND.To ensure good operation of the device we should place these capacitors as close as possible or below, the appropriate pins on the underside of the PCB.If we do not use these capacitors it may cause incorrect operation of the device.Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
+VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with 100nF filtering ceramic capacitors.A polarised capacitor of 4.7uF is connected between VDD and GND.To ensure good operation of the device we should place these capacitors as close as possible or below, the appropriate pins on the underside of the PCB.If we do not use these capacitors it may cause incorrect operation of the device.Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
 
 
 
