@@ -18,7 +18,7 @@ We opted for internal clock because if we use external clock then it has the fol
 ## Interfaces of  Micro controller. 
 ## I2C:
 I2C is used for  Sonar sensor and Optical flow sensor.       
-I2C also offers better support for communication with on-board devices that are accessed on an occasional basis.Since Sonar and optical Sensor are devices that are occasionally accessed and requires data transmission we have connected those devices to I2C interface.I2C interface be fairly trivially implemented in software.   
+I2C also offers better support for communication with on-board devices that are accessed on an occasional basis.Since Sonar and optical Sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface.I2C interface be fairly trivially implemented in software.   
 ****Pull up Resistor Value Calculation****     
 [R_pmin=(Vcc-Vol(max) )/Iol(max)](http://www.ti.com/lit/an/slva689/slva689.pdf)     
 Rpmin	=Minimum resistor value    
