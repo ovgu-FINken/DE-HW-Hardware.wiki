@@ -67,9 +67,9 @@ In order to imit the current in the LED to a safe value we use resistors.
 Their resistor value for LED is estimated using the formula    
 > R=((Vs-Vf)/I) ohms   
 > R=Resistance to be calculated    
-> i = LED forward current in Amps (found in the datasheet)   
-> Vf = LED forward voltage drop in Volts (found in the datasheet)   
-> Vs = supply voltage 
+> i = LED forward current in Amps  
+> Vf = LED forward voltage drop in Volts   
+> Vs = supply voltage (All values from Data sheet)
  i = 20Amp; Vf =2V; Vs =5;R=150ohms    
 ## Connectors:    
 * 1*4 female right angle conn header having 3 Amps current rating.    
