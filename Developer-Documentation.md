@@ -46,8 +46,7 @@ SPI1 is used to  connect Ranging Sensor. Because  SPI interface can transfer  da
 ## BOOT
 BOOT pin used for boot loading purpose.It is used to  reprogram the Flash memory and System memory.BOOT0 and BOOT1 are connected to VDD via Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
 ## Debug management
-* The Host/Target interface is the hardware equipment that connects the host to the application board. 
-* JTAG connector is used   for programming and debugging Micro controller and Telemetry boards.J TAG connection does not require target system power.
+JTAG connector is used   for programming and debugging Micro controller and Telemetry boards.JTAG connection does not require target system power.It connects the host and application on board.
 ## Tactile Switch
 In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device againgst parasitic resets.It is connected to a permanent pull-up resistor, RPU.NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.
 
