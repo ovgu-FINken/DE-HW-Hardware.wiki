@@ -62,7 +62,7 @@ VDD=3.3V; VSS= 5V,VDDA and VSSA is connected to VDD and VSS, respectively.Each p
 
 
 ## LED
-RED and GREEN Leds are used.These different colours are choosed in order to identitfy the difference.Out of which one of the Led indicate the power supply to the board.In order to decrease the Voltage drop in the circuit we choosed only Red and Green. WS2812B LEDs are to be connected as per the requirement of the project. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
+RED and GREEN Leds are used.These different colours are choosed in order to identitfy the difference.Out of which one Led indicate the power supply to the board and the other Led indicate the working of the board . In order to decrease the Voltage drop in the circuit we choosed only Red and Green. WS2812B LEDs are to be connected as per the requirement of the project. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
 In order to imit the current in the LED to a safe value we use resistors.      
 Their resistor value for LED is estimated using the formula    
 > R=((Vs-Vf)/I) ohms   
