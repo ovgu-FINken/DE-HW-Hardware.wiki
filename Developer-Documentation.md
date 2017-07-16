@@ -57,8 +57,7 @@ VOut Range = 1.2V to 5.0V
 
 ***
 ## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
-* VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with filtering ceramic capacitors.These capacitors can be  placed as close as possible or below, the appropriate pins on the underside of the PCB to ensure good operation of the device. If we do not use these capacitore it may cause incorrect operation of the device.
-Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
+VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with filtering ceramic capacitors.To ensure good operation of the device we can place these capacitors as close as possible or below, the appropriate pins on the underside of the PCB.If we do not use these capacitors it may cause incorrect operation of the device.Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
 
 
 
