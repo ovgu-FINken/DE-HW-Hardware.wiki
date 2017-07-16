@@ -6,7 +6,7 @@ STM32F446RET6 Provides massive set of libraries.
 It is cheap and  less than 10$.   
 The complex software can be easily implemented.    
 The LQFP package  is used because it is having 64pins.
-It works with the  voltage supply of 3.3V which is given to the microcontroller through vdd pins.  
+It works with the  voltage supply of 3.3V which is given through vdd pins.  
 
 ### Why Internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions 
@@ -47,21 +47,10 @@ SPI1 is used to  connect Ranging Sensor. Because  SPI interface can transfer  da
 BOOT pin used for boot loading purpose.It is used to  reprogram the Flash memory and System memory.BOOT0 and BOOT1 are connected to VDD via Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
 ## Debug management
 * The Host/Target interface is the hardware equipment that connects the host to the application board. 
-* SWJ debug port (serial wire and JTAG) debug port that combines a JTAG-DP (5-pin) interface and a SW-DP (2-pin) interface.
-* The JTAG debug port (JTAG-DP) provides a 5-pin standard JTAG interface to the AHPAPport
-* JTAG connector - for programming and debugging.
-* The JTAG connection provides direct access to the otherwise hidden CPU core
-* The JTAG interface consumes no system I/O ports
-* The JTAG debug method uses little or no system memory allocation
-* The JTAG connection does not require target system power
-* A JTAG debug session can reset and/or initialize the system
+* JTAG connector is used   for programming and debugging Micro controller and Telemetry boards.J TAG connection does not require target system power.
 ## Tactile Switch
-* The NRST pin input driver uses CMOS technology.
-* It is connected to a permanent pull-up resistor, RPU
-* NRST connection includes a 100nF capacitor to ground.
-* The external capacitor on NRST placed as close as possible to the device.
-* The reset network protects the device against parasitic resets.
-* The user must ensure that the level on the NRST pin can go below the VIL(NRST) max level 3.6V and above1.7V.Otherwise the reset is not taken into account by the device.
+In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device againgst parasitic resets.It is connected to a permanent pull-up resistor, RPU.NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.
+
 ## Voltage Regulator:   
 MP1700T-3002E/TT is the voltage regulator selected.   
 Why?   
