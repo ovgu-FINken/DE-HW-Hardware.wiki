@@ -5,7 +5,8 @@
 STM32F446RET6 Provides massive set of libraries.   
 It is cheap and  less than 10$.   
 The complex software can be easily implemented.    
-The LQFP package  is used because it is having 64pins.   
+The LQFP package  is used because it is having 64pins.
+It works with the  voltage supply of 3.3V which is given to the microcontroller through vdd pins.  
 
 ### Why Internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions 
@@ -37,11 +38,8 @@ Where R is the required resistor value.
 We can select any value between Rpmin and Rpmax as R but eventually it should satisfy the trade-off between Speed and Power supply.We had the options of available resistors  like 1.8Kohms,2.0Kohms,2.2Kohms and 2.7Kohms.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption we selected 2K ohms resistor.
 ## USART/UART
    ###
-* USART1 is connected to IR Distance Sensor 
-* UART4 is connected to Autopilot board.
-* The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
-* Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
-
+* USART1 is connected to IR Distance Sensor.USART can do all of the serial communication during high and low power mode.This interface is able to communicate at higher speeds compared to UART.USART interface has ability to generate clocked data.The data can be serially transferred. 
+* UART4 is connected to Autopilot board.A UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream by using the start bit transition.The UART peripheral can handle low speed communications while offering a reduced energy footprint.
 ## SPI   
 SPI1 is used to  connect Ranging Sensor. Because  SPI interface can transfer  data at higher speed between the chips on board and It is  Unidirectional through which significant margin for delays and mismatches in speed are eliminated.
  
