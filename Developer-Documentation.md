@@ -28,7 +28,7 @@ The minimum resistor value should be 1533ohms.
 Rpmax=tr/(0.8473*Cb)      
 tr=Rise time of both SDA and SCL signals    
 Cb=Capacitive load for each bus line     
-tr value should be taken from data sheet.Cb is the total bus capacitance.Bus capacitance can be calculated from PCB trace lengths and pin capacitance.It is quite complicated to estimate and calculate Cb.we just assumed that we can take Value greater than Rpmin but it should provide a safe maximum-resistance value.So we thought 2k resistor is best and opted it.
+tr value should be taken from data sheet.Cb is the total bus capacitance.Bus capacitance can be calculated from PCB trace lengths and pin capacitance.It is quite complicated to estimate and calculate Cb.we just assumed that we can take Value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value.So we thought 2k resistor is best and opted it.
 If the selected  resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration.The resistor which we select has to  satisfy the trade-off between Speed and power.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption and design considerations we selected 2K ohms resistor.   
 ## USART/UART
    ###
