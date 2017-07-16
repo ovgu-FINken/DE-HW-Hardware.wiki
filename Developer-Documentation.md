@@ -19,15 +19,15 @@ We opted for internal clock because if we use external clock then it has the fol
 ## I2C:
 I2C is used for  Sonar sensor and Optical flow sensor.       
 I2C also offers better support for communication with on-board devices that are accessed on an occasional basis.Since Sonar and optical Sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface. I2C interface be fairly trivially implemented in software.  
-**Pullup Resistor Value calculation**   
-Rpmin=((Vcc- Volmax)/Iol)    
-Vcc= Input Voltage;Vol= Lowlevel output ;Iol=Induced current sink   
-Vcc= 5V; Vol= 0.4V; Iol=3mA (Values from datasheet)    
-Rpmin=1533Ohms   
+**Pullup Resistor Value calculation**
+> Rpmin=((Vcc- Volmax)/Iol)    
+> Vcc= Input Voltage;Vol= Lowlevel output ;Iol=Induced current sink   
+> Vcc= 5V; Vol= 0.4V; Iol=3mA (Values from datasheet)    
+> Rpmin=1533Ohms   
 The minimum resistor value should be 1533ohms.    
-Rpmax=tr/(0.8473*Cb)      
-tr=Rise time of both SDA and SCL signals    
-Cb=Capacitive load for each bus line     
+> Rpmax=tr/(0.8473*Cb)      
+> tr=Rise time of both SDA and SCL signals    
+> Cb=Capacitive load for each bus line     
 tr value should be taken from data sheet.Cb is the total bus capacitance.Bus capacitance can be calculated from PCB trace lengths and pin capacitance.It is quite complicated to estimate and calculate Cb.we just assumed that we can take Value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value.So we thought 2k resistor is best and opted it.
 If the selected  resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration.The resistor which we select has to  satisfy the trade-off between Speed and power.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption and design considerations we selected 2K ohms resistor.   
 ## USART/UART
@@ -153,3 +153,7 @@ Trace width = 0.150mm
 * Easy Understanding 
 
  
+
+***
+
+***
