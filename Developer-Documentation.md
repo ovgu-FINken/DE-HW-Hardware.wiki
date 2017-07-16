@@ -35,7 +35,7 @@ If the selected  resistor value is too high, the line may not rise to a logical 
 * USART1 is connected to IR Distance Sensor.USART can do all of the serial communication during high and low power mode.This interface is able to communicate at higher speeds compared to UART.USART interface has ability to generate clocked data.The data can be serially transferred. 
 * UART4 is connected to Autopilot board.A UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream by using the start bit transition.The UART peripheral can handle low speed communications.
 ## SPI   
-SPI1 is used to  connect Ranging Sensor. Because  SPI interface can transfer  data at higher speed between the chips on board and It is  Unidirectional through which significant margin for delays and mismatches in speed are eliminated.
+SPI1 is used to  connect Ranging Sensor. Because, SPI interface can transfer  data at higher speed between the chips on board and It is  Unidirectional through which significant margin for delays and mismatches in speed are eliminated.
  
 ## BOOT
 BOOT pin used for boot loading purpose.It is used to  reprogram the Flash memory and System memory.BOOT0 and BOOT1 are connected to VDD via 10K Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
@@ -56,18 +56,10 @@ VOut Range = 1.2V to 5.0V
 * Short Circuit Protection.
 
 ***
-## Power Supply Scheme
-* The V_DD pins are connected to VDD with external decoupling capacitors. one single Tantalum or Ceramic capacitor (min. 4.7 μF typ.10 μF) for the package + one 100 nF Ceramic capacitor for each V_DD pin.
-* The VBAT pin is  connected to the external battery (1.65 V < VBAT < 3.6 V). If no external battery is used, it is recommended to connect this pin to VDD with a 100 nF external ceramic decoupling capacitor.
-* The V_DDA pin is connected to two external decoupling capacitors (100 nF Ceramic + 1 μF Tantalum or Ceramic).
-* The V_REF+ pin ís connected to the VDDA external power supply. When external reference voltage is applied on VREF+, a 100 nF and a 1 μF capacitors must be connected on this pin. In all cases, VREF+ must be kept between (V_DDA-1.2 V) and VDDA with minimum of 1.7 V.
-* These capacitors are placed as close as possible to, or below, the appropriate pins on the underside of the PCB to ensure good operation.
-* When the voltage regulator is enabled, VCAP1 pins is connected to  1*4.7 μF LowESR < 1Ω Ceramic capacitor.   
-VBAT_1   
-The VBAT pin allows to power the device VBAT domain from an external battery, an external super capacitor, or from VDD when no external battery and an external super capacitor are present.
-VBAT operation is activated when VDD is not present.
-The VBAT pin supplies the RTC, the backup registers and the backup SRAM.
-When PDR_ON pin is not connected to VDD (Internal Reset OFF), the VBAT functionality is no more available and VBAT pin should be connected to VDD.
+## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
+* VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with filtering ceramic capacitors.These capacitors can be  placed as close as possible or below, the appropriate pins on the underside of the PCB to ensure good operation of the device. If we do not use these capacitore it may cause incorrect operation of the device.
+Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
+
 
 
 ## LED
