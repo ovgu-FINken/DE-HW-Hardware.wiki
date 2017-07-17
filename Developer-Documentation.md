@@ -18,7 +18,7 @@ We opted for internal clock because if we use external clock then it has the fol
 ## Interfaces of  Micro controller. 
 ## I2C:
 I2C is used for  Sonar sensor and Optical flow sensor.       
-I2C also offers better support for communication with on-board devices that are accessed on an occasional basis.Since Sonar and optical Sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface. I2C interface be fairly trivially implemented in software.  
+I2C also offers better support for communication with on-board devices that are accessed on an occasional basis.By default it uses Fast Mode communications.Since Sonar and optical Sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface. I2C Interface  can  be fairly trivially implemented in software.  
 **Pullup Resistor Value calculation**
 > Rpmin=((Vcc- Volmax)/Iol)    
 > Vcc= Input Voltage;Vol= Lowlevel output ;Iol=Induced current sink   
@@ -28,7 +28,7 @@ The minimum resistor value should be 1533ohms.
 > Rpmax=tr/(0.8473*Cb)      
 > tr=Rise time of both SDA and SCL signals    
 > Cb=Capacitive load for each bus line     
-tr value should be taken from data sheet.Cb is the total bus capacitance.Bus capacitance can be calculated from PCB trace lengths and pin capacitance.It is quite complicated to estimate and calculate Cb.we just assumed that we can take Value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value.So we thought 2k resistor is best and opted it.
+tr value should be taken from data sheet.Cb is the total bus capacitance. Bus capacitance can be calculated from PCB trace lengths and pin capacitance.It is quite complicated to estimate and calculate Cb.we just assumed that we can take Value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value.So we thought 2k resistor is best and opted it.
 If the selected  resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration.The resistor which we select has to  satisfy the trade-off between Speed and power.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption and design considerations we selected 2K ohms resistor.   
 ## USART/UART
    ###
@@ -40,7 +40,7 @@ SPI1 is used to  connect Ranging Sensor. Because, SPI interface can transfer  da
 ## BOOT
 BOOT pin used for boot loading purpose.It is used to Flash the main memory and System memory.BOOT0 and BOOT1 are connected to VDD via 10K Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
 ## Debug management
-JTAG connector is used   for programming and debugging Micro controller and Telemetry boards.JTAG connection does not require target system power.It connects the host and application on board.
+JTAG connector is used   for programming and debugging Micro controller and Telemetry boards.JTAG connection does not require target system power. It connects the host and application on board.
 ## Tactile Switch
 In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device against parasitic resets.It is connected to a permanent pull-up resistor, RPU.NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.switches uses 10k ohm resistors because , The resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable, at best. If it is  connected directly to VCC, then a pushed down button would cause a short circuit between VCC and GND and is likely to damage something.
 
@@ -58,7 +58,7 @@ VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (
 
 
 ## LED
-RED and GREEN Leds are used.These different colours are choosed in order to identitfy the difference.Out of which one Led indicate the power supply to the board and the other Led indicate the working of the board . In order to decrease the Voltage drop in the circuit we choosed only Red and Green. WS2812B LEDs are to be connected as per the requirement of the project. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
+RED and GREEN Leds are used.These different colours are choosed in order to identitfy the difference.Out of which one Led indicate the power supply to the board and the other Led indicate the working of the board .Red and green leds are easily available and  the Voltage drop in the circuit also low for these Leds. WS2812B LEDs are to be connected as per the requirement of the project. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
 In order to imit the current in the LED to a safe value we use resistors.      
 Their resistor value for LED is estimated using the formula    
 > R=((Vs-Vf)/I) ohms   
@@ -66,10 +66,11 @@ Their resistor value for LED is estimated using the formula
 > i = LED forward current in Amps  
 > Vf = LED forward voltage drop in Volts   
 > Vs = supply voltage (All values from Data sheet)
- i = 20Amp; Vf =2V; Vs =5;R=150ohms    
+ i = 20Amp; Vf =2V; Vs =5;R=150ohms 
+ i = 20Amp; Vf =2V; Vs =3.3V;R=65ohms   
 ## Connectors:    
 Different types of connectors are used to connect the Interfaces and devices.
- 1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power.When we use angled connectors we can connect easily and we can use less space of the board for connecting.Complexity for connecting can be eliminated. 
+ 1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power.When we use angled connectors we can connect easily.Complexity for connecting can be eliminated. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent.
 ## Dimensions and Calculations.   
 The Current Micro controller processing Board Dimensions   
 * Board length = 60.000 mm  
