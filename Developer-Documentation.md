@@ -146,8 +146,3 @@ Trace width = 0.150mm
 * Due to less Space
 * Easy Understanding 
 
- 
-
-***
-
-***
