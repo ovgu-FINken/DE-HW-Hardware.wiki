@@ -2,12 +2,9 @@
 
 ***
 ## STM32   
-STM32F446RET6 Provides massive set of libraries.   
-It is cheap and  less than 10$.   
-The complex software can be easily implemented.    
-The LQFP package  is used because it is having 64pins.
-It works with the  voltage supply of 3.3V which is given through vdd pins.  
-
+STM32 micro controllers provide Lowcost,Low Power,high-performance motor control processing.STM32F446RET6 Provides massive set of peripherlas like I2C,UART,SCI,ADC .The complex software can be easily implemented.
+It is cheap and  less than 10$.The LQFP package is used because it is having 64pins.
+It works with the  voltage supply of 3.3V 
 ### Why Internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions 
 * The oscillator frequency only ranges between 4 MHz to 26 MHz.
