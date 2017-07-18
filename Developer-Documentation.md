@@ -37,9 +37,9 @@ SPI1 is used to  connect Ranging Sensor. Because, SPI interface can transfer  da
 ## BOOT
 BOOT pin used for boot loading purpose.It is used to Flash the main memory and System memory.BOOT0 and BOOT1 are connected to VDD via 10K Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
 ## Debug management
-JTAG connector is used   for programming and debugging Micro controller and Telemetry boards.JTAG connection does not require target system power. It connects the host and application on board.
+JTAG connector is used   for programming and debugging Micro controller and Telemetry boards. JTAG connection does not require target system power. It connects the host and application on board.
 ## Tactile Switch
-In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device against parasitic resets.It is connected to a permanent pull-up resistor, RPU.NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.switches uses 10k ohm resistors because , The resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable, at best. If it is  connected directly to VCC, then a pushed down button would cause a short circuit between VCC and GND and is likely to damage something.
+In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device against parasitic resets.It is connected to a permanent pull-up resistor, RPU. NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.switches uses 10k ohm resistors because , The resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable, at best. If it is  connected directly to VCC, then a pushed down button would cause a short circuit between VCC and GND and is likely to damage some pins.
 
 ## Voltage Regulator:   
 MP1700T-3002E/TT is the voltage regulator selected.     
@@ -69,7 +69,7 @@ Output:- R= 150ohms
 Output:- R ~ 68ohms   
 ## Connectors:    
 Different types of connectors are used to connect the Interfaces and devices.
- 1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power.When we use angled connectors we can connect easily.Complexity for connecting can be eliminated. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent.
+ 1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Complexity for connecting can be eliminated. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent.
 ## Dimensions and Calculations.   
 The Current Micro controller processing Board Dimensions   
 * Board length = 60.000 mm  
@@ -86,16 +86,13 @@ The required trace width is calculated using [Trace width calculator](http://cir
 Trace width = 0.150mm  
 Theoretically, we got trace width value of 0.150mm.
 Practically, in extension.kicad_PCB board we use,
-Default trace width = 0.20mm ( 7.87mils)   
-For power supply trace width= 0.254mmm (10 mils)
-        Default and power supply trace widths provides adequate resitivity and gives low voltage drop in order to maintain efficiency.
+Default trace width = 0.20mm (7.87mils)   
+For power supply trace width= 0.254mm (10mils).
+        Default trace width and power supply trace width provides adequate resitivity and gives low voltage drop in order to maintain efficiency at room temperature.
 
 
 # **Power distribution board**
-* PDB distributes power throughout the quadcopter.
-* A voltage regulator on PDB provides a convenient way to power auxiliary equipment on quadcopter such as to LED's, WS2812B, JTAG, autopilot, sensors, telemetry and microcontroller.
-* Battery is connected to Voltage regulators via pins.
-* The external battery of 12V is connected to voltage regulator which can be stepped down to 3.3V and 5V.    
+* PDB distributes power throughout the quadcopter. Here, in PDB we are using two step down pololu voltage regulators in order to step down the voltages to 3.3V and 5v respectively to provide power supply to all the components in the microcontroller and telemetry board. We also use 6 ( 1*4) female right angled pins which can be connected to ensure the required power supply to the components. 
 PDB specifications:-
 * Board Length - 50.800mm
 * Board Width - 30.400mm
@@ -113,9 +110,9 @@ Inputs:
 
 Output:-
 The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
-Trace width = 0.532mm      
-
-2) Current = 1 Amp
+Trace width = 0.532mm 
+    
+ 2) Current = 1 Amp
 * Thickness = 2oZ/ft^2
 * Temperature rise = 10 degree Celsius
 * Ambient temperature = 25 degree Celsius
@@ -132,11 +129,10 @@ Trace width = 0.150mm
 * The regulators feature short-circuit/over-current protection, and thermal shutdown helps prevent damage from overheating.   
 
 # Telemetry 
-Telemetry (deRFmega128-22A02) is the automatic measurement and wireless transmission of data from remote sources.   Telemetry Specifications:-
+Telemetry (deRFmega128-22A02) is used for automatic communication process which can send data about the flight, down to the ground station and sends command to the autopilot. Jtag is used in telemetry board for programmable interface and 1*4 Socket strip angled is used to connect Auto-pilot board.   
+Telemetry Specifications:-
 * Board Length – 49.530 mm
 * Board Width – 39.370 mm
-* JTAG – It is a Programmable interface
-* 1*4 Socket strip angled – Used to connect Auto-pilot board.   
 **Calculation of trace width**   
 Inputs:
 * Current = 1 Amp
@@ -152,4 +148,7 @@ Trace width = 0.150mm
 ### Why Power Distribution Board and Telemetry is not placed on microcontroller processing board?   
 * Due to less Space
 * Easy Understanding 
+  
+### Design of the board
+    The shape of the micro controller board is bigger ( measurements as mentioned above) than the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimise the size of the microcontroller board, we designed the telemetry board separately. we place the PDB at the bottom of the quadcopter.   
 
