@@ -83,7 +83,12 @@ Inputs:-
 > Trace Length = 60.000 mm   
 Output:-
 The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
-Trace width = 0.150mm        
+Trace width = 0.150mm  
+Theoretically, we got trace width value of 0.150mm.
+Practically, in extension.kicad_PCB board we use,
+Default trace width = 0.20mm ( 7.87mils)   
+For power supply trace width= 0.254mmm (10 mils)
+        Default and power supply trace widths provides adequate resitivity and gives low voltage drop in order to maintain efficiency.
 
 
 # **Power distribution board**
