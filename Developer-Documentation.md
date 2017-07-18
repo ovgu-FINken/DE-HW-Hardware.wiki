@@ -42,11 +42,7 @@ JTAG connector is used   for programming and debugging Micro controller and Tele
 In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device against parasitic resets.It is connected to a permanent pull-up resistor, RPU. NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.switches uses 10k ohm resistors because , The resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable, at best. If it is  connected directly to VCC, then a pushed down button would cause a short circuit between VCC and GND and is likely to damage some pins.
 
 ## Voltage Regulator:   
-MP1700T-3002E/TT is the voltage regulator selected.     
-* Low Drop Out voltage    
-* Standard out put options    
-* Stable with 1.0µF Ceramic output capacitor    
-* Short Circuit Protection.
+ The voltage regulator (MP1700T-3002E/TT) is used to supply power of 5v to the microcontroller board.
 
 ***
 ## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
