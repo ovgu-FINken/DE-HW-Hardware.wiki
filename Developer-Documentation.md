@@ -146,5 +146,5 @@ Trace width = 0.150mm
 * Easy Understanding 
   
 ### Design of the board
-The shape of the micro controller board is bigger ( measurements as mentioned above) than the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimise the size of the microcontroller board, we designed the telemetry board separately. we place the PDB at the bottom of the quadcopter.   
+The shape of the micro controller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimise the size of the microcontroller board, we designed the telemetry board separately. Also, we have choosen to place the PDB at the bottom of the quadcopter.   
 
