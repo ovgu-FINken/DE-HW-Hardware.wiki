@@ -1,9 +1,12 @@
 # **Microcontroller Processing Board**
 
 ***
+### List of Requirements
+
+
 ## STM32   
 STM32 micro controllers provide low cost, low power, high-performance, Motor driven processing and application control. STM32F446RET6 Provides massive set of peripherals like I2C,UART,SPI,ADC.It can process the signals more effectively
-It has  FPU (floating point unit)  which speeds up software development.The complex software can be easily implemented.
+It has  FPU (floating point unit)  which speeds up software development. The complex software can be easily implemented.
 It is cheap and  less than 10$.The LQFP package is used because it is having 64 pins.
 It works with the  voltage supply of 3.3V 
 ### Why Internal Clock?
