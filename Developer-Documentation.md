@@ -2,8 +2,7 @@
 
 ***
 ### List of Requirements
-
-
+The Micro controller should 
 ## STM32   
 STM32 micro controllers provide low cost, low power, high-performance, Motor driven processing and application control. STM32F446RET6 Provides massive set of peripherals like I2C,UART,SPI,ADC.It can process the signals more effectively
 It has  FPU (floating point unit)  which speeds up software development. The complex software can be easily implemented.
