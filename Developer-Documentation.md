@@ -39,7 +39,7 @@ BOOT pin used for boot loading purpose.It is used to Flash the main memory and S
 ## Debug management
 JTAG connector is used   for programming and debugging Micro controller and Telemetry boards. JTAG connection does not require target system power. It connects the host and application on board.
 ## Tactile Switch
-In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device against parasitic resets.It is connected to a permanent pull-up resistor, RPU. NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.switches uses 10k ohm resistors because , The resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable, at best. If it is  connected directly to VCC, then a pushed down button would cause a short circuit between VCC and GND and is likely to damage some pins.
+In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device against parasitic resets.It is connected to a permanent pull-up resistor. NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.switches uses 10k ohm resistors because , The resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable, at best. If it is  connected directly to VCC, then a pushed down button would cause a short circuit between VCC and GND and is likely to damage some pins.
 
 ## Voltage Regulator:   
  The voltage regulator (MP1700T-3002E/TT) is used to supply power of 5v to the microcontroller board.
@@ -146,5 +146,5 @@ Trace width = 0.150mm
 * Easy Understanding 
   
 ### Design of the board
-The shape of the micro controller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimise the size of the microcontroller board, we designed the telemetry board separately. Also, we have choosen to place the PDB at the bottom of the quadcopter.   
+The shape of the micro controller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimize the size of the microcontroller board, we designed the telemetry board separately. Also, we  choosed to Place the PDB at the bottom of the quadcopter.   
 
