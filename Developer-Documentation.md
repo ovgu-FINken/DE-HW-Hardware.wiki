@@ -8,6 +8,8 @@ These boards are placed in the order such that
 Micro controller board is placed on the top of the layout.
 Telemetry board is placed under the Micro controller board.
 The Power distribution board is placed at the bottom of the layout.   
+
+       The shape of the micro controller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimize the size of the microcontroller board, we designed the telemetry board separately. 
 ****
 # **Microcontroller Processing Board**
 ## Dimensions    
@@ -178,8 +180,6 @@ Default trace width = 1.016mm (40 mils)
 Trace width for 3.3v = 1.016mm (40 mils)    
 Trace width for 5v = 2.54mm (100 mils)
 
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%202.jpg)
-
 
 ### Why pololu voltage regulators are preferred?
 * Pololu is a step down voltage regulator.
@@ -189,7 +189,7 @@ Trace width for 5v = 2.54mm (100 mils)
 
 # Telemetry 
 Telemetry (deRFmega128-22A02) is used for automatic communication process which can send data about the flight, down to the ground station and sends command to the autopilot. Jtag is used in telemetry board for programmable interface and 1*4 Socket strip angled is used to connect Auto-pilot board.   
-Telemetry Specifications:-
+Telemetry Dimensions:-
 * Board Length – 49.530 mm
 * Board Width – 39.370 mm   
 **KICAD Files**    
@@ -198,18 +198,25 @@ Telemetry Specifications:-
 [Telemtry.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.net)   
 [Telemetry.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.kicad_pcb)  
 ### Calculation of trace width   
+The required trace width is calculated using online 
 
 
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telemetry.jpg) 
+[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
 
-Output:-  
-The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
-Trace width = 0.150mm  
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telemetry.jpg)
+
+Output:-
+
+Theoretically, we obtained trace width value of 0.150mm (5.91mils)
+
+Practically, in telemetry board we use,
+
+Default trace width = 0.254mm (10 mils)  
+For Power supply trace width = 0.508mm (20 mils)    
+
 
 ### Why Power Distribution Board and Telemetry is not placed on microcontroller processing board?   
 * Due to less Space
 * Easy Understanding 
   
-### Design of the board
-The shape of the micro controller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimize the size of the microcontroller board, we designed the telemetry board separately. Also, we  choosed to Place the PDB at the bottom of the quadcopter.   
 
