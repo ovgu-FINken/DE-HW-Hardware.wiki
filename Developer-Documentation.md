@@ -17,7 +17,7 @@ The Current Micro controller processing Board Dimensions
 Distance between the holes on  Micro controller processing board   
 * length =26.56  mm  
 * Width  =26.60 mm   
-KICAD Files  
+**KICAD Files**  
 [Extension Board .Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pro)   
 [Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
 [Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
@@ -130,7 +130,7 @@ PDB specifications:-
 * Pololu Voltage regulators ( step-down)   
 D24V10F3 - 3.3V   
 D24V10F5 – 5V   
-KICAD Files  
+**KICAD Files ** 
 [PDB.Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.pro)   
 [PDB.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.sch)   
 [PDB.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.net)   
@@ -162,6 +162,11 @@ Telemetry (deRFmega128-22A02) is used for automatic communication process which 
 Telemetry Specifications:-
 * Board Length – 49.530 mm
 * Board Width – 39.370 mm   
+**KICAD Files**   
+[Telemetry.Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele.pro)   
+[Telemetry.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele.sch)   
+[Telemtry.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.net)   
+[Telemetry.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.kicad_pcb)  
 ### Calculation of trace width   
 
 
