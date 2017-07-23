@@ -80,8 +80,8 @@ Different types of connectors are used to connect the Interfaces and devices.
 ## Dimensions and Calculations.   
 The Current Micro controller processing Board Dimensions   
 * Board length = 60.000 mm  
-* Board width = 45.000 mm      
-** Calculation of trace width:
+* Board width = 45.000 mm   
+### Calculation of trace width:
    
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PCB.jpg)
   
