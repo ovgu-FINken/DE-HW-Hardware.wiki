@@ -39,7 +39,7 @@ We opted for internal clock because if we use external clock then it has the fol
 
 ***
 ## Interfaces of  Micro controller. 
-## I2C:
+## I2C
 We used I2C interface for connecting Sonar sensor and Optical flow sensor.       
 Because, I2C offers better support for communication with on-board devices that are accessed on an occasional basis.The software implementation of  I2C interface  can  be fairly trivially implemented. By default the interface select's Fast mode communication. Since, Sonar and optical sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface. 
 For efficient working of I2C we connected the pullup resistors.    
@@ -104,10 +104,6 @@ When we use resistor of 150Ohms and 68Ohms the leds are more brighter.To maintai
 ## Connectors:    
 Different types of connectors are used to connect the Interfaces and devices.
  1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Complexity for connecting can be eliminated. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent.
-## Dimensions and Calculations.   
-The Current Micro controller processing Board Dimensions   
-* Board length = 60.000 mm  
-* Board width = 45.000 mm   
 ### Calculation of trace width:
    
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PCB.jpg)
