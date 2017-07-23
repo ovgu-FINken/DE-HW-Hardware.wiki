@@ -12,10 +12,10 @@ The shape of the micro controller board is bigger ( measurements as mentioned ab
 ****
 # **Microcontroller Processing Board**
 ## Dimensions    
-The Current Micro controller processing Board Dimensions   
+The Current Microcontroller processing Board Dimensions   
 * Board length = 60.000 mm  
 * Board width = 45.000 mm   
-Distance between the holes on  Micro controller processing board   
+Distance between the holes on  Microcontroller processing board   
 * length =26.56  mm  
 * Width  =26.60 mm   
 **KICAD Files**  
@@ -24,7 +24,7 @@ Distance between the holes on  Micro controller processing board
 [Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
 [Extension Board .Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)   
 ## STM32F44RET6   
-**Factors for selecting Micro controllers**   
+**Factors for selecting Micro controller**   
 * Economically available with wide range of features
 * The complex software is easily implemented.
 * Provides massive set of interfaces like I2C,UART,SPI  through which we can connect devices like sonar sensor,optical flow sensor,IR Distance sensor, Auto Pilot board.
