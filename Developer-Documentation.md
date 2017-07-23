@@ -128,12 +128,11 @@ For power supply trace width= 0.254mm (10mils)
 
 
 # **Power distribution board**
-* PDB distributes power throughout the quadcopter. Here, in PDB we are using two step down pololu voltage regulators in order to step down the voltages to 3.3V and 5v respectively to provide power supply to all the components in the microcontroller and telemetry board. We also use 6 ( 1*4) female right angled pins which can be connected to ensure the required power supply to the components. 
-PDB specifications:-
+* PDB distributes power throughout the quadcopter. Here, in PDB we are using two step down pololu voltage regulators in order to step down the voltages to 3.3V and 5v respectively to provide power supply to all the components in the microcontroller and telemetry board. We also use 6 ( 1*4) female right angled pins which can be connected to ensure the required power supply to the components.   
+PDB Dimensions:-   
 * Board Length - 50.800mm
-* Board Width - 30.400mm
-* Number of female header pins:- 6( 1 * 4), 1(1 * 2) and 4 GND pads.
-* Pololu Voltage regulators ( step-down)   
+* Board Width - 30.400mm   
+we have choosen two Pololu Voltage regulators ( step-down)   
 D24V10F3 - 3.3V   
 D24V10F5 – 5V   
 **KICAD Files**   
