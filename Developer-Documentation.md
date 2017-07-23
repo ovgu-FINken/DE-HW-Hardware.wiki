@@ -77,12 +77,8 @@ The Current Micro controller processing Board Dimensions
 * Board length = 60.000 mm  
 * Board width = 45.000 mm   
 **Trace Width**    
-Inputs:-
-> Current = 1 Amp       
-> Thickness = 2oZ/ft^2   
-> Temperature rise = 10 degree Celsius      
-> Ambient temperature = 25 degree Celsius      
-> Trace Length = 60.000 mm   
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PCB.jpg)
+  
 Output:-
 The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
 Trace width = 0.150mm  
