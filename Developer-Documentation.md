@@ -26,8 +26,8 @@ Distance between the holes on  Micro controller processing board
 * Economically available with wide range of features
 * The complex software is easily implemented.
 * Provides massive set of interfaces like I2C,UART,SPI  through which we can connect devices like sonar sensor,optical flow sensor,IR Distance sensor, Auto Pilot board.
-* Consumes low power providing high performance
-* Low cost (less than 10$)
+* Consumes low power providing high performance    
+* Low cost (less than 10$)    
         This Micro controller works with the voltage supply of 3.3V. It is responsible for undertaking both control and communication procedure of the quadcopter by combining the implementation of independent components. 
 
 ### Why Internal Clock?
