@@ -2,14 +2,11 @@
 
 ***
 ### List of Requirements
-The Micro controller should provide  more peripherals for connecting devices like sonar sensor,optical flow sensor,IR Distance sensor,Auto Pilot board.The micro controller should be able to flash Led's and can be operational at 3.3V.The micro controller should drive the motor control  for quadcopter. Micro controller should support the complex software implementation.
-
-
+The Micro controller should provide  more peripherals for connecting devices like sonar sensor,optical flow sensor,IR Distance sensor,Auto Pilot board.The micro controller should be able to flash Led's.
+The micro controller should drive the motor control  for quad-copter. Micro controller should support the complex software implementation.It should be operational at 3.3V
+The Board design should fit into the Layout provided.
 ## STM32F44RET6   
-We selected STM32F446RET6 micro controllers. Because this micro controller is  low cost and utilizes low power,provides  high-performanceand it has Motor driven processing and application control. STM32F446RET6 Provides massive set of peripherals like I2C,UART,SPI,ADC  through which we can connect devices like sonar sensor,optical flow sensor,IR Distance sensor,Auto Pilot board. can process the signals more effectively
-It has  FPU (floating point unit)  which speeds up software development. The complex software can be easily implemented.
-It is cheap and  less than 10$.The LQFP package is used because it is having 64 pins.
-It works with the  voltage supply of 3.3V 
+We selected STM32F446RET6 micro controllers. Because this micro controller is  low cost and utilizes low power,provides  high-performance, Motor driven processing and application control. STM32F446RET6 Provides massive set of peripherals like I2C,UART,SPI,ADC  through which we can connect devices like sonar sensor,optical flow sensor,IR Distance sensor,Auto Pilot board.This Micro controller  has  FPU (floating point unit)  which speeds up software development. The complex software can be easily implemented.It is cheap (less than 10$).We selected  LQFP package is because it is having 64 pins.This Micro controller  works with the voltage supply of 3.3V 
 ### Why Internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions 
 * The oscillator frequency only ranges between 4 MHz to 26 MHz.
@@ -20,8 +17,8 @@ We opted for internal clock because if we use external clock then it has the fol
 ## Interfaces of  Micro controller. 
 ## I2C:
 We used I2C interface for connecting Sonar sensor and Optical flow sensor.       
-Because, I2C offers better support for communication with on-board devices that are accessed on an occasional basis.The software implementation of  I2C interface  can  be fairly trivially implemented. By default the interface select Fast Mode communication. Since Sonar and optical Sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface. 
-For efficient working of I2C we need to connect the pullup resistors.
+Because, I2C offers better support for communication with on-board devices that are accessed on an occasional basis.The software implementation of  I2C interface  can  be fairly trivially implemented. By default the interface select's Fast mode communication. Since, Sonar and optical sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface. 
+For efficient working of I2C we connected the pullup resistors.    
 **Pullup Resistor Value calculation**
 > Rpmin=((Vcc- Volmax)/Iol)    
 > Vcc= Input Voltage;Vol= Lowlevel output ;Iol=Induced current sink   
@@ -34,9 +31,9 @@ The minimum resistor value should be 1533ohms.
 tr value should be taken from data sheet.Cb is the total bus capacitance. Bus capacitance can be calculated from PCB trace lengths and pin capacitance.It is quite complicated to estimate and calculate Cb.we just assumed that we can take Value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value.So we thought 2k resistor is best and opted it.
 If the selected  resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration.The resistor which we select has to  satisfy the trade-off between Speed and power.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption and design considerations we selected 2K ohms resistor.   
 ## USART/UART
-   ###
-*We used  USART1 for connecting IR Distance Sensor.Because,IR Distance sensor works better with serial communication. USART can do all of the serial communication during high and low power mode. USART interface has ability to generate clocked data.The data can be serially transferred so we connected IR Distance sensor to USART1.     
-*We used  UART4 for  connecting Autopilot board.Because,Autopilot board should be able to communicate during low speed. Since,UART peripheral can handle low speed communications.  UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream we connected Auto pilot to UART4.
+   ###   
+We used  USART1 for connecting IR Distance Sensor.Because,IR Distance sensor works better with serial communication. USART can do all of the serial communication during high and low power mode. USART interface has ability to generate clocked data.The data can be serially transferred so we connected IR Distance sensor to USART1.        
+We used  UART4 for  connecting Autopilot board.Because,Autopilot board should be able to communicate during low speed. Since,UART peripheral can handle low speed communications.  UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream we connected Auto pilot to UART4.
 ## SPI   
 We used SPI1 for connecting Ranging Sensor.Because, SPI interface can transfer  data at higher speed between the chips on board and it is  unidirectional through which significant margin for delays and mismatches in speed are eliminated which helps in the better working of the Ranging sensor without any delays.
  
