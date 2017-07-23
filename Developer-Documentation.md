@@ -130,8 +130,8 @@ Trace width = 0.150mm
 Telemetry (deRFmega128-22A02) is used for automatic communication process which can send data about the flight, down to the ground station and sends command to the autopilot. Jtag is used in telemetry board for programmable interface and 1*4 Socket strip angled is used to connect Auto-pilot board.   
 Telemetry Specifications:-
 * Board Length – 49.530 mm
-* Board Width – 39.370 mm
-**Calculation of trace width**   
+* Board Width – 39.370 mm   
+### Calculation of trace width   
 
 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telemetry.jpg) 
