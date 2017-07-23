@@ -2,9 +2,11 @@
 
 ***
 ### List of Requirements
-The Micro controller should 
-## STM32   
-STM32 micro controllers provide low cost, low power, high-performance, Motor driven processing and application control. STM32F446RET6 Provides massive set of peripherals like I2C,UART,SPI,ADC.It can process the signals more effectively
+The Micro controller should provide  more peripherals for connecting devices like sonar sensor,optical flow sensor,IR Distance sensor,Auto Pilot board.The micro controller should be able to flash Led's and can be operational at 3.3V.The micro controller should drive the motor control  for quadcopter. Micro controller should support the complex software implementation.
+
+
+## STM32F44RET6   
+STM32 micro controllers is  low cost low power, high-performance, Motor driven processing and application control. STM32F446RET6 Provides massive set of peripherals like I2C,UART,SPI,ADC.It can process the signals more effectively
 It has  FPU (floating point unit)  which speeds up software development. The complex software can be easily implemented.
 It is cheap and  less than 10$.The LQFP package is used because it is having 64 pins.
 It works with the  voltage supply of 3.3V 
@@ -17,8 +19,9 @@ We opted for internal clock because if we use external clock then it has the fol
 ***
 ## Interfaces of  Micro controller. 
 ## I2C:
-I2C is used for  Sonar sensor and Optical flow sensor.       
-I2C also offers better support for communication with on-board devices that are accessed on an occasional basis.By default it uses Fast Mode communications.Since Sonar and optical Sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface. I2C Interface  can  be fairly trivially implemented in software.  
+We used I2C interface for connecting Sonar sensor and Optical flow sensor.       
+Because, I2C offers better support for communication with on-board devices that are accessed on an occasional basis.The software implementation of  I2C interface  can  be fairly trivially implemented. By default the interface select Fast Mode communication. Since Sonar and optical Sensor are devices that are occasionally accessed and requires better data transmission we have connected those devices to I2C interface. 
+For efficient working of I2C we need to connect the pullup resistors.
 **Pullup Resistor Value calculation**
 > Rpmin=((Vcc- Volmax)/Iol)    
 > Vcc= Input Voltage;Vol= Lowlevel output ;Iol=Induced current sink   
@@ -32,10 +35,10 @@ tr value should be taken from data sheet.Cb is the total bus capacitance. Bus ca
 If the selected  resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration.The resistor which we select has to  satisfy the trade-off between Speed and power.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption and design considerations we selected 2K ohms resistor.   
 ## USART/UART
    ###
-* USART1 is connected to IR Distance Sensor.IR Distance Sensor works better with serial communication. USART can do all of the serial communication during high and low power mode.This interface is able to communicate at higher speeds compared to UART.USART interface has ability to generate clocked data.The data can be serially transferred so we connected IR Distance sensor to USART1. 
-* UART4 is connected to Autopilot board.Autopilot board should be able to communicate during low speed.As UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream by using the start bit transition and  UART peripheral can handle low speed communications.We connected Auto pilot to UART4.
+*We used  USART1 for connecting IR Distance Sensor.Because,IR Distance sensor works better with serial communication. USART can do all of the serial communication during high and low power mode.USART is able to communicate at higher speeds compared to UART. USART interface has ability to generate clocked data.The data can be serially transferred so we connected IR Distance sensor to USART1. 
+*We used  UART4 for  connecting Autopilot board.Because,Autopilot board should be able to communicate during low speed. Since,UART peripheral can handle low speed communications.  UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream we connected Auto pilot to UART4.
 ## SPI   
-SPI1 is used to  connect Ranging Sensor. Because, SPI interface can transfer  data at higher speed between the chips on board and It is  Unidirectional through which significant margin for delays and mismatches in speed are eliminated.
+We used SPI1 for connecting Ranging Sensor.Because, SPI interface can transfer  data at higher speed between the chips on board and it is  unidirectional through which significant margin for delays and mismatches in speed are eliminated which helps in the better working of the Ranging sensor without any delays.
  
 ## BOOT
 BOOT pin used for boot loading purpose.It is used to Flash the main memory and System memory.BOOT0 and BOOT1 are connected to VDD via 10K Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
