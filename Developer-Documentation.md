@@ -68,13 +68,13 @@ In order to  reset and/or initialize the system we use the NRST pin. NRST connec
 
 ***
 ## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
-VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with 100nF filtering ceramic capacitors.A polarised capacitor of 4.7uF is connected between VDD and GND.To ensure good operation of the device we should place these capacitors as close as possible or below, the appropriate pins on the underside of the PCB.If we do not use these capacitors it may cause incorrect operation of the device.Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
+VDD ,VDDA pins are connected to 3.3V and VSS and VSSA pins are connected to  GND.VDDA and VSSA is connected to VDD and VSS, respectively.Each power supply pair (VDD/VSS, VDDA/VSSA...) is  decoupled with 100nF filtering ceramic capacitors.A polarised capacitor of 4.7uF is connected between VDD and GND.To ensure good operation of the device we  placed these capacitors as close as possible or below, the appropriate pins on the underside of the PCB.If we do not use these capacitors it may cause incorrect operation of the device.Since the voltage regulator is enabled, VCAP1 pin is connected to  1*4.7 μF Ceramic capacitor.   
 
 
 
 ## LED
 RED and GREEN Leds are used.These different colours are choosed in order to identitfy the difference.Out of which one Led indicate the power supply to the board and the other Led indicate the working of the board .Red and green leds are easily available and  the Voltage drop in the circuit also low for these Leds. WS2812B LEDs are to be connected as per the requirement of the project. It internal includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
-In order to imit the current in the LED to a safe value we use resistors.      
+In order to limit the current in the LED to a safe value we use resistors.      
 Their resistor value for LED is estimated using the formula    
 > R=((Vs-Vf)/I) ohms   
 > R=Resistance to be calculated    
