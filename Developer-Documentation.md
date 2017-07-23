@@ -62,9 +62,9 @@ BOOT pin used for boot loading purpose.It is used to Flash the main memory and S
 ## Debug management
 JTAG connector is used   for programming and debugging Micro controller ,Telemetry boards. JTAG connection uses 3.3v . It connects the host and application on board.
 ## NRST
-In order to  reset and/or initialize the system we use the NRST pin. NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device. NRST pin is connected to a permanent pull-up resistor of 10K ohms.
+In order to  reset and/or initialize the system we use the NRST pin. NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device in order to prevent damage of the pin. NRST pin is connected to a permanent pull-up resistor of 10K ohms.This resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable. If it is connected to VDD directly, then a  pushed down button would cause a short circuit between VDD and GND and is likely to damage pin so we used 10k ohms  resistors in both the user switch and reset switch.
 ## Voltage Regulator:   
- The voltage regulator converts 5V Input to 3.3V output and supplies´it  to Micro controller. This voltage is used by various interfaces and Pins. The specific Voltage regulator is selected because it  provides specific output using only 1.0uF capacitors and features overcurrent limit and overtemperature shut down which makes safe and effective working of the micro controller.
+ The voltage regulator converts 5V Input to 3.3V output and supplies it to Micro controller.This Voltage regulator is selected because it  provides specific output using only 1.0uF capacitors and features over-current limit and over-temperature shut down which makes safe and effective working of the micro controller.
 
 ***
 ## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
