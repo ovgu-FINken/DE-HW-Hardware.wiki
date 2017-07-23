@@ -65,10 +65,15 @@ Their resistor value for LED is estimated using the formula
 > i = LED forward current in Amps  
 > Vf = LED forward voltage drop in Volts   
 > Vs = supply voltage (All values from Data sheet)
-1) Inputs:- i = 20Amp; Vf =2V; Vs =5;
+1) Inputs:- i = 20mA; Vf =2V; Vs =5;
 Output:- R= 150ohms
-2) Inputs:- i = 20Amp; Vf =2V; Vs =3.3V;
-Output:- R ~ 68ohms   
+2) Inputs:- i = 20mA; Vf =2V; Vs =3.3V;
+Output:- R ~ 68ohms  
+**Test Condition** 
+1) Inputs:- i = 10mA; Vf =2V; Vs =5;
+Output:- R=300ohms
+2) Inputs:- i = 10mA; Vf =2V; Vs =3.3V;
+Output:- R ~150ohms   
 ## Connectors:    
 Different types of connectors are used to connect the Interfaces and devices.
  1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Complexity for connecting can be eliminated. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent.
