@@ -74,7 +74,7 @@ Output:- R ~150ohms
 ## Connectors:    
 Different types of connectors are used to connect the Interfaces and devices.
  1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Complexity for connecting can be eliminated. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent.
-## Dimensions and Calculations.   
+## Dimensions and Calculations:   
 The Current Micro controller processing Board Dimensions   
 * Board length = 60.000 mm  
 * Board width = 45.000 mm   
