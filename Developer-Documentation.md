@@ -8,8 +8,7 @@ These boards are placed in the order such that
 Micro controller board is placed on the top of the layout.
 Telemetry board is placed under the Micro controller board.
 The Power distribution board is placed at the bottom of the layout.   
-
-       The shape of the micro controller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimize the size of the microcontroller board, we designed the telemetry board separately. 
+The shape of the micro controller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimize the size of the microcontroller board, we designed the telemetry board separately. 
 ****
 # **Microcontroller Processing Board**
 ## Dimensions    
