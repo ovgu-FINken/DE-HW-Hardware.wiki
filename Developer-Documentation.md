@@ -104,18 +104,26 @@ When we use resistor of 150Ohms and 68Ohms the leds are more brighter.To maintai
 ## Connectors:    
 Different types of connectors are used to connect the Interfaces and devices.
  1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Complexity for connecting can be eliminated. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent.
-### Calculation of trace width:
-   
+### Calculation of trace width: 
+For any given trace on a PCB there is a maximum amount of current it can handle before failure. Here we are using 1 Amp current. Passing large currents through a trace will cause it to dissipate heat, and given enough current (and time) the trace will be destroyed by either burning or by breaking the trace.  All traces will have resistance and it is important to consider this when selecting widths. Knowing the resistance of a trace and the maximum current that will be passed through, will help which width to use.
+
+Calculating the resistance of a trace is not trivial and can involve a lot of work. But there are many trace width calculators available online that will help to guide the choice of trace width when considering ampere capacity.
+
+
+The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)
+
+
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PCB.jpg)
-  
-Output:-
-The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)   
-Trace width = 0.150mm  
-Theoretically, we got trace width value of 0.150mm.
+ 
+Theoretically, we obtained trace width value of 0.150mm (5.91mils)
+
 Practically, in extension.kicad_PCB board we use,
-Default trace width = 0.20mm (7.87mils)   
-For power supply trace width= 0.254mm (10mils).
-        Default trace width and power supply trace width provides adequate resitivity and gives low voltage drop in order to maintain efficiency at room temperature.
+
+Default trace width = 0.20mm (7.87mils)  
+For power supply trace width= 0.254mm (10mils)    
+        Default trace width and power supply trace width provides adequate resitivity and gives low voltage drop in order to maintain efficiency at room temperature.   
+        If we use a thin trace width, then trace is likely to damage because of excess heat. If we use a thick trace width, high voltage drop is obtained when the power supply is given and hence it does not work properly. 
+        
 
 
 # **Power distribution board**
@@ -132,22 +140,47 @@ D24V10F5 – 5V
 [PDB.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.sch)   
 [PDB.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.net)   
 [PDB.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20NEW.kicad_pcb)  
-### Calculation of trace width   
- 
+### Calculation of trace width  
+1) The required trace width is calculated using online 
+
+
+[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
+
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%201.jpg) 
 
 Output:-
-The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
-Trace width = 0.532mm 
+
+Theoretically, we obtained trace width value of 0.532mm (20.9mils)
+
+Practically, in power distribution board we use,
+
+Default trace width = 1.016mm (40 mils)  
+Trace width for 3.3v = 1.016mm (40 mils)    
+Trace width for 5v = 2.54mm (100 mils)   
+
+  
+2) The required trace width is calculated using online 
 
 
+[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)    
 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%202.jpg)
 
-Output:-  
-The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
-Trace width = 0.150mm  
-  
+
+
+Output:-
+
+Theoretically, we obtained trace width value of 0.150mm (5.91mils)
+
+Practically, in power distribution board we use,
+
+Default trace width = 1.016mm (40 mils)  
+Trace width for 3.3v = 1.016mm (40 mils)    
+Trace width for 5v = 2.54mm (100 mils)
+
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%202.jpg)
+
+
 ### Why pololu voltage regulators are preferred?
 * Pololu is a step down voltage regulator.
 * They are switching regulators (also called switched-mode power supplies (SMPS) or DC-to-DC converters) with typical efficiencies between 80% and 93%, which is much more efficient than linear voltage regulators, especially when the difference between the input and output voltage is large.
