@@ -17,6 +17,7 @@ The Current Micro controller processing Board Dimensions
 Distance between the holes on  Micro controller processing board   
 * length =26.56  mm  
 * Width  =26.60 mm   
+KICAD Files  
 [Extension Board .Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pro)   
 [Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
 [Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
@@ -129,6 +130,11 @@ PDB specifications:-
 * Pololu Voltage regulators ( step-down)   
 D24V10F3 - 3.3V   
 D24V10F5 – 5V   
+KICAD Files  
+[PDB.Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.pro)   
+[PDB.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.sch)   
+[PDB.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.net)   
+[PDB.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20NEW.kicad_pcb)  
 ### Calculation of trace width   
  
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%201.jpg) 
