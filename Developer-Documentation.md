@@ -1,12 +1,32 @@
-# **Microcontroller Processing Board**
-
-***
 ### List of Requirements
 The Micro controller should provide  more peripherals for connecting devices like sonar sensor,optical flow sensor,IR Distance sensor,Auto Pilot board.The micro controller should be able to flash Led's.
-The micro controller should drive the motor control  for quad-copter. Micro controller should support the complex software implementation.It should be operational at 3.3V
-The Board design should fit into the Layout provided.
+The micro controller should drive the motor control  for quad-copter. Micro controller should support the complex software implementation.It should be operational at 3.3V.
+The Board design should fit into the layout provided.
+### Board Design
+According to the Frame layout of the copter we designed Micro controller processing board, Power distribution board,Telemetry board.
+These boards are placed in the order such that 
+Micro controller board is placed on the top of the layout.
+Telemetry board is placed under the Micro controller board.
+The Power distribution board is placed at the bottom of the layout.   
+****
+# **Microcontroller Processing Board**
+## Dimensions    
+The Current Micro controller processing Board Dimensions   
+* Board length = 60.000 mm  
+* Board width = 45.000 mm   
+Distance between the holes on  Micro controller processing board   
+* length =26.56  mm  
+* Width  =26.60 mm 
+
 ## STM32F44RET6   
-We selected STM32F446RET6 micro controllers. Because this micro controller is  low cost and utilizes low power,provides  high-performance, motor driven processing and application control. STM32F446RET6 provides massive set of peripherals like I2C,UART,SPI,ADC  through which we can connect devices like sonar sensor,optical flow sensor,IR Distance sensor,Auto Pilot board.This Micro controller  has  FPU (floating point unit)  which speeds up software development. The complex software can be easily implemented.It is cheap (less than 10$).We selected  LQFP package because it is having 64 pins.This Micro controller  works with the voltage supply of 3.3V 
+**Factors for selecting Micro controllers**   
+* Economically available with wide range of features
+* The complex software is easily implemented.
+* Provides massive set of interfaces like I2C,UART,SPI  through which we can connect devices like sonar sensor,optical flow sensor,IR Distance sensor, Auto Pilot board.
+* Consumes low power providing high performance
+* Low cost (less than 10$)
+        This Micro controller works with the voltage supply of 3.3V. It is responsible for undertaking both control and communication procedure of the quadcopter by combining the implementation of independent components. 
+
 ### Why Internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions 
 * The oscillator frequency only ranges between 4 MHz to 26 MHz.
@@ -28,12 +48,12 @@ The minimum resistor value should be 1533ohms.
 > Rpmax=tr/(0.8473*Cb)      
 > tr=Rise time of both SDA and SCL signals    
 > Cb=Capacitive load for each bus line     
-tr value should be taken from data sheet.Cb is the total bus capacitance. Bus capacitance can be calculated from PCB trace lengths and pin capacitance.It is quite complicated to estimate and calculate Cb.we just assumed that we can take Value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value.So we thought 2k resistor is best and opted it.
-If the selected  resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration.The resistor which we select has to  satisfy the trade-off between Speed and power.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption and design considerations we selected 2K ohms resistor.   
+tr value should be taken from data sheet.Cb is the total bus capacitance. Bus capacitance can be calculated from PCB trace lengths and pin capacitance.It is quite complicated to estimate and calculate Cb.we just assumed that we can take Value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value.So we thought 2k ohms resistor is best and opted it.
+If the selected  resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration.The resistor which we select has to  satisfy the trade-off between Speed and power.In order to eliminate a higher speed because of smaller RC delay, and a larger lower power consumption and design considerations we selected 2k ohms resistor.   
 ## USART/UART
    ###   
-We used  USART1 for connecting IR Distance Sensor.Because,IR Distance sensor works better with serial communication. USART can do all of the serial communication during high and low power mode. USART interface has ability to generate clocked data.The data can be serially transferred so we connected IR Distance sensor to USART1.        
-We used  UART4 for  connecting Autopilot board.Because,Autopilot board should be able to communicate during low speed. Since,UART peripheral can handle low speed communications.  UART generates its data clock internally to the microcontroller and synchronizes that clock with the data stream we connected Auto pilot to UART4.
+We used USART1 for connecting IR Distance Sensor.Because,IR Distance sensor works better with serial communication. USART can do all of the serial communication during high and low power mode. USART interface has ability to generate clocked data.The data can be serially transferred so we connected IR Distance sensor to USART1.        
+We used  UART4 for  connecting Autopilot board.Because,Autopilot board should be able to communicate during low speed. Since, UART peripheral can handle low speed communications and generates data clock internally to the microcontroller. So, we connected Auto pilot to UART4.
 ## SPI   
 We used SPI1 for connecting Ranging Sensor.Because, SPI interface can transfer  data at higher speed between the chips on board and it is  unidirectional through which significant margin for delays and mismatches in speed are eliminated which helps in the better working of the Ranging sensor without any delays.
  
@@ -41,9 +61,8 @@ We used SPI1 for connecting Ranging Sensor.Because, SPI interface can transfer  
 BOOT pin used for boot loading purpose.It is used to Flash the main memory and System memory.BOOT0 and BOOT1 are connected to VDD via 10K Resistor in order to never leave them floating.In order to be high via jumper BOOT0and BOOT1 are connected to ground via 10K resistors.
 ## Debug management
 JTAG connector is used   for programming and debugging Micro controller ,Telemetry boards. JTAG connection uses 3.3v . It connects the host and application on board.
-## Tactile Switch
-In order to  reset and/or initialize the system we use the NRST pin.This pin protects the device against parasitic resets.It is connected to a permanent pull-up resistor. NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device.switches uses 10k ohm resistors because , The resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable, at best. If it is  connected directly to VCC, then a pushed down button would cause a short circuit between VCC and GND and is likely to damage some pins.
-
+## NRST
+In order to  reset and/or initialize the system we use the NRST pin. NRST connection includes a 100nF capacitor to ground.The external capacitor on NRST placed as close as possible to the device. NRST pin is connected to a permanent pull-up resistor of 10K ohms.
 ## Voltage Regulator:   
  The voltage regulator converts 5V Input to 3.3V output and supplies´it  to Micro controller. This voltage is used by various interfaces and Pins. The specific Voltage regulator is selected because it  provides specific output using only 1.0uF capacitors and features overcurrent limit and overtemperature shut down which makes safe and effective working of the micro controller.
 
@@ -74,7 +93,7 @@ Output:- R ~150ohms
 ## Connectors:    
 Different types of connectors are used to connect the Interfaces and devices.
  1 * 4 female right angle connector is used to connect the devices to  UART and I2C . 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Complexity for connecting can be eliminated. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent.
-## Dimensions and Calculations:   
+## Dimensions and Calculations.   
 The Current Micro controller processing Board Dimensions   
 * Board length = 60.000 mm  
 * Board width = 45.000 mm   
