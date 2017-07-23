@@ -99,12 +99,7 @@ PDB specifications:-
 D24V10F3 - 3.3V   
 D24V10F5 – 5V   
 ### Calculation of trace width   
-Inputs:   
-1) Current = 2.5Amps   
-* Thickness = 2oZ/ft^2   
-* Temperature rise = 10 degree Celsius   
-* Ambient temperature = 25 degree Celsius   
-* Trace Length = 50.800mm   
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%201.jpg) 
 
 Output:-
 The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
