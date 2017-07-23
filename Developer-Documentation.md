@@ -128,12 +128,7 @@ Telemetry Specifications:-
 * Board Length – 49.530 mm
 * Board Width – 39.370 mm
 **Calculation of trace width**   
-Inputs:
-* Current = 1 Amp
-* Thickness = 2oZ/ft^2
-* Temperature rise = 10 degree Celsius
-* Ambient temperature = 25 degree Celsius
-* Trace Length = 49.530mm   
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telemetry.jpg) 
 
 Output:-  
 The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
