@@ -80,8 +80,9 @@ Different types of connectors are used to connect the Interfaces and devices.
 ## Dimensions and Calculations.   
 The Current Micro controller processing Board Dimensions   
 * Board length = 60.000 mm  
-* Board width = 45.000 mm   
-**Trace Width**    
+* Board width = 45.000 mm      
+** Calculation of trace width:
+   
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PCB.jpg)
   
 Output:-
@@ -104,11 +105,14 @@ PDB specifications:-
 D24V10F3 - 3.3V   
 D24V10F5 – 5V   
 ### Calculation of trace width   
+ 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%201.jpg) 
 
 Output:-
 The required trace width is calculated using[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
 Trace width = 0.532mm 
+
+
 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%202.jpg)
 
@@ -128,6 +132,8 @@ Telemetry Specifications:-
 * Board Length – 49.530 mm
 * Board Width – 39.370 mm
 **Calculation of trace width**   
+
+
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telemetry.jpg) 
 
 Output:-  
