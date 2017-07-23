@@ -6,7 +6,7 @@ The Micro controller should provide  more peripherals for connecting devices lik
 
 
 ## STM32F44RET6   
-STM32 micro controllers is  low cost low power, high-performance, Motor driven processing and application control. STM32F446RET6 Provides massive set of peripherals like I2C,UART,SPI,ADC.It can process the signals more effectively
+We selected STM32F446RET6 micro controllers. Because this micro controller is  low cost and utilizes low power,provides  high-performanceand it has Motor driven processing and application control. STM32F446RET6 Provides massive set of peripherals like I2C,UART,SPI,ADC  through which we can connect devices like sonar sensor,optical flow sensor,IR Distance sensor,Auto Pilot board. can process the signals more effectively
 It has  FPU (floating point unit)  which speeds up software development. The complex software can be easily implemented.
 It is cheap and  less than 10$.The LQFP package is used because it is having 64 pins.
 It works with the  voltage supply of 3.3V 
