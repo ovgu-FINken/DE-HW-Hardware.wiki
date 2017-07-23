@@ -10,7 +10,7 @@ We selected STM32F446RET6 micro controllers. Because this micro controller is  l
 ### Why Internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions 
 * The oscillator frequency only ranges between 4 MHz to 26 MHz.
-* Need for one Resistor , two Capacitors and a crystal to design.
+* Need for  one Resistor , two Capacitors and a crystal to design.
 * Need more efforts to connect near to the Micro controller.
 
 ***
