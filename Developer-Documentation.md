@@ -1,6 +1,5 @@
 ### List of Requirements
-The microcontroller should provide more peripherals for connecting devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board. The microcontroller should be able to flash led's.
-The micro controller should drive the motor control for quadcopter. Microcontroller should support the complex software implementation.It should be operational at 3.3V.
+The microcontroller should provide more peripherals for connecting devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.  
 The board design should fit into the layout provided.
 ### Board Design
 According to the frame layout of the copter we designed Microcontroller processing board, Power distribution board and Telemetry board.
@@ -15,9 +14,9 @@ The shape of the micro controller board is bigger ( measurements as mentioned ab
 The Current microcontroller processing board dimensions   
 * Board length = 60.000 mm  
 * Board width = 45.000 mm   
-Distance between the holes on microcontroller processing board   
-* Length =26.56 mm  
-* Width  =26.60 mm   
+Distance between the holes are placed equally in square shape on microcontroller processing board   
+* Length =30.50 mm  
+* Width  =30.50 mm   
 **KICAD Files**  
 [Extension Board .Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pro)   
 [Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
