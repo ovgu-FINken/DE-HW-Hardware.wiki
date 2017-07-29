@@ -119,9 +119,9 @@ Theoretically, we obtained trace width value of 0.150mm (5.91mils)
 Practically, in extension.kicad_PCB board we use,
 
 Default trace width = 0.20mm (7.87mils)  
-For power supply trace width= 0.254mm (10mils)    
-         
-     As mentioned in the above values, we have obtained minimum trace width in theoretical and maximum trace width in practical. For minimum trace width, when the power is supplied, the voltage drop is more and high amount of heat is generated making the circuit damage. In order to avoid the damage of the circuit, We have preferred bigger trace width because the voltage drop is low and less heat is generated.  
+For power supply trace width= 0.254mm (10mils)   
+
+As mentioned in the above values, we have obtained minimum trace width in theoretical and maximum trace width in practical. For minimum trace width, when the power is supplied, the voltage drop is more and high amount of heat is generated making the circuit damage. In order to avoid the damage of the circuit, We have preferred bigger trace width because the voltage drop is low and less heat is generated.  
         
 
 
