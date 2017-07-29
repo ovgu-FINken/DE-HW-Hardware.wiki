@@ -25,7 +25,7 @@ Distance between the holes are placed equally in square shape on microcontroller
 ## STM32F44RET6   
 **Factors for selecting microcontroller**   
 * Economically available with wide range of features.
-* Complex software is easily implemented.
+* Software runs fast.
 * Provides massive set of interfaces like I2C, UART, SPI  through which we can connect devices like sonar sensor,optical flow sensor,IR distance sensor, auto pilot board.
 * Consumes low power providing high performance.    
 * Low cost (less than 10$).   
