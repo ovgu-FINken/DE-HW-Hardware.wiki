@@ -1,6 +1,6 @@
 ### List of Requirements
-The microcontroller should provide more peripherals for connecting devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.  
-The board design should fit into the layout provided.
+The microcontroller should provide more peripherals for connecting devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board. WS2812B led's are to be connected as per the requirement of the
+project.The board design should fit into the layout provided.
 ### Board Design
 According to the frame layout of the copter we designed Microcontroller processing board, Power distribution board and Telemetry board.
 These boards are placed in the order such that 
@@ -120,8 +120,8 @@ Practically, in extension.kicad_PCB board we use,
 
 Default trace width = 0.20mm (7.87mils)  
 For power supply trace width= 0.254mm (10mils)    
-        Default trace width and power supply trace width provides adequate resitivity and gives low voltage drop in order to maintain efficiency at room temperature.   
-        If we use a thin trace width, then trace is likely to damage because of excess heat. If we use a thick trace width, high voltage drop is obtained when the power supply is given and hence it does not work properly. 
+         
+     As mentioned in the above values, we have obtained minimum trace width in theoretical and maximum trace width in practical. For minimum trace width, when the power is supplied, the voltage drop is more and high amount of heat is generated making the circuit damage. In order to avoid the damage of the circuit, We have preferred bigger trace width because the voltage drop is low and less heat is generated.  
         
 
 
@@ -178,13 +178,14 @@ Trace width for 5v = 2.54mm (100 mils)
 
 
 ### Why pololu voltage regulators are preferred?
-* Pololu is a step down voltage regulator.
-* They are switching regulators (also called switched-mode power supplies (SMPS) or DC-to-DC converters) with typical efficiencies between 80% and 93%, which is much more efficient than linear voltage regulators, especially when the difference between the input and output voltage is large.
-* These regulators have a power-save mode that activates at light loads and a low quiescent (no load) current draw, which make them well suited for applications that are run from a battery. 
-* The regulators feature short-circuit/over-current protection, and thermal shutdown helps prevent damage from overheating.   
+* We have used pololu voltage regulators to step down the external battery voltage to 3.3v and 5v.
+* More efficient than the linear voltage regulators.
+
 
 # Telemetry 
-Telemetry (deRFmega128-22A02) is used for automatic communication process which can send data about the flight, down to the ground station and sends command to the auto pilot. Jtag is used in telemetry board for programmable interface and 1*4 Socket strip angled is used to connect auto pilot board.   
+* Telemetry (deRFmega128-22A02) module is placed on the PCB. 
+* It is used for automatic communication process which can send data about the flight, down to the ground station and sends command to the auto pilot. 
+* Jtag is used in telemetry board for programmable interface and 1*4 Socket strip angled is used to connect auto pilot board.   
 ## Telemetry Dimensions:-
 * Board Length – 49.530 mm
 * Board Width – 39.370 mm   
