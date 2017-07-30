@@ -47,14 +47,14 @@ We opted for internal clock because if we use external clock then it has the fol
 * The oscillator frequency only ranges between 4 MHz to 26 MHz.
 * Need for one Resistor , two Capacitors and a crystal to design.
 * Need more efforts to connect near to the Micro controller.
-## Components
-[STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)    
+## Components   
 For the efficient working of microcontroller we have to connect some additional components.   
 ### Capacitors    
 The decoupling capacitors of 100nF are connected between VDD/VSS, VDDA/VSSA.   
 A polarised capacitor of 4.7 uF is connected between VDD and GND.   
 VCAP1 pin is connected to one 4.7 μF ceramic capacitor.    
 To ensure good operation of the device we placed these capacitors as close as possible or below, the appropriate pins on the underside of the PCB. If we do not use these capacitors it may cause incorrect operation of the device.   
+_Note:- All values from Datasheet_ [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf) 
 ### BOOT
 We use BOOT pin  for boot loading purpose. It is used to flash the main memory and system memory. BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. In order to be high via jumper BOOT0 and BOOT1 are connected to ground via 10K resistors.
 ### Debug management
@@ -72,7 +72,7 @@ Their resistor value for LED is estimated using the formula
 > R=Resistance to be calculated    
 > i = Led forward current in mA  
 > Vf = Led forward voltage drop in Volts   
-> Vs = supply voltage (All values from data sheet)   
+> Vs = supply voltage (_all values from data sheet_)   
    
 > **Test Condition 1** 
 >  1) Inputs:- i = 20mA; Vf =2V; Vs =5;
@@ -96,7 +96,7 @@ For efficient working of I2C we connected the pullup resistors.
 **Pullup resistor value calculation**
 > Rpmin= ((Vcc- Volmax)/Iol)    
 > Vcc= Input voltage; Vol= low level output; Iol=Induced current sink   
-> Vcc= 5V; Vol= 0.4V; Iol=3mA (Values from datasheet)    
+> Vcc= 5V; Vol= 0.4V; Iol=3mA (_all values from datasheet_)    
 > Rpmin= 1533Ohms   
 The minimum resistor value should be 1533 ohms.    
 > Rpmax= tr/(0.8473*Cb)      
