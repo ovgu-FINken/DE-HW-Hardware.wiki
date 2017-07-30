@@ -2,7 +2,7 @@
 Microcontroller should be able to  provide interfaces such that:   
 * Sonarsensor should be connected I2C and support frequency of 50KHz.   
 * Optical Flow sensor should be connected to I2C or UART and support frequency of  >=100KHz.    
-* IR-Distance sensor should be connected to I2C or USART and  support frequency of  1KHz.   
+* IR-Distance sensor should be connected to I2C or USART and  support frequency of  30MHz.   
 * Telemetry should be connected to UART or I2C or SPI and support speed of >=2Mbps.   
 * Ranging sensor should be connected to SPI.      
 Micontroller should support programmers to program in easy and efficient way.It should support enough speed for complex software development.   
@@ -90,7 +90,7 @@ Different types of connectors are used to connect the interfaces and devices.
  1 * 4 female right angle connector is used to connect the devices to  UART and I2C. 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent. 
 ## Interfaces of  microcontroller. 
 ### I2C
-We used I2C interface for connecting sonar sensor and optical flow sensor because I2C offers better support for communication with on-board devices that are accessed on an occasional basis. The software implementation of I2C interface  can be fairly trivially implemented. By default the interface select's fast mode communication. Since, sonar and optical sensors are devices that are occasionally accessed and requires better data transmission. so, we have connected those devices to I2C interface. 
+We used I2C interface for connecting sonar sensor and optical flow sensor because I2C offers better support for communication with on-board devices that are accessed on an occasional basis. The software implementation of I2C interface  can be fairly trivially implemented. By default the interface select's fast mode communication(upto 400KHz). Since, sonar and optical sensors are devices that are occasionally accessed and requires better data transmission. so, we have connected those devices to I2C interface. 
 For efficient working of I2C we connected the pullup resistors.    
 **Pullup resistor value calculation**
 > Rpmin= ((Vcc- Volmax)/Iol)    
@@ -104,8 +104,8 @@ The minimum resistor value should be 1533 ohms.
 tr value should be taken from data sheet. Cb is the total bus capacitance. Bus capacitance can be calculated from PCB trace lengths and pin capacitance. It is quite complicated to estimate and calculate Cb. we just assumed that we can take value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value. So, we thought 2k ohms resistor is best and opted it.
 If the selected resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration. The resistor which we select has to satisfy the trade-off between speed and power. we selected 2k ohms resistor, in order to eliminate a higher speed because of smaller RC delay and low power consumption.   
 ### USART/UART   
-We used USART1 for connecting IR distance sensor. Because, IR distance sensor works better with serial communication. USART can do all of the serial communication during high and low power mode. USART interface has ability to generate clocked data. The data can be serially transferred so we connected IR Distance sensor to USART1.        
-We used UART4 for connecting auto pilot board. Because, auto pilot board should be able to communicate during low speed. Since, UART peripheral can handle low speed communications and generates data clock internally to the microcontroller. So, we connected auto pilot to UART4.
+We used USART1 for connecting IR distance sensor. Because, IR distance sensor works better with serial communication. USART can do all of the serial communication during high and low power mode it can support upto of 90MHz frequency. USART interface has ability to generate clocked data. The data can be serially transferred so we connected IR Distance sensor to USART1.        
+We used UART4 for connecting auto pilot board. Because, auto pilot board should be able to communicate during low speed and it has communication speed >2Mbps. Since, UART peripheral can handle low speed communications and generates data clock internally to the microcontroller. So, we connected auto pilot to UART4.
 ### SPI   
 We used SPI1 for connecting ranging sensor. Because, SPI interface can transfer data at higher speed between the chips on board and it is unidirectional through which significant margin for delays and mismatches in speed are eliminated which helps in the better working of the ranging sensor without any delays.
 ### Calculation of trace width: 
