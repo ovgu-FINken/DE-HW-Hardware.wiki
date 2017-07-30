@@ -1,4 +1,7 @@
-### List of Requirements   
+# Developer Documentation #
+***
+
+## List of Requirements   
 Microcontroller should be able to  provide interfaces such that:   
 * Sonarsensor should be connected I2C and support frequency of 50KHz.   
 * Optical Flow sensor should be connected to I2C or UART and support frequency of  >=100KHz.    
@@ -11,7 +14,7 @@ Microcontroller should be cost efficient and use low-power consumption.
 The microcontroller board should be able to support extra components that are needed to be connected for efficient working.     
 The micro controller processing board should be designed with minimum length and width(according to  provided layout) so that all  components should fit  into the board in parallel without disturbing the other components working on the copter (without disturbing airflow from the motors).  
 The wiring from the board should not be complex and it should be easy to connect.   
-### Board Design
+## Board Design
 According to the frame layout of the copter we designed Microcontroller processing board, Power distribution board and Telemetry board.   
 These boards are placed in the order such that    
 Microcontroller board is placed on the top of the layout.   
@@ -61,7 +64,7 @@ We use BOOT pin  for boot loading purpose. It is used to flash the main memory a
 JTAG connector is used for programming and debugging Microcontroller and Telemetry boards. JTAG connection uses 3.3v. It connects the host and application on board.
 ### NRST
 In order to reset and/or initialize the system we use the NRST pin. NRST connection includes a 100nF capacitor to ground. The external capacitor on NRST placed as close as possible to the device in order to prevent damage of the pin. NRST pin is connected to a permanent pull-up resistor of 10K ohms. This resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable. If it is connected to VDD directly, then a pushed down button would cause a short circuit between VDD and GND and is likely to damage pin so we used 10k ohms resistors in both the user switch and reset switch.
-### Voltage Regulator:   
+### Voltage Regulator     
  The voltage regulator converts 5V input to 3.3V output and supplies it to microcontroller. This voltage regulator is selected because it provides specific output using only 1.0 uF capacitors and features over-current limit and over-temperature shut down which makes safe and effective working of the microcontroller.
 ### LED
 WS2812B led's are to be connected as per the requirement of the project. It internally includes intelligent digital port data latch and signal reshaping amplification drive circuit.      
@@ -86,10 +89,10 @@ Their resistor value for LED is estimated using the formula
 > Output:- R ~150 ohms    
 
 When we use resistors of 150 ohms and 68 ohms the led's are more brighter. To maintain the normal brightness, we used resistors 300 ohms and 150 ohms resistors for 5V and 3.3V supply respectively. 
-### Connectors:    
+### Connectors    
 Different types of connectors are used to connect the interfaces and devices.   
  1 * 4 female right angle connector is used to connect the devices to  UART and I2C. 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent. 
-## Interfaces of  microcontroller. 
+## Interfaces of  microcontroller  
 ### I2C
 We used I2C interface for connecting sonar sensor and optical flow sensor because I2C offers better support for communication with on-board devices that are accessed on an occasional basis. The software implementation of I2C interface  can be fairly trivially implemented. By default the interface select's fast mode communication(upto 400KHz). Since, sonar and optical sensors are devices that are occasionally accessed and requires better data transmission. so, we have connected those devices to I2C interface. 
 For efficient working of I2C we connected the pullup resistors.    
@@ -124,9 +127,9 @@ As mentioned in the above values, we have obtained minimum trace width in theore
         
 
 
-# **Power distribution board**
+## **Power distribution board**
 * PDB distributes power throughout the quadcopter. Here, in PDB we are using two step down pololu voltage regulators in order to step down the voltages to 3.3V and 5v respectively to provide power supply to all the components in the microcontroller and telemetry board. We also use 6 ( 1*4) female right angled pins which can be connected to ensure the required power supply to the components.   
-## PDB Dimensions:-   
+### PDB Dimensions:-   
 * Board Length - 50.800mm
 * Board Width - 30.400mm   
 we have choosen two Pololu Voltage regulators ( step-down)   
@@ -181,11 +184,11 @@ Trace width for 5v = 2.54mm (100 mils)
 * More efficient than the linear voltage regulators.
 
 
-# Telemetry 
+## Telemetry 
 * Telemetry (deRFmega128-22A02) module is placed on the PCB. 
 * It is used for automatic communication process which can send data about the flight, down to the ground station and sends command to the auto pilot. 
 * Jtag is used in telemetry board for programmable interface and 1*4 Socket strip angled is used to connect auto pilot board.   
-## Telemetry Dimensions:-
+### Telemetry Dimensions:-
 * Board Length – 49.530 mm
 * Board Width – 39.370 mm   
 **KICAD Files**    
