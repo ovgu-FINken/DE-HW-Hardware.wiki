@@ -11,11 +11,6 @@ Microcontroller should be cost efficient and use low-power consumption.
 The microcontroller board should be able to support extra components that are needed to be connected for efficient working.     
 The micro controller processing board should be designed with minimum length and width(according to layout provided) so that all  components should fit  into the board in parallel without disturbing the other components working on the copter (without disturbing airflow from the motors).  
 The wiring from the board should not be complex and it should be easy to connect.   
-
-
-
-
-
 ### Board Design
 According to the frame layout of the copter we designed Microcontroller processing board, Power distribution board and Telemetry board.
 These boards are placed in the order such that 
