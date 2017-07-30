@@ -104,7 +104,8 @@ For efficient working of I2C we connected the pullup resistors.
 The minimum resistor value should be 1533 ohms.    
 > Rpmax= tr/(0.8473*Cb)      
 > tr= Rise time of both SDA and SCL signals    
-> Cb= Capacitive load for each bus line     
+> Cb= Capacitive load for each bus line       
+
 tr value should be taken from data sheet. Cb is the total bus capacitance. Bus capacitance can be calculated from PCB trace lengths and pin capacitance. It is quite complicated to estimate and calculate Cb. we just assumed that we can take value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value. So, we thought 2k ohms resistor is best and opted it.
 If the selected resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration. The resistor which we select has to satisfy the trade-off between speed and power. we selected 2k ohms resistor, in order to eliminate a higher speed because of smaller RC delay and low power consumption.   
 ### USART/UART   
@@ -112,7 +113,7 @@ We used USART1 for connecting IR distance sensor. Because, IR distance sensor wo
 We used UART4 for connecting auto pilot board. Because, auto pilot board should be able to communicate during low speed and it has communication speed >2Mbps. Since, UART peripheral can handle low speed communications and generates data clock internally to the microcontroller. So, we connected auto pilot to UART4.
 ### SPI   
 We used SPI1 for connecting ranging sensor. Because, SPI interface can transfer data at higher speed between the chips on board and it is unidirectional through which significant margin for delays and mismatches in speed are eliminated which helps in the better working of the ranging sensor without any delays.
-### Calculation of trace width: 
+### Calculation of trace width 
 For any given trace on a PCB there is a maximum amount of current it can handle before failure. Here we are using 1 Amp current. Passing large currents through a trace will cause it to dissipate heat, and given enough current (and time) the trace will be destroyed by either burning or by breaking the trace.  All traces will have resistance and it is important to consider this when selecting widths. Knowing the resistance of a trace and the maximum current that will be passed through, will help which width to use.
 
 Calculating the resistance of a trace is not trivial and can involve a lot of work. But there are many trace width calculators available online that will help to guide the choice of trace width when considering ampere capacity.   
