@@ -74,16 +74,16 @@ Their resistor value for LED is estimated using the formula
 > Vf = Led forward voltage drop in Volts   
 > Vs = supply voltage (All values from data sheet)   
    
-**Test Condition 1** 
-1) Inputs:- i = 20mA; Vf =2V; Vs =5;
-Output:- R= 150 ohms
-2) Inputs:- i = 20mA; Vf =2V; Vs =3.3V;
-Output:- R ~ 68 ohms   
-**Test Condition 2** 
-1) Inputs:- i = 10mA; Vf =2V; Vs =5;
-Output:- R=300 ohms
-2) Inputs:- i = 10mA; Vf =2V; Vs =3.3V;
-Output:- R ~150 ohms   
+> **Test Condition 1** 
+>  1) Inputs:- i = 20mA; Vf =2V; Vs =5;
+>Output:- R= 150 ohms
+> 2) Inputs:- i = 20mA; Vf =2V; Vs =3.3V;
+> Output:- R ~ 68 ohms   
+> **Test Condition 2** 
+> 1) Inputs:- i = 10mA; Vf =2V; Vs =5;
+> Output:- R=300 ohms
+> 2) Inputs:- i = 10mA; Vf =2V; Vs =3.3V;
+> Output:- R ~150 ohms   
 When we use resistors of 150 ohms and 68 ohms the led's are more brighter. To maintain the normal brightness, we used resistors 300 ohms and 150 ohms resistors for 5V and 3.3V supply respectively. 
 ### Connectors:    
 Different types of connectors are used to connect the interfaces and devices.   
