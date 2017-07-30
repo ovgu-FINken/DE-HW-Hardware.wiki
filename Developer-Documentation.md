@@ -2,7 +2,7 @@
 Microcontroller should be able to  provide interfaces such that:   
 * Sonarsensor should be connected I2C and support frequency of 50KHz.   
 * Optical Flow sensor should be connected to I2C or UART and support frequency of  >=100KHz.    
-* IR-Distance sensor should be connected to I2C or USART and  support frequency of  1KHz, bandwidth of 24Bit.   
+* IR-Distance sensor should be connected to I2C or USART and  support frequency of  1KHz.   
 * Telemetry should be connected to UART or I2C or SPI and support speed of >=2Mbps.   
 * Ranging sensor should be connected to SPI.      
 Micontroller should support programmers to program in easy and efficient way.It should support enough speed for complex software development.   
@@ -47,15 +47,13 @@ We opted for internal clock because if we use external clock then it has the fol
 * The oscillator frequency only ranges between 4 MHz to 26 MHz.
 * Need for one Resistor , two Capacitors and a crystal to design.
 * Need more efforts to connect near to the Micro controller.
-
-***
 ## Components
-## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
+[STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)    
 For the efficient working of microcontroller we have to connect some additional components.   
-###Capacitors    
+### Capacitors    
 The decoupling capacitors of 100nF are connected between VDD/VSS, VDDA/VSSA.   
-A polarised capacitor of 4.7 uF is connected between VDD and GND.
-VCAP1 pin is connected to one 4.7 μF ceramic capacitor.  
+A polarised capacitor of 4.7 uF is connected between VDD and GND.   
+VCAP1 pin is connected to one 4.7 μF ceramic capacitor.    
 To ensure good operation of the device we placed these capacitors as close as possible or below, the appropriate pins on the underside of the PCB. If we do not use these capacitors it may cause incorrect operation of the device.   
 ### BOOT
 We use BOOT pin  for boot loading purpose. It is used to flash the main memory and system memory. BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. In order to be high via jumper BOOT0 and BOOT1 are connected to ground via 10K resistors.
@@ -65,7 +63,7 @@ JTAG connector is used for programming and debugging Microcontroller and Telemet
 In order to reset and/or initialize the system we use the NRST pin. NRST connection includes a 100nF capacitor to ground. The external capacitor on NRST placed as close as possible to the device in order to prevent damage of the pin. NRST pin is connected to a permanent pull-up resistor of 10K ohms. This resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable. If it is connected to VDD directly, then a pushed down button would cause a short circuit between VDD and GND and is likely to damage pin so we used 10k ohms resistors in both the user switch and reset switch.
 ### Voltage Regulator:   
  The voltage regulator converts 5V input to 3.3V output and supplies it to microcontroller. This voltage regulator is selected because it provides specific output using only 1.0 uF capacitors and features over-current limit and over-temperature shut down which makes safe and effective working of the microcontroller.
-## LED
+### LED
 WS2812B led's are to be connected as per the requirement of the project. It internally includes intelligent digital port data latch and signal reshaping amplification drive circuit.      
 RED and GREEN led's are used. These different colors are chosen in order to identify the difference. Out of which one led indicate the power supply to the board and the other led indicate the working of the board. Red and green led's are easily available and the voltage drop in the circuit also low for these led's.    
 In order to limit the current in the led to a safe value, we use resistors.      
@@ -87,14 +85,11 @@ Output:- R=300 ohms
 2) Inputs:- i = 10mA; Vf =2V; Vs =3.3V;
 Output:- R ~150 ohms   
 When we use resistors of 150 ohms and 68 ohms the led's are more brighter. To maintain the normal brightness, we used resistors 300 ohms and 150 ohms resistors for 5V and 3.3V supply respectively. 
-
-## Connectors:    
+### Connectors:    
 Different types of connectors are used to connect the interfaces and devices.   
  1 * 4 female right angle connector is used to connect the devices to  UART and I2C. 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent. 
-
-
 ## Interfaces of  microcontroller. 
-## I2C
+### I2C
 We used I2C interface for connecting sonar sensor and optical flow sensor because I2C offers better support for communication with on-board devices that are accessed on an occasional basis. The software implementation of I2C interface  can be fairly trivially implemented. By default the interface select's fast mode communication. Since, sonar and optical sensors are devices that are occasionally accessed and requires better data transmission. so, we have connected those devices to I2C interface. 
 For efficient working of I2C we connected the pullup resistors.    
 **Pullup resistor value calculation**
@@ -108,27 +103,19 @@ The minimum resistor value should be 1533 ohms.
 > Cb= Capacitive load for each bus line     
 tr value should be taken from data sheet. Cb is the total bus capacitance. Bus capacitance can be calculated from PCB trace lengths and pin capacitance. It is quite complicated to estimate and calculate Cb. we just assumed that we can take value greater than Rpmin (due to burnout issues) but it should provide a safe maximum-resistance value. So, we thought 2k ohms resistor is best and opted it.
 If the selected resistor value is too high, the line may not rise to a logical high before it is next pulled low. This is an important design consideration. The resistor which we select has to satisfy the trade-off between speed and power. we selected 2k ohms resistor, in order to eliminate a higher speed because of smaller RC delay and low power consumption.   
-## USART/UART
-   ###   
+### USART/UART   
 We used USART1 for connecting IR distance sensor. Because, IR distance sensor works better with serial communication. USART can do all of the serial communication during high and low power mode. USART interface has ability to generate clocked data. The data can be serially transferred so we connected IR Distance sensor to USART1.        
 We used UART4 for connecting auto pilot board. Because, auto pilot board should be able to communicate during low speed. Since, UART peripheral can handle low speed communications and generates data clock internally to the microcontroller. So, we connected auto pilot to UART4.
-## SPI   
+### SPI   
 We used SPI1 for connecting ranging sensor. Because, SPI interface can transfer data at higher speed between the chips on board and it is unidirectional through which significant margin for delays and mismatches in speed are eliminated which helps in the better working of the ranging sensor without any delays.
 ### Calculation of trace width: 
 For any given trace on a PCB there is a maximum amount of current it can handle before failure. Here we are using 1 Amp current. Passing large currents through a trace will cause it to dissipate heat, and given enough current (and time) the trace will be destroyed by either burning or by breaking the trace.  All traces will have resistance and it is important to consider this when selecting widths. Knowing the resistance of a trace and the maximum current that will be passed through, will help which width to use.
 
-Calculating the resistance of a trace is not trivial and can involve a lot of work. But there are many trace width calculators available online that will help to guide the choice of trace width when considering ampere capacity.
-
-
-The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)
-
-
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PCB.jpg)
- 
-Theoretically, we obtained trace width value of 0.150mm (5.91mils)
-
+Calculating the resistance of a trace is not trivial and can involve a lot of work. But there are many trace width calculators available online that will help to guide the choice of trace width when considering ampere capacity.   
+The required trace width is calculated using [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)    
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PCB.jpg)     
+Theoretically, we obtained trace width value of 0.150mm (5.91mils)   
 Practically, in extension.kicad_PCB board we use,
-
 Default trace width = 0.20mm (7.87mils)  
 For power supply trace width= 0.254mm (10mils)   
 
