@@ -8,11 +8,11 @@ Microcontroller should be able to  provide interfaces such that:
 * IR-Distance sensor should be connected to I2C or USART and  support frequency of 30MHz.   
 * Telemetry should be connected to UART or I2C or SPI and support speed of >=2Mbps.   
 * Ranging sensor should be connected to SPI.      
-Micontroller should support programmers to program in easy and efficient way.It should support enough speed for complex software development.   
-Micontroller should be able to provide  interface for connecting WS2812Leds and RGB Leds(indicates the power supply and  working of the board).   
+Microcontroller should support programmer's to program in easy and efficient way. It should support enough speed for complex software development.   
+Microcontroller should be able to provide  interface for connecting WS2812 Led's and RGB Led's (indicates the power supply and working of the board).   
 Microcontroller should be cost efficient and use low-power consumption.         
 The microcontroller board should be able to support extra components that are needed to be connected for efficient working.     
-The micro controller processing board should be designed with minimum length and width(according to  provided layout) so that all  components should fit  into the board in parallel without disturbing the other components working on the copter (without disturbing airflow from the motors).  
+The microcontroller processing board should be designed with minimum length and width (according to provided layout) so that all  components should fit  into the board in parallel without disturbing the other components working on the copter (without disturbing airflow from the motors).  
 The wiring from the board should not be complex and it should be easy to connect.   
 ## Board Design
 According to the frame layout of the copter we designed Microcontroller processing board, Power distribution board and Telemetry board.   
@@ -38,9 +38,9 @@ The board is designed in this way because it exactly fits into the layout provid
 [Extension Board .Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)   
 ## Micro contoller   
 **Factors for selecting microcontroller**   
-* The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor,optical flow sensor,IR distance sensor, auto pilot board.   
-* Software implementation is convienient and fast.      
-* This micro controller can flash Leds.   
+* The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor,optical flow sensor, IR distance sensor, auto pilot board.   
+* Software implementation is convenient and fast.      
+* This micro controller can flash Led's.   
 * Consumes low power providing high performance.     
 * It uses low-power consumption.    
 * Low cost (less than 10$).    
@@ -65,10 +65,10 @@ JTAG connector is used for programming and debugging Microcontroller and Telemet
 ### NRST
 In order to reset and/or initialize the system we use the NRST pin. NRST connection includes a 100nF capacitor to ground. The external capacitor on NRST placed as close as possible to the device in order to prevent damage of the pin. NRST pin is connected to a permanent pull-up resistor of 10K ohms. This resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable. If it is connected to VDD directly, then a pushed down button would cause a short circuit between VDD and GND and is likely to damage pin so we used 10k ohms resistors in both the user switch and reset switch.
 ### Voltage Regulator     
- The voltage regulator converts 5V input to 3.3V output and supplies it to microcontroller. This voltage regulator is selected because it provides specific output using only 1.0 uF capacitors and features over-current limit and over-temperature shut down which makes safe and effective working of the microcontroller.
+The voltage regulator converts 5V input to 3.3V output and supplies it to microcontroller. This voltage regulator is selected because it provides specific output using only 1.0 uF capacitors and features over-current limit and over-temperature shut down which makes safe and effective working of the microcontroller.
 ### LED
 WS2812B led's are to be connected as per the requirement of the project. It internally includes intelligent digital port data latch and signal reshaping amplification drive circuit.      
-Four RGB Leds are used at the corners of the board on the front side out of which includes two RED and two GREEN led's. These different colors are chosen in order to identify the difference. Out of which one color led indicate the power supply to the board and the other color led indicate the working of the board. Red and green led's are easily available and the voltage drop in the circuit also low for these led's.    
+Four RGB Led's are used at the corners of the board on the front side out of which includes two RED and two GREEN led's. These different colors are chosen in order to identify the difference. Out of which one color led indicate the power supply to the board and the other color led indicate the working of the board. Red and green led's are easily available and the voltage drop in the circuit also low for these led's.    
 In order to limit the current in the led to a safe value, we use resistors.      
 Their resistor value for LED is estimated using the formula    
 > R=((Vs-Vf)/I) ohms   
