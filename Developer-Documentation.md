@@ -5,13 +5,14 @@ Microcontroller should be able to  provide interfaces such that:
 * IR-Distance sensor should be connected to I2C or USART and  support frequency of  1KHz, bandwidth of 24Bit.   
 * Telemetry should be connected to UART or I2C or SPI and support speed of >=2Mbps.   
 * Ranging sensor should be connected to SPI.      
-Micontroller should support programmers to program in easy and efficient way.It should support enough speed for complex software development . 
-Micontroller should be able to flash WS2812Leds.   
-RGB Leds should be connected in order to identify the working of the board.   
+Micontroller should support programmers to program in easy and efficient way.It should support enough speed for complex software development.   
+Micontroller should be able to flash WS2812Leds.      
+The microcontroller board should be able to support extra components that are needed to be connected for efficient working.     
+Microcontroller should be cost efficient and should use low-power consumption.
+RGB Leds should be connected in order to identify the working of the board.      
 The micro controller processing board should be designed so that it can fit into the layout provided.   
 The wiring from the board should not be complex and it should be easy to connect.   
-The microcontroller board should be able to support extra components that need to be connected for efficient working.   
-Microcontroller should be cost efficient and should use low-power consumption.
+
 
 
 
