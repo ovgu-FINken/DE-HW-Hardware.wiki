@@ -6,40 +6,41 @@ Microcontroller should be able to  provide interfaces such that:
 * Telemetry should be connected to UART or I2C or SPI and support speed of >=2Mbps.   
 * Ranging sensor should be connected to SPI.      
 Micontroller should support programmers to program in easy and efficient way.It should support enough speed for complex software development.   
-Micontroller should be able to provide  interface for connecting WS2812Leds and RGB Leds(indicates the power supply and  working of the board).
+Micontroller should be able to provide  interface for connecting WS2812Leds and RGB Leds(indicates the power supply and  working of the board).   
 Microcontroller should be cost efficient and use low-power consumption.         
 The microcontroller board should be able to support extra components that are needed to be connected for efficient working.     
 The micro controller processing board should be designed with minimum length and width(according to layout provided) so that all  components should fit  into the board in parallel without disturbing the other components working on the copter (without disturbing airflow from the motors).  
 The wiring from the board should not be complex and it should be easy to connect.   
 ### Board Design
-According to the frame layout of the copter we designed Microcontroller processing board, Power distribution board and Telemetry board.
-These boards are placed in the order such that 
-Microcontroller board is placed on the top of the layout.
-Telemetry board is placed under the microcontroller board.
-The Power distribution board is placed at the bottom of the layout.   
+According to the frame layout of the copter we designed Microcontroller processing board, Power distribution board and Telemetry board.   
+These boards are placed in the order such that    
+Microcontroller board is placed on the top of the layout.   
+Telemetry board is placed under the microcontroller board.   
+The Power distribution board is placed at the bottom of the layout.      
 The shape of the micro controller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimize the size of the microcontroller board, we designed the telemetry board separately. 
 ****
 # **Microcontroller Processing Board**
 ## Dimensions    
 The Current microcontroller processing board dimensions   
 * Board length = 60.000 mm  
-* Board width = 45.000 mm   
+* Board width = 45.000 mm 
 Distance between the holes are placed equally in square shape on microcontroller processing board   
 * Length =30.50 mm  
-* Width  =30.50 mm   
+* Width  =30.50 mm     
+The board is designed in this way because it exactly fits into the layout provided and doesn't effect the working of copter motors.   
 **KICAD Files**  
 [Extension Board .Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pro)   
 [Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
 [Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
 [Extension Board .Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)   
-## STM32F44RET6   
+## Micro contoller   
 **Factors for selecting microcontroller**   
-* Economically available with wide range of features.
-* Software runs fast.
-* Provides massive set of interfaces like I2C, UART, SPI  through which we can connect devices like sonar sensor,optical flow sensor,IR distance sensor, auto pilot board.
-* Consumes low power providing high performance.    
-* Low cost (less than 10$).   
-        This microcontroller works with the voltage supply of 3.3V. It is responsible for undertaking both control and communication procedure of the quadcopter by combining the implementation of independent components. 
+* The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor,optical flow sensor,IR distance sensor, auto pilot board.   
+* Software implementation is convienient and fast.      
+* This micro controller can flash Leds.   
+* Consumes low power providing high performance.     
+* It uses lowpower consumption.    
+* Low cost (less than 10$).    
 
 ### Why internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions: 
