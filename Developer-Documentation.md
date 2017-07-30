@@ -23,7 +23,7 @@ The shape of the micro controller board is bigger ( measurements as mentioned ab
 ## Dimensions    
 The Current microcontroller processing board dimensions   
 * Board length = 60.000 mm  
-* Board width = 45.000 mm 
+* Board width = 45.000 mm    
 Distance between the holes are placed equally in square shape on microcontroller processing board   
 * Length =30.50 mm  
 * Width  =30.50 mm     
@@ -65,12 +65,12 @@ In order to reset and/or initialize the system we use the NRST pin. NRST connect
  The voltage regulator converts 5V input to 3.3V output and supplies it to microcontroller. This voltage regulator is selected because it provides specific output using only 1.0 uF capacitors and features over-current limit and over-temperature shut down which makes safe and effective working of the microcontroller.
 ### LED
 WS2812B led's are to be connected as per the requirement of the project. It internally includes intelligent digital port data latch and signal reshaping amplification drive circuit.      
-RED and GREEN led's are used. These different colors are chosen in order to identify the difference. Out of which one led indicate the power supply to the board and the other led indicate the working of the board. Red and green led's are easily available and the voltage drop in the circuit also low for these led's.    
+Four RGB Leds are used at the corners of the board on the front side out of which includes two RED and two GREEN led's. These different colors are chosen in order to identify the difference. Out of which one color led indicate the power supply to the board and the other color led indicate the working of the board. Red and green led's are easily available and the voltage drop in the circuit also low for these led's.    
 In order to limit the current in the led to a safe value, we use resistors.      
 Their resistor value for LED is estimated using the formula    
 > R=((Vs-Vf)/I) ohms   
 > R=Resistance to be calculated    
-> i = Led forward current in mAmps  
+> i = Led forward current in mA  
 > Vf = Led forward voltage drop in Volts   
 > Vs = supply voltage (All values from data sheet)   
    
