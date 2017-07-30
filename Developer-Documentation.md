@@ -27,7 +27,7 @@ The Current microcontroller processing board dimensions
 Distance between the holes are placed equally in square shape on microcontroller processing board   
 * Length =30.50 mm  
 * Width  =30.50 mm     
-The board is designed in this way because it exactly fits into the layout provided and doesn't effect the working of copter motors.   
+The board is designed in this way because it exactly fits into the layout provided and doesn't effect the working of copter motors airflow .   
 **KICAD Files**  
 [Extension Board .Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pro)   
 [Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
@@ -39,7 +39,7 @@ The board is designed in this way because it exactly fits into the layout provid
 * Software implementation is convienient and fast.      
 * This micro controller can flash Leds.   
 * Consumes low power providing high performance.     
-* It uses lowpower consumption.    
+* It uses low-power consumption.    
 * Low cost (less than 10$).    
 
 ### Why internal Clock?
@@ -49,6 +49,50 @@ We opted for internal clock because if we use external clock then it has the fol
 * Need more efforts to connect near to the Micro controller.
 
 ***
+## Components
+## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
+For the efficient working of microcontroller we have to connect some additional components.   
+###Capacitors    
+The decoupling capacitors of 100nF are connected between VDD/VSS, VDDA/VSSA.   
+A polarised capacitor of 4.7 uF is connected between VDD and GND.
+VCAP1 pin is connected to one 4.7 μF ceramic capacitor.  
+To ensure good operation of the device we placed these capacitors as close as possible or below, the appropriate pins on the underside of the PCB. If we do not use these capacitors it may cause incorrect operation of the device.   
+### BOOT
+We use BOOT pin  for boot loading purpose. It is used to flash the main memory and system memory. BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. In order to be high via jumper BOOT0 and BOOT1 are connected to ground via 10K resistors.
+### Debug management
+JTAG connector is used for programming and debugging Microcontroller and Telemetry boards. JTAG connection uses 3.3v. It connects the host and application on board.
+### NRST
+In order to reset and/or initialize the system we use the NRST pin. NRST connection includes a 100nF capacitor to ground. The external capacitor on NRST placed as close as possible to the device in order to prevent damage of the pin. NRST pin is connected to a permanent pull-up resistor of 10K ohms. This resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable. If it is connected to VDD directly, then a pushed down button would cause a short circuit between VDD and GND and is likely to damage pin so we used 10k ohms resistors in both the user switch and reset switch.
+### Voltage Regulator:   
+ The voltage regulator converts 5V input to 3.3V output and supplies it to microcontroller. This voltage regulator is selected because it provides specific output using only 1.0 uF capacitors and features over-current limit and over-temperature shut down which makes safe and effective working of the microcontroller.
+## LED
+WS2812B led's are to be connected as per the requirement of the project. It internally includes intelligent digital port data latch and signal reshaping amplification drive circuit.      
+RED and GREEN led's are used. These different colors are chosen in order to identify the difference. Out of which one led indicate the power supply to the board and the other led indicate the working of the board. Red and green led's are easily available and the voltage drop in the circuit also low for these led's.    
+In order to limit the current in the led to a safe value, we use resistors.      
+Their resistor value for LED is estimated using the formula    
+> R=((Vs-Vf)/I) ohms   
+> R=Resistance to be calculated    
+> i = Led forward current in mAmps  
+> Vf = Led forward voltage drop in Volts   
+> Vs = supply voltage (All values from data sheet)   
+   
+**Test Condition 1** 
+1) Inputs:- i = 20mA; Vf =2V; Vs =5;
+Output:- R= 150 ohms
+2) Inputs:- i = 20mA; Vf =2V; Vs =3.3V;
+Output:- R ~ 68 ohms   
+**Test Condition 2** 
+1) Inputs:- i = 10mA; Vf =2V; Vs =5;
+Output:- R=300 ohms
+2) Inputs:- i = 10mA; Vf =2V; Vs =3.3V;
+Output:- R ~150 ohms   
+When we use resistors of 150 ohms and 68 ohms the led's are more brighter. To maintain the normal brightness, we used resistors 300 ohms and 150 ohms resistors for 5V and 3.3V supply respectively. 
+
+## Connectors:    
+Different types of connectors are used to connect the interfaces and devices.   
+ 1 * 4 female right angle connector is used to connect the devices to  UART and I2C. 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent. 
+
+
 ## Interfaces of  microcontroller. 
 ## I2C
 We used I2C interface for connecting sonar sensor and optical flow sensor because I2C offers better support for communication with on-board devices that are accessed on an occasional basis. The software implementation of I2C interface  can be fairly trivially implemented. By default the interface select's fast mode communication. Since, sonar and optical sensors are devices that are occasionally accessed and requires better data transmission. so, we have connected those devices to I2C interface. 
@@ -70,50 +114,6 @@ We used USART1 for connecting IR distance sensor. Because, IR distance sensor wo
 We used UART4 for connecting auto pilot board. Because, auto pilot board should be able to communicate during low speed. Since, UART peripheral can handle low speed communications and generates data clock internally to the microcontroller. So, we connected auto pilot to UART4.
 ## SPI   
 We used SPI1 for connecting ranging sensor. Because, SPI interface can transfer data at higher speed between the chips on board and it is unidirectional through which significant margin for delays and mismatches in speed are eliminated which helps in the better working of the ranging sensor without any delays.
- 
-## BOOT
-BOOT pin used for boot loading purpose. It is used to flash the main memory and system memory. BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. In order to be high via jumper BOOT0 and BOOT1 are connected to ground via 10K resistors.
-## Debug management
-JTAG connector is used for programming and debugging Microcontroller and Telemetry boards. JTAG connection uses 3.3v. It connects the host and application on board.
-## NRST
-In order to reset and/or initialize the system we use the NRST pin. NRST connection includes a 100nF capacitor to ground. The external capacitor on NRST placed as close as possible to the device in order to prevent damage of the pin. NRST pin is connected to a permanent pull-up resistor of 10K ohms. This resistor pulls the input to a logical HIGH. If the pin was disconnected, it would float and the values would be unreliable. If it is connected to VDD directly, then a pushed down button would cause a short circuit between VDD and GND and is likely to damage pin so we used 10k ohms resistors in both the user switch and reset switch.
-## Voltage Regulator:   
- The voltage regulator converts 5V input to 3.3V output and supplies it to microcontroller. This voltage regulator is selected because it provides specific output using only 1.0 uF capacitors and features over-current limit and over-temperature shut down which makes safe and effective working of the microcontroller.
-
-***
-## Power Supply Scheme of [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf)
-VDD ,VDDA pins are connected to 3.3V and VSS and VSSA pins are connected to  GND. VDDA and VSSA is connected to VDD and VSS, respectively. Each power supply pair (VDD/VSS, VDDA/VSSA...) is decoupled with 100 nF filtering ceramic capacitors. A polarised capacitor of 4.7 uF is connected between VDD and GND. To ensure good operation of the device we placed these capacitors as close as possible or below, the appropriate pins on the underside of the PCB. If we do not use these capacitors it may cause incorrect operation of the device. Since the voltage regulator is enabled, VCAP1 pin is connected to 1*4.7 μF ceramic capacitor.   
-
-
-
-## LED
-RED and GREEN led's are used. These different colors are chosen in order to identify the difference. Out of which one led indicate the power supply to the board and the other led indicate the working of the board. Red and green led's are easily available and the voltage drop in the circuit also low for these led's. WS2812B led's are to be connected as per the requirement of the project. It internally includes intelligent digital port data latch and signal reshaping amplification drive circuit.   
-In order to limit the current in the led to a safe value, we use resistors.      
-Their resistor value for LED is estimated using the formula    
-> R=((Vs-Vf)/I) ohms   
-> R=Resistance to be calculated    
-> i = Led forward current in mAmps  
-> Vf = Led forward voltage drop in Volts   
-> Vs = supply voltage (All values from data sheet)   
-   
-**Test Condition 1** 
-1) Inputs:- i = 20mA; Vf =2V; Vs =5;
-Output:- R= 150 ohms
-2) Inputs:- i = 20mA; Vf =2V; Vs =3.3V;
-Output:- R ~ 68 ohms   
-**Test Condition 2** 
-1) Inputs:- i = 10mA; Vf =2V; Vs =5;
-Output:- R=300 ohms
-2) Inputs:- i = 10mA; Vf =2V; Vs =3.3V;
-Output:- R ~150 ohms   
-When we use resistors of 150 ohms and 68 ohms the led's are more brighter. To maintain the normal brightness, we used resistors 300 ohms and 150 ohms resistors for 5V and 3.3V supply respectively. 
-
-
-
-
-## Connectors:    
-Different types of connectors are used to connect the interfaces and devices.
- 1 * 4 female right angle connector is used to connect the devices to  UART and I2C. 1 * 3 female right angle connector is used to connect devices to ADC, RGB and power. When we use angled connectors we can connect easily. Since we have to place three boards on the copter the wiring becomes more complex so by using these angled connector we can reduce complexity to some extent.
 ### Calculation of trace width: 
 For any given trace on a PCB there is a maximum amount of current it can handle before failure. Here we are using 1 Amp current. Passing large currents through a trace will cause it to dissipate heat, and given enough current (and time) the trace will be destroyed by either burning or by breaking the trace.  All traces will have resistance and it is important to consider this when selecting widths. Knowing the resistance of a trace and the maximum current that will be passed through, will help which width to use.
 
