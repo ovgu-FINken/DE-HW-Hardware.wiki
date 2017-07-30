@@ -6,10 +6,10 @@ Microcontroller should be able to  provide interfaces such that:
 * Telemetry should be connected to UART or I2C or SPI and support speed of >=2Mbps.   
 * Ranging sensor should be connected to SPI.      
 Micontroller should support programmers to program in easy and efficient way.It should support enough speed for complex software development.   
-Micontroller should be able to provide  interface for connecting WS2812Leds.      
+Micontroller should be able to provide  interface for connecting WS2812Leds and RGB Leds(indicates the power supply and  working of the board).
+Microcontroller should be cost efficient and use low-power consumption.         
 The microcontroller board should be able to support extra components that are needed to be connected for efficient working.     
-Microcontroller should be cost efficient and should use low-power consumption.        
-The micro controller processing board should be designed so that it can fit into the layout provided.   
+The micro controller processing board should be designed with minimum length and width(according to layout provided) so that all  components should fit  into the board in parallel without disturbing the other components working on the copter (without disturbing airflow from the motors).  
 The wiring from the board should not be complex and it should be easy to connect.   
 
 
