@@ -1,6 +1,6 @@
 ### List of Requirements   
 Microcontroller should be able to  provide interfaces such that:   
-* Sonarsensor should be connected I2C and support frequency of 50KHz.   
+* Sonarsensor should be connected to I2C and support frequency of 50KHz.   
 * Optical Flow sensor should be connected to I2C or UART and support frequency of  >=100KHz.    
 * IR-Distance sensor should be connected to I2C or USART and  support frequency of  1KHz, bandwidth of 24Bit.   
 * Telemetry should be connected to UART or I2C or SPI and support speed of >=2Mbps.   
