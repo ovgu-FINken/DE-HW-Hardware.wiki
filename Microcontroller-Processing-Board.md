@@ -18,6 +18,7 @@ The components and connections that are placed on the board are the following:-
 1. Surface Mount Tactile Switch 
 1. Pico blade(3Pin)
 1. Female Right angled Header connections (1 * 3& 1 * 4).
+## Design and Dimensions
 ### KICAD schema  ##
 ![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
 
@@ -34,7 +35,7 @@ The components and connections that are placed on the board are the following:-
 
 
 
-
+## Interfaces of Microcontroller
 The STM32F446RET6 microcontroller  devices are based on the high-performance ARM Cortex-M4 32-bit
 which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support flash programability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.
 
