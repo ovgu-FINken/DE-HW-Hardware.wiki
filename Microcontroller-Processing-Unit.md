@@ -18,13 +18,16 @@ The components and connections that are placed on the board are the following:-
 1. Surface Mount Tactile Switch 
 1. Pico blade(3Pin)
 1. Female Right angled Header connections (1 * 3& 1 * 4).
-# Printed Board #
-## Front View ##
+### KICAD schema  ##
+![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
+
+### Printed Board 
+####  Front View ##
 ![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Front%20View.png) 
-## Back View ##
+#### Back View ##
 ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Back%20View.png)
 
-## PIN Interfaces ## 
+#### PIN Interfaces ## 
 ![Pin functions 1](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20frontview.jpg)
 
 ![Pin functions 2](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20backview.jpg)
@@ -35,9 +38,7 @@ The components and connections that are placed on the board are the following:-
 The STM32F446RET6 microcontroller  devices are based on the high-performance ARM Cortex-M4 32-bit
 which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support flash programability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.
 
-## Design & Description ##
-![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
-## I2C ##   
+### I2C ##   
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
 * Out of four I2C bus interfaces two are used that can operate in multiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.   
 * It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. 
@@ -49,7 +50,7 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 * _5V_ supplies power to the sensor.
 * _SCL_ is the clock line, synchronizing the transaction between the two units.
 * _SDA_ is the data line, which is the line carrying the data exchanged between the two units.
-## UART ##
+### UART ##
 * The STM32F446RET6 embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
 * USART1 is connected to IR Distance Sensor 
 * UART4 is connected to Autopilot board.
@@ -62,7 +63,7 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 * _3.3V_ supplies power to the sensor.
 * _RX(Receiver)_:All operations of the UART hardware are controlled by a clock signal which runs at a multiple of the data rate,typically 8 times the bit rate. The receiver tests the state of the incoming signal on each clock pulse, looking for the beginning of the start bit. If the apparent start bit lasts at least one-half of the bit time, it is valid and signals the start of a new character.
 * _TX(Transmitter)_:Transmission operation is simpler as the timing does not have to be determined from the line state, nor is it bound to any fixed timing intervals. As soon as the sending system deposits a character in the shift register (after completion of the previous character), the UART generates a start bit, shifts the required number of data bits out to the line, generates and sends the parity bit (if used), and sends the stop bits.   
-## SPI ##
+### SPI ##
 Serial Peripheral Interface bus (SPI) is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1, and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s. 
  * SPI1 is connected to Ranging Sensor.
 * Arbitrary choice of message size, content, and purpose
@@ -75,7 +76,7 @@ Serial Peripheral Interface bus (SPI) is a synchronous serial communication inte
 * _SCK_ Serial Clock (output from master).
 * _MISO_ Master Input Slave Output, or Master In Slave Out (data output from slave)   
 * _MOSI_ Master Output Slave Input, or Master Out Slave In (data output from master).
-## NRST ##
+### NRST ##
 * NRST is the reset pin
 * The NRST pin input driver uses CMOS technology.
 * It is connected to a permanent pull-up resistor, RPU
@@ -83,7 +84,7 @@ Serial Peripheral Interface bus (SPI) is a synchronous serial communication inte
 * The external capacitor on NRST placed as close as possible to the device.
 * The reset network protects the device against parasitic resets.
 * It's an Input and Output: it pulls low externally on all system resets
-## BOOT ##
+### BOOT ##
 BOOT pin is  for boot loading purpose. It is used to flash the main memory and system memory.
  BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. 
 In order to be high via jumper BOOT0 and BOOT1 are connected to ground via 10K resistors.
@@ -95,7 +96,7 @@ Pins BOOT0 and BOOT1 select how the STM32 starts.
 | 0	| 1 |System memory (bootloader) |
 | 1 	| 1 |Embedded SRAM |
 
-## JTAG & SWD ##
+### JTAG & SWD ##
 A JTAG interface is a special interface added to a chip. Depending on the version of JTAG, two, four, or five pins are added. The four and five pin interfaces are designed so that multiple chips on a board can have their JTAG lines daisy-chained together if specific conditions are met.The two pin interface is designed so that multiple chips can be connected in a star topology. In either case a test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.
 * _VCC_ supplies power 3.3v
 * _GND_(ground) is the reference potential
@@ -105,12 +106,12 @@ A JTAG interface is a special interface added to a chip. Depending on the versio
 * _TRST_ is the  Test Reset) optional.
 Nrst button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
 Serial Wire Debug (SWD)provides an easy and risk free migration from JTAG as the two signals, SWDIO and SWCLK, are overlaid on the TMS and TCK pins, allowing for bi-modal devices that provide the other JTAG signals.   
-## ADC ##
+### ADC ##
 Analog-to-digital converters (ADCs)there are three 12-bit analog-to-digital converters are embedded and each ADC shares up to 16 external channels, performing conversions in the single-shot or scan mode. In scan mode, automatic conversion is performed on a selected group of analog inputs. Additional logic functions embedded in the ADC interface allow:
 * Simultaneous sample and hold
 * Interleaved sample and hold   
 The ADC can be served by the DMA controller. An analog watchdog feature allows very precise monitoring of the converted voltage of one, some or all selected channels. An interrupt is generated when the converted voltage is outside the programmed thresholds.
-## List of Components ##
+### List of Components ##
 
 |Part Number|      Qty     |     Schematic Reference    |                 Description    |                   Use    |
 |-----------|--------------|----------------------------|--------------------------------|--------------------------|
