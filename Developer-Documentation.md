@@ -178,10 +178,7 @@ Trace width for 5v = 2.54mm (100 mils)
 [Telemtry.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.net)   
 [Telemetry.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.kicad_pcb)  
 ### Calculation of trace width   
-The required trace width is calculated using online 
-
-
-[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
+The required trace width is calculated using online [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telemetry.jpg)
 
