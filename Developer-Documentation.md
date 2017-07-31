@@ -129,7 +129,7 @@ As mentioned in the above values, we have obtained minimum trace width in theore
 
 
 ## **Power distribution board**
-* PDB distributes power throughout the quadcopter. Here, in PDB we are using two step down pololu voltage regulators in order to step down the voltages to 3.3V and 5v respectively to provide power supply to all the components in the microcontroller and telemetry board. We also use 6 ( 1*4) female right angled pins which can be connected to ensure the required power supply to the components.   
+PDB distributes power throughout the quadcopter. Here, in PDB we are using two step down pololu voltage regulators in order to step down the voltages to 3.3V and 5v respectively to provide power supply to all the components in the microcontroller and telemetry board. We also use 6 ( 1*4) female right angled pins which can be connected to ensure the required power supply to the components.   
 ### PDB Dimensions:-   
 * Board Length - 50.800mm
 * Board Width - 30.400mm   
@@ -143,48 +143,28 @@ D24V10F5 – 5V
 [PDB.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20NEW.kicad_pcb)  
 ### Calculation of trace width  
 1) The required trace width is calculated using online 
-
-
 [Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F) 
 
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%201.jpg) 
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%201.jpg)    
 
 Output:-
-
 Theoretically, we obtained trace width value of 0.532mm (20.9mils)
-
-Practically, in power distribution board we use,
-
-Default trace width = 1.016mm (40 mils)  
-Trace width for 3.3v = 1.016mm (40 mils)    
-Trace width for 5v = 2.54mm (100 mils)   
-
-  
-2) The required trace width is calculated using online 
-
-
-[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)    
-
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%202.jpg)
-
-
-
-Output:-
-
-Theoretically, we obtained trace width value of 0.150mm (5.91mils)
-
-Practically, in power distribution board we use,
-
-Default trace width = 1.016mm (40 mils)  
-Trace width for 3.3v = 1.016mm (40 mils)    
+Practically, in power distribution board we use,   
+Default trace width = 1.016mm (40 mils)     
+Trace width for 3.3v = 1.016mm (40 mils)      
+Trace width for 5v = 2.54mm (100 mils)      
+2) The required trace width is calculated using online     
+[Trace width calculator](http://circuitcalculator.com/wordpress/?p=25%2F)       
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/pdb%202.jpg)   
+Output:-   
+Theoretically, we obtained trace width value of 0.150mm (5.91mils)   
+Practically, in power distribution board we use,   
+Default trace width = 1.016mm (40 mils)     
+Trace width for 3.3v = 1.016mm (40 mils)      
 Trace width for 5v = 2.54mm (100 mils)
-
-
 ### Why pololu voltage regulators are preferred?
 * We have used pololu voltage regulators to step down the external battery voltage to 3.3v and 5v.
 * More efficient than the linear voltage regulators.
-
-
 ## Telemetry 
 * Telemetry (deRFmega128-22A02) module is placed on the PCB. 
 * It is used for automatic communication process which can send data about the flight, down to the ground station and sends command to the auto pilot. 
