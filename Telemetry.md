@@ -1,3 +1,15 @@
+
+## Design and Dimensions  ##
+![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetry.png)
+* Board Length – 49.530 mm
+* Board Width – 39.370 mm   
+**KICAD Files**    
+[Telemetry.Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele.pro)   
+[Telemetry.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele.sch)   
+[Telemtry.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.net)   
+[Telemetry.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.kicad_pcb)  
+
+
 ## Overview ##
 A telemetry board is a device used to remotely measure any quantity. It consists of a sensor, a transmission path, and a display, recording, or control device. Telemeters are the physical devices used in telemetry. Electronic devices are widely used in telemetry and can be wireless and analog or digital.
 [deRFmega128-22A02](http://people.inf.ethz.ch/mkovatsc/wiki/_media/general:atmel:derfmega128_22a00.pdf) is the radio module used in the telemetry board. It offers the following features:
@@ -12,11 +24,6 @@ A telemetry board is a device used to remotely measure any quantity. It consists
 
 The deRFmega128-22A02 devices are  programmable over JTAG(Joint Test Action Group) interface (TDI, TDO, TCK, TMS). If the JTAG-ICE mkII programmer will be used, no external pull-up resistors are necessary.   
 
-## Design ##
-
-## Telemetry Board Layout ##
-
-![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetry.png)
    
  ### JTAG ###
 _TCK_ Test clock   
