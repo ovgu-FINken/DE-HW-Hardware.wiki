@@ -1,4 +1,6 @@
-
+## Overview ##
+A telemetry board is a device used to remotely measure any quantity. It consists of a sensor, a transmission path, and a display, recording, or control device. Telemeters are the physical devices used in telemetry. Electronic devices are widely used in telemetry and can be wireless and analog or digital.
+[deRFmega128-22A02](http://people.inf.ethz.ch/mkovatsc/wiki/_media/general:atmel:derfmega128_22a00.pdf) is the radio module used in the telemetry board.
 ## Design and Dimensions  ##
 ![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetry.png)
 * Board Length – 49.530 mm
@@ -8,11 +10,8 @@
 [Telemetry.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele.sch)   
 [Telemtry.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.net)   
 [Telemetry.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.kicad_pcb)  
+### Features
 
-
-## Overview ##
-A telemetry board is a device used to remotely measure any quantity. It consists of a sensor, a transmission path, and a display, recording, or control device. Telemeters are the physical devices used in telemetry. Electronic devices are widely used in telemetry and can be wireless and analog or digital.
-[deRFmega128-22A02](http://people.inf.ethz.ch/mkovatsc/wiki/_media/general:atmel:derfmega128_22a00.pdf) is the radio module used in the telemetry board. It offers the following features:
 * Compact size: 30 x 22.7 mm 
 * Pluggable: 2 male connectors,23 pins per row, 1.27mm pitch
 * RF shielding
