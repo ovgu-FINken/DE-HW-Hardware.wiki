@@ -58,7 +58,7 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 * _5V_ supplies power to the sensor.
 * _SCL_ is the clock line, synchronizing the transaction between the two units.
 * _SDA_ is the data line, which is the line carrying the data exchanged between the two units.
-### UART ##
+### USART/UART ##
 * The STM32F446RET6 embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
 * USART1 is connected to IR Distance Sensor 
 * UART4 is connected to Autopilot board.
