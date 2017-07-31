@@ -1,4 +1,11 @@
-## Power Distribution Board
+## Overview ##
+* This section is power supply for whole copter which is powered by the 12V battery. 
+* First External battery supply power for Power distribution board.
+* The 12V is then converted into 5V and 3.3V using the regulators.
+* The board then powers Microcontroller processing board,Telemetry board and Motors.
+* The board is designed with six ports.
+* The board is designed in a way such that each connecting port has all the four important connections such that any of the boards can be connected to one of the port.   
+
 ### Design and Dimensions  #
 
 ![Power Distribution Board ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB.png)
@@ -11,16 +18,7 @@
 [PDB.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.net)   
 [PDB.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20NEW.kicad_pcb)  
 
-
-## Overview ##
-* This section is power supply for whole copter which is powered by the 12V battery. 
-* First External battery supply power for Power distribution board.
-* The 12V is then converted into 5V and 3.3V using the regulators.
-* The board then powers Microcontroller processing board,Telemetry board and Motors.
-* The board is designed with six ports.
-* The board is designed in a way such that each connecting port has all the four important connections such that any of the boards can be connected to one of the port.   
-
-The four important power connections are:   
+### The four important power connections are:   
 
 _GND_ used as the reference potential
 
