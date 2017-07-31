@@ -1,3 +1,17 @@
+## Power Distribution Board
+### Design and Dimensions  #
+
+![Power Distribution Board ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB.png)
+![ PDB layout ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20PDB%20layout%20.jpg)  
+* Board Length - 50.800mm
+* Board Width - 30.400mm   
+**KICAD Files**   
+[PDB.Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.pro)   
+[PDB.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.sch)   
+[PDB.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.net)   
+[PDB.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20NEW.kicad_pcb)  
+
+
 ## Overview ##
 * This section is power supply for whole copter which is powered by the 12V battery. 
 * First External battery supply power for Power distribution board.
@@ -16,14 +30,6 @@ _5V_ used for sonar sensor and Optical flow sensor and powers RGB Leds
 
 _12V_ direct power supply from battery   
 
-
-# Design #
-
-## Power Distribution Board Layouts ##
-
-![Power Distribution Board ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB.png)
-
-![ PDB layout ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20PDB%20layout%20.jpg)
 
 ## List of Components ##
 
