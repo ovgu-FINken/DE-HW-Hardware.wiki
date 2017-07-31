@@ -21,7 +21,14 @@ The components and connections that are placed on the board are the following:-
 ## Design and Dimensions
 ### KICAD schema  ##
 ![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
-
+The Current microcontroller processing board dimensions   
+* Board length = 60.000 mm  
+* Board width = 45.000 mm    
+**KICAD Files**  
+[Extension Board .Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pro)   
+[Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
+[Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
+[Extension Board .Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)  
 ### Printed Board 
 ####  Front View ##
 ![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Front%20View.png) 
