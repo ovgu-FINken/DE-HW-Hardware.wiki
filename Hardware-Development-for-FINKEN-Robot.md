@@ -9,7 +9,7 @@ It also includes the flashing of WS2812Leds and RGB Leds
 Considering the future scope we have documented the development process in user and developer perspective.   
 It is included in the following pages.   
 User Documentation   
-Developer Documentation   
+[Developer Documentation](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Developer-Documentation)   
 
 
 
