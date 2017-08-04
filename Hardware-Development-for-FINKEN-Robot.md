@@ -3,13 +3,13 @@
 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Finken%20.jpg)
 
-Hardware development of Finken robot.
-The project mainly aims on autonomous working of the Quad-copter.
-It also includes the flashing of WS2812Leds and RGB Leds
-Considering the future scope we have documented the development process in user and developer perspective.
-It is included in the following pages.
-1)User Documentation
-2)Developer Documentation
+Hardware development of Finken robot.   
+The project mainly aims on autonomous working of the Quad-copter.   
+It also includes the flashing of WS2812Leds and RGB Leds   
+Considering the future scope we have documented the development process in user and developer perspective.   
+It is included in the following pages.   
+User Documentation   
+Developer Documentation   
 
 
 
