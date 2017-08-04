@@ -1,6 +1,3 @@
-# Developer Documentation #
-***
-
 ## List of Requirements   
 Microcontroller should be able to  provide interfaces such that:   
 * Sonar sensor should be connected I2C and support frequency of 50KHz.   
