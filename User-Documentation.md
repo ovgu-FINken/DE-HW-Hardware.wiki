@@ -1,37 +1,38 @@
-
+## Overview 
+FINken robots are  the newest generation of  copters with more power, better communication and more sensors.   
+Specifications:   
+* Optical flow sensor with sonar ranging towards ground   
+* Infrared distance sensor towards ground   
+* sonar ranging sensor   
+* Power distribution board for power supply to the whole copter   
+* Autopilot board for communication   
 ## Design ##
 PCB design :A printed circuit board (PCB) mechanically supports and electrically connects electronic components using conductive tracks, pads and other features etched from copper sheets laminated onto a non-conductive substrate. A PCB is a thin board made of fiber glass, composite epoxy or other laminate material. Conductive paths are etched or printed on to board connecting different components on the board such as transistors, resistors and other integrated circuits. It works on the copper films/assembly/circuit that are placed inside of it to provide a pathway for the flow of current. A PCB can hold various electronic components that may be soldered without using visible wires, which facilitates its use.
     
 ### Designing procedure ##    
   _Schematic Design using KIcad:_ Schematic design is the first phase of the PCB which describes the conceptual design of the project along with the components. It is mainly designed for the general overview of the components and shows the electrical interconnections between them.   
-   _BoardLayout Design(PCB):_ A printed circuit board (PCB) mechanically supports and electrically connects electronic components using conductive tracks, lines, pads and other features etched from copper sheets laminated onto a non-conductive substrate. Components (e.g. capacitors, resistors or active devices) are generally soldered on the PCB.   
-   _Assembly:_ Soldering  is a process in which two or more items  are joined together by melting and putting a filler metal (solder) into the joint, the filler metal having a lower melting point than the adjoining metal. Soldering differs from welding in that soldering does not involve melting the work pieces.
-
-
-
-
-
-## Overview ##
+ _Assembly:_ An assembly is a manufacturing process in which parts (usually interchangeable parts) are added to the board  until the final product is produced.
+_Soldering_  is a process in which two or more items  are joined together by melting and putting a filler metal (solder) into the joint, the filler metal having a lower melting point than the adjoining metal. Soldering differs from welding in that soldering does not involve melting the work pieces.Components (e.g. capacitors, resistors or active devices) are soldered on the PCB.   
+Three separate boards are designed because of design considerations and flexibility.They are the following.
+* Micro controller  processing board
+* Power distribution board
+* Telemetry board 
+## Micro controller  processing board
+### Overview ##
 The Microcontroller processing board is the main unit in which micro controller along with electrical components are placed.The STM32F446RET6 Micro controller is the main functional unit combined with appropriate capacitors, resistors and some important components.
-* STM32 provides a massive set of libraries for each of their processors. 
-* STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
-* The STM32 platform provide debugging capability .
-* Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.
-* This component family includes dozens of distinct con- figurations providing wide-ranging choices in memory sizes, available peripherals, performance, and power.    
-* Supports a real-time operating system.   
-The components and connections that are placed on the board are the following:-   
-1. STM32F446RET6
-1. Polarised capacitor(4.7u)
-1. Resistors(10k & 2k)Ohms
-1. Capacitor (100nF)
-1. WS2812B
-1. RGB LED´S
-1. JTAG
-1. Surface Mount Tactile Switch 
-1. Pico blade(3Pin)
-1. Female Right angled Header connections (1 * 3& 1 * 4).
-## Design and Dimensions
-### KICAD schema  ##
+List of components along on the Micro controller  processing board:  
+* STM32F446RET6
+* Polarised capacitor(4.7u)
+* Resistors(10k & 2k)Ohms
+* Capacitor (100nF)
+* WS2812B
+* RGB LED´S
+* JTAG
+* Surface Mount Tactile Switch 
+* Pico blade(3Pin)
+* Female Right angled Header connections (1 * 3& 1 * 4).
+### Design and Dimensions   
+ KICAD schema    
 ![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
 The Current microcontroller processing board dimensions   
 * Board length = 60.000 mm  
@@ -41,23 +42,27 @@ The Current microcontroller processing board dimensions
 [Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
 [Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
 [Extension Board .Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)  
-### Printed Board 
-####  Front View ##
+### Printed Board with pin interfaces
+Front view   
 ![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Front%20View.png) 
-#### Back View ##
+Back view   
 ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Back%20View.png)
 
-#### PIN Interfaces ## 
 ![Pin functions 1](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20frontview.jpg)
 
 ![Pin functions 2](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20backview.jpg)
 
 
 
-## Interfaces of Microcontroller
+### Microcontroller
 The STM32F446RET6 microcontroller  devices are based on the high-performance ARM Cortex-M4 32-bit
 which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support flash programability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.
-
+* STM32 provides a massive set of libraries for each of their processors. 
+* STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
+* The STM32 platform provide debugging capability .
+* Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.
+* This component family includes dozens of distinct con-figuration's providing wide-ranging choices in memory sizes, available peripherals, performance, and power.    
+* Supports a real-time operating system.   
 ### I2C ##   
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
 * Out of four I2C bus interfaces two are used that can operate in multiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.   
