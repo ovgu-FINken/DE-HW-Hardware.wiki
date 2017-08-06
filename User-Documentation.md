@@ -48,13 +48,7 @@ The Current microcontroller processing board dimensions
 ![Pin functions 1](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20frontview.jpg)   
 * Back view   
 ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Back%20View.png)
-
-
-
 ![Pin functions 2](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20backview.jpg)
-
-
-
 ### Microcontroller
 The STM32F446RET6 microcontroller  devices are based on the high-performance ARM Cortex-M4 32-bit
 which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support flash programability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.
@@ -66,11 +60,9 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 * Supports a real-time operating system.   
 ### I2C ##   
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
-* Out of four I2C bus interfaces two are used that can operate in multiMate and slave modes. These support the standard (up to 100 KHz) and fast (up to 400 KHz) modes.   
-* It is an open-drain/open-collector communication standard which implies integrated circuits (IC’s) with different voltage supply rails can be connected for communication. 
+* Out of four I2C bus interfaces two are used that can operate in multiMate and slave modes. These support the standardfast (up to 400 KHz) modes.   
 * I2C can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
 * Resistors of  2k ohms are connected between SCL,SDA and 5V. 
-* It can be fairly trivially implemented in software.   
 * I2C requires a mere two wires but those two wires can support up to 1008 slave devices.
 * _Gnd_ (ground) is the reference potential
 * _5V_ supplies power to the sensor.
@@ -87,8 +79,8 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 * Asynchronous mode requires only data. 
 * _Gnd_ (ground) is the reference potential
 * _3.3V_ supplies power to the sensor.
-* _RX(Receiver)_:All operations of the UART hardware are controlled by a clock signal which runs at a multiple of the data rate,typically 8 times the bit rate. The receiver tests the state of the incoming signal on each clock pulse, looking for the beginning of the start bit. If the apparent start bit lasts at least one-half of the bit time, it is valid and signals the start of a new character.
-* _TX(Transmitter)_:Transmission operation is simpler as the timing does not have to be determined from the line state, nor is it bound to any fixed timing intervals. As soon as the sending system deposits a character in the shift register (after completion of the previous character), the UART generates a start bit, shifts the required number of data bits out to the line, generates and sends the parity bit (if used), and sends the stop bits.   
+* _RX_ : Receiver   
+* _TX_:Transmitter 
 ### SPI ##
 Serial Peripheral Interface bus (SPI) is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1, and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s. 
  * SPI1 is connected to Ranging Sensor.
