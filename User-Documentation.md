@@ -14,10 +14,10 @@ PCB design :A printed circuit board (PCB) mechanically supports and electrically
  _Assembly:_ An assembly is a manufacturing process in which parts (usually interchangeable parts) are added to the board  until the final product is produced.
 _Soldering_  is a process in which two or more items  are joined together by melting and putting a filler metal (solder) into the joint, the filler metal having a lower melting point than the adjoining metal. Soldering differs from welding in that soldering does not involve melting the work pieces.Components (e.g. capacitors, resistors or active devices) are soldered on the PCB.   
 Three separate boards are designed because of design considerations and flexibility.They are the following.
-* Micro controller  processing board
+* Microcontroller processing board
 * Power distribution board
 * Telemetry board 
-## Micro Controller Processing Board
+## MicroController Processing Board
 ### Overview ##
 The Microcontroller processing board is the main unit in which micro controller along with electrical components are placed.The STM32F446RET6 Micro controller is the main functional unit combined with appropriate capacitors, resistors and some important components.
 List of components along on the Micro controller  processing board:  
