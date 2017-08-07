@@ -152,11 +152,26 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
 |[PPTC031LGBN-RC](http://datasheet.octopart.com/PPTC031LGBN-RC-Sullins-datasheet-11567.pdf)|4|P4, P5, P6, P7|It is a 1*3 female right angle conn header with 2.54mm spacing and having 3 Amps current rating.| These connectors are used for ADC, RGB and power.      | 
 |[MCP1700T-3002E/TT](http://ww1.microchip.com/downloads/en/DeviceDoc/20001826D.pdf)|1|Voltage Regulator |The voltage regulator is used to convert 5V to 3.3v |The voltage regulator regulates the power and supplies it to Micro controller .       |   
 
+## Programming the board   
+Programming is done in CLion using Mbed libraries in C++ language. For using mbed libraries, mbed cli needs to install for exporting into IDE.
+
+Interface pin names for components which are used in software programming and hardware part are different but the functioning of it is same. In order, to avoid the confusion, the pin names are mentioned below:
+
+|Components| Software| Hardware |
+|----------|----------|-----------|
+|Sonar sensor|I2C1_SCL|I2C1_SCL|
+|Sonar sensor|I2C1_SDA|I2C1_SDA|
+|WS2812 LED's|Analogin|RGB_OUT|
+|IR sensor|Analogin|ADC1_IN0|
+
+
+
+        
 
 
 
 
-#PDB
+## Power Distribution Board
 
 
 
@@ -204,7 +219,7 @@ _12V_ direct power supply from battery
 
 
 
-#Telemetry
+## Telemetry
 
 
 
