@@ -8,4 +8,4 @@ Finken Robot is designed with three separate boards :-
 
 User Documentation :- https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/User-Documentation
 
-Developer Documentation:- https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Developer-Documentation
+Developer Documentation :- https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Developer-Documentation
