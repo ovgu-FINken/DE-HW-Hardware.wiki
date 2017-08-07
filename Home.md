@@ -1,7 +1,7 @@
 Welcome to the DE-HW-Hardware wiki!
 
 Finken Robot is designed with three separate boards :-   
-* Microcontroller Board
+* Microcontroller processing Board
 * Power Distribution Board
 * Telemetry
        
