@@ -17,7 +17,7 @@ Three separate boards are designed because of design considerations and flexibil
 * Micro controller  processing board
 * Power distribution board
 * Telemetry board 
-## Micro controller  processing board
+## Micro Controller Processing Board
 ### Overview ##
 The Microcontroller processing board is the main unit in which micro controller along with electrical components are placed.The STM32F446RET6 Micro controller is the main functional unit combined with appropriate capacitors, resistors and some important components.
 List of components along on the Micro controller  processing board:  
@@ -153,6 +153,7 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
 |[MCP1700T-3002E/TT](http://ww1.microchip.com/downloads/en/DeviceDoc/20001826D.pdf)|1|Voltage Regulator |The voltage regulator is used to convert 5V to 3.3v |The voltage regulator regulates the power and supplies it to Micro controller .       |   
 
 ## Programming the board   
+
 Programming is done in CLion using Mbed libraries in C++ language. For using mbed libraries, mbed cli needs to install for exporting into IDE.
 
 Interface pin names for components which are used in software programming and hardware part are different but the functioning of it is same. In order, to avoid the confusion, the pin names are mentioned below:
