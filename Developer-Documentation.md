@@ -160,6 +160,9 @@ Practically, in power distribution board we use,
 Default trace width = 1.016mm (40 mils)     
 Trace width for 3.3v = 1.016mm (40 mils)      
 Trace width for 5v = 2.54mm (100 mils)
+
+From the values obtained, theoretically minimum trace width and practically maximum trace is observed. For minimum trace width, when the power is supplied, the voltage drop is more and high amount of heat is generated making the circuit damage. In order to avoid the damage of the circuit, We have preferred bigger trace width because the voltage drop is low and less heat is generated.  
+        
 ### Why pololu voltage regulators are preferred?
 * We have used pololu voltage regulators to step down the external battery voltage to 3.3v and 5v.
 * More efficient than the linear voltage regulators.
@@ -188,6 +191,8 @@ Practically, in telemetry board we use,
 
 Default trace width = 0.254mm (10 mils)  
 For Power supply trace width = 0.508mm (20 mils)    
+
+      According to the values, bigger trace width is preferred to avoid damage of the circuit because it produces less heat and low voltage drop.
 
 
 ### Why Power Distribution Board and Telemetry is not placed on microcontroller processing board?   
