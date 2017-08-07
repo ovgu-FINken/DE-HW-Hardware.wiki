@@ -156,6 +156,8 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
 
 Programming is done in CLion using Mbed libraries in C++ language. For using mbed libraries, mbed cli needs to install for exporting into IDE.
 
+Link to software programming :- https://github.com/ovgu-FINken/DE-HW-Software.git
+
 Interface pin names for components which are used in software programming and hardware part are different but the functioning of it is same. In order, to avoid the confusion, the pin names are mentioned below:
 
 |Components| Software| Hardware |
