@@ -1,4 +1,9 @@
 Welcome to the DE-HW-Hardware wiki!
+
+Finken Robot is designed with three separate boards :-   
+#Microcontroller Board
+#Power Distribution Board
+#Telemetry
        
 
 User Documentation :- https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/User-Documentation
