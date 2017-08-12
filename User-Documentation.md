@@ -67,6 +67,7 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 * _5V_ supplies power to the sensor.
 * _SCL_ is the clock line, synchronizing the transaction between the two units.
 * _SDA_ is the data line, which is the line carrying the data exchanged between the two units.
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/I2C1%2CUSART-SPI.jpg)
 ### USART/UART ##
 * The STM32F446RET6 embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3 and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
 * USART1 is connected to IR Distance Sensor 
@@ -92,12 +93,14 @@ Serial Peripheral Interface bus (SPI) is a synchronous serial communication inte
 * _SCK_ Serial Clock (output from master).
 * _MISO_ Master Input Slave Output, or Master In Slave Out (data output from slave)   
 * _MOSI_ Master Output Slave Input, or Master Out Slave In (data output from master).
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Buttons.jpg)
 ### ADC ##
 Analog-to-digital converters (ADCs)there are three 12-bit analog-to-digital converters are embedded and each ADC shares up to 16 external channels, performing conversions in the single-shot or scan mode. In scan mode, automatic conversion is performed on a selected group of analog inputs. Additional logic functions embedded in the ADC interface allow:
 * Simultaneous sample and hold
 * Interleaved sample and hold.   
 
 The ADC can be served by the DMA controller. An analog watchdog feature allows very precise monitoring of the converted voltage of one, some or all selected channels. An interrupt is generated when the converted voltage is outside the programmed thresholds.
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/ADC.jpg)
 ### NRST ##
 * NRST is the reset pin.Nrst button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
 * The NRST pin input driver uses CMOS technology.
@@ -127,7 +130,8 @@ A JTAG interface is a special interface added to a chip.A test probe need only c
 * _TRST_ is the  Test Reset) optional.   
 Serial Wire Debug (SWD)provides an easy and risk free migration from JTAG as the two signals, SWDIO and SWCLK, are overlaid on the TMS and TCK pins, allowing for bi-modal devices that provide the other JTAG signals.   
 ### List of Components ##
-
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors%20Front%20view.jpg)
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors.jpg)
 |Part Number|      Qty     |     Schematic Reference    |                 Description    |                   Use    |
 |-----------|--------------|----------------------------|--------------------------------|--------------------------|
 | [STM32F446RET6](http://www.mouser.com/ds/2/389/stm32f446mc-956216.pdf) | 1 | U1 | It is a ARM®Cortex®-M4 32-bit  RISC core processor. It supports many advanced communication interfaces such as I2C, SPI, USART and UART etc.|Due to more interfaces, we decided to choose this microcontroller.| 
