@@ -55,8 +55,7 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 * STM32 provides a massive set of libraries for each of their processors. 
 * STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
 * The STM32 platform provide debugging capability .
-* Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.
-* This component family includes dozens of distinct con-figuration's providing wide-ranging choices in memory sizes, available peripherals, performance, and power.    
+* Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.  
 * Supports a real-time operating system.   
 ### I2C ##   
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
@@ -84,7 +83,6 @@ which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB 
 ### SPI ##
 Serial Peripheral Interface bus (SPI) is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1, and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s. 
  * SPI1 is connected to Ranging Sensor.
-* Arbitrary choice of message size, content, and purpose
 * Extremely simple hardware interfacing & software implementation
 * Typically lower power requirements, no need of Transceivers
 * Signals are unidirectional     
@@ -94,14 +92,19 @@ Serial Peripheral Interface bus (SPI) is a synchronous serial communication inte
 * _SCK_ Serial Clock (output from master).
 * _MISO_ Master Input Slave Output, or Master In Slave Out (data output from slave)   
 * _MOSI_ Master Output Slave Input, or Master Out Slave In (data output from master).
+### ADC ##
+Analog-to-digital converters (ADCs)there are three 12-bit analog-to-digital converters are embedded and each ADC shares up to 16 external channels, performing conversions in the single-shot or scan mode. In scan mode, automatic conversion is performed on a selected group of analog inputs. Additional logic functions embedded in the ADC interface allow:
+* Simultaneous sample and hold
+* Interleaved sample and hold.   
+
+The ADC can be served by the DMA controller. An analog watchdog feature allows very precise monitoring of the converted voltage of one, some or all selected channels. An interrupt is generated when the converted voltage is outside the programmed thresholds.
 ### NRST ##
-* NRST is the reset pin
+* NRST is the reset pin.Nrst button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
 * The NRST pin input driver uses CMOS technology.
 * It is connected to a permanent pull-up resistor, RPU
 * NRST connection includes a 100nF capacitor to ground.
 * The external capacitor on NRST placed as close as possible to the device.
 * The reset network protects the device against parasitic resets.
-* It's an Input and Output: it pulls low externally on all system resets
 ### BOOT ##
 BOOT pin is  for boot loading purpose. It is used to flash the main memory and system memory.
  BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. 
@@ -114,23 +117,15 @@ Pins BOOT0 and BOOT1 select how the STM32 starts.
 | 0	| 1 |System memory (bootloader) |
 | 1 	| 1 |Embedded SRAM |
 
-### JTAG & SWD ##
-A JTAG interface is a special interface added to a chip. Depending on the version of JTAG, two, four, or five pins are added. The four and five pin interfaces are designed so that multiple chips on a board can have their JTAG lines daisy-chained together if specific conditions are met.The two pin interface is designed so that multiple chips can be connected in a star topology. In either case a test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.
+### JTAG & NRST ##
+A JTAG interface is a special interface added to a chip.A test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.   
 * _VCC_ supplies power 3.3v
 * _GND_(ground) is the reference potential
 * _TDO_ is Test Data Out
 * _TCK_ is the Test Clock
 * _TMS_ is the Test Mode Select
 * _TRST_ is the  Test Reset) optional.   
-
-Nrst button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
 Serial Wire Debug (SWD)provides an easy and risk free migration from JTAG as the two signals, SWDIO and SWCLK, are overlaid on the TMS and TCK pins, allowing for bi-modal devices that provide the other JTAG signals.   
-### ADC ##
-Analog-to-digital converters (ADCs)there are three 12-bit analog-to-digital converters are embedded and each ADC shares up to 16 external channels, performing conversions in the single-shot or scan mode. In scan mode, automatic conversion is performed on a selected group of analog inputs. Additional logic functions embedded in the ADC interface allow:
-* Simultaneous sample and hold
-* Interleaved sample and hold.   
-
-The ADC can be served by the DMA controller. An analog watchdog feature allows very precise monitoring of the converted voltage of one, some or all selected channels. An interrupt is generated when the converted voltage is outside the programmed thresholds.
 ### List of Components ##
 
 |Part Number|      Qty     |     Schematic Reference    |                 Description    |                   Use    |
