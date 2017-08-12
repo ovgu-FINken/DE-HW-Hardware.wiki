@@ -14,10 +14,9 @@ PCB design :A printed circuit board (PCB) mechanically supports and electrically
  _Assembly:_ An assembly is a manufacturing process in which parts (usually interchangeable parts) are added to the board  until the final product is produced.
 _Soldering_  is a process in which two or more items  are joined together by melting and putting a filler metal (solder) into the joint, the filler metal having a lower melting point than the adjoining metal. Soldering differs from welding in that soldering does not involve melting the work pieces.Components (e.g. capacitors, resistors or active devices) are soldered on the PCB.   
 Three separate boards are designed because of design considerations and flexibility.They are the following.
-* Microcontroller Processing board
-* Power distribution board
-* Telemetry board 
-
+* [Microcontroller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Microcontroller-Processing-Board)
+* [Power Distribution board](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Power-Distribution-board)
+* [Telemetry](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Telemetry)
 
 
 
