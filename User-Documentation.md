@@ -131,7 +131,14 @@ A JTAG interface is a special interface added to a chip.A test probe need only c
 Serial Wire Debug (SWD)provides an easy and risk free migration from JTAG as the two signals, SWDIO and SWCLK, are overlaid on the TMS and TCK pins, allowing for bi-modal devices that provide the other JTAG signals.   
 ### List of Components ##
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors%20Front%20view.jpg)
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors.jpg)
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors.jpg)   
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/LEDS.jpg)
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Resistors.jpg)   
+
+
+
+
+
 |Part Number|      Qty     |     Schematic Reference    |                 Description    |                   Use    |
 |-----------|--------------|----------------------------|--------------------------------|--------------------------|
 | [STM32F446RET6](http://www.mouser.com/ds/2/389/stm32f446mc-956216.pdf) | 1 | U1 | It is a ARM®Cortex®-M4 32-bit  RISC core processor. It supports many advanced communication interfaces such as I2C, SPI, USART and UART etc.|Due to more interfaces, we decided to choose this microcontroller.| 
