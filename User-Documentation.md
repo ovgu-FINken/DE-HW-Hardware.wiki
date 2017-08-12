@@ -117,7 +117,7 @@ Pins BOOT0 and BOOT1 select how the STM32 starts.
 | 0	| 1 |System memory (bootloader) |
 | 1 	| 1 |Embedded SRAM |
 
-### JTAG & NRST ##
+### JTAG & SWD ##
 A JTAG interface is a special interface added to a chip.A test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.   
 * _VCC_ supplies power 3.3v
 * _GND_(ground) is the reference potential
