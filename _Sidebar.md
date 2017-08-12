@@ -1,3 +1,6 @@
 ## [Hardware Development of Finken Robot](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki)
 ### [User Documentation](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/User-Documentation)
+* [Microcontroller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Microcontroller-Processing-Board)
+* [Power Distribution board](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Power-Distribution-board)
+* [Telemetry](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Telemetry)
 ### [Developer Documentation](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Developer-Documentation)
