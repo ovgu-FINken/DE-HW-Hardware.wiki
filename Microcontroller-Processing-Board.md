@@ -1,4 +1,3 @@
-## Microcontroller Processing Board
 ### Overview ##
 The Microcontroller processing board is the main unit in which micro controller along with electrical components are placed.The STM32F446RET6 Micro controller is the main functional unit combined with appropriate capacitors, resistors and some important components.
 List of components along on the Microcontroller Processing Board:  
