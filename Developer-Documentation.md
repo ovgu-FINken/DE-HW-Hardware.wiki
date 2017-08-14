@@ -190,9 +190,8 @@ Theoretically, we obtained trace width value of 0.150mm (5.91mils)
 Practically, in telemetry board we use,
 
 Default trace width = 0.254mm (10 mils)  
-For Power supply trace width = 0.508mm (20 mils)    
-
-      According to the values, bigger trace width is preferred to avoid damage of the circuit because it produces less heat and low voltage drop.
+For Power supply trace width = 0.508mm (20 mils)   
+According to the values, bigger trace width is preferred to avoid damage of the circuit because it produces less heat and low voltage drop.
 
 
 ### Why Power Distribution Board and Telemetry is not placed on microcontroller processing board?   
