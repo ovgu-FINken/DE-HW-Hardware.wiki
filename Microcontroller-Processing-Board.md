@@ -38,7 +38,7 @@ The Current microcontroller processing board dimensions
 [Extension Board .Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)  
 ### Pin Interfaces on Microcontroller Board  
 
-* ##### Front view   
+* #### Front view   
 ![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Front%20View.png)    
 ![Pin functions 1](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20frontview.jpg)   
 * Back view   
