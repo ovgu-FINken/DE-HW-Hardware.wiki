@@ -26,8 +26,7 @@ List of components along on the Microcontroller Processing Board:
 * Female Right angled Header connections (1 * 3& 1 * 4).
 ***
 ### Microcontroller board Kicad Files  
-   
- KICAD schema    
+##### KICAD schema    
 ![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
 The Current microcontroller processing board dimensions   
 * Board length = 60.000 mm  
