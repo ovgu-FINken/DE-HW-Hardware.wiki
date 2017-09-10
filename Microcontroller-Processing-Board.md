@@ -1,4 +1,24 @@
-### Overview ##
+### Content:
+***
+  
+### Overview  
+### Microcontroller board Kicad Files  
+### Pin Interfaces on Microcontroller Board  
+### Stm32f446 Microcontroller  
+* I2C  
+* USART/UART  
+* SPI  
+* ADC  
+* NRST  
+* Boot  
+* JTAG and SWD  
+### Component Assemly Instructions  
+### List of Components  
+### Programming the Microcontroller Board  
+* * *  
+
+### Overview ##  
+
 The Microcontroller processing board is the main unit in which micro controller along with electrical components are placed.The STM32F446RET6 Micro controller is the main functional unit combined with appropriate capacitors, resistors and some important components.
 List of components along on the Microcontroller Processing Board:  
 * STM32F446RET6
@@ -11,7 +31,8 @@ List of components along on the Microcontroller Processing Board:
 * Surface Mount Tactile Switch 
 * Pico blade(3Pin)
 * Female Right angled Header connections (1 * 3& 1 * 4).
-### Design and Dimensions   
+### Microcontroller board Kicad Files  
+   
  KICAD schema    
 ![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
 The Current microcontroller processing board dimensions   
@@ -22,14 +43,16 @@ The Current microcontroller processing board dimensions
 [Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
 [Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
 [Extension Board .Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)  
-### Printed Board with pin interfaces
+### Pin Interfaces on Microcontroller Board  
+
 * Front view   
 ![Printed MPB Front View](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Front%20View.png)    
 ![Pin functions 1](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20frontview.jpg)   
 * Back view   
 ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Back%20View.png)
 ![Pin functions 2](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20backview.jpg)
-### Microcontroller
+### Stm32f446 Microcontroller   
+
 The STM32F446RET6 microcontroller  devices are based on the high-performance ARM Cortex-M4 32-bit
 which has the operating Frequency 168 MHz (uses internal clock) and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support flash programability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.
 * STM32 provides a massive set of libraries for each of their processors. 
@@ -109,11 +132,13 @@ A JTAG interface is a special interface added to a chip.A test probe need only c
 * _TMS_ is the Test Mode Select
 * _TRST_ is the  Test Reset) optional.   
 Serial Wire Debug (SWD)provides an easy and risk free migration from JTAG as the two signals, SWDIO and SWCLK, are overlaid on the TMS and TCK pins, allowing for bi-modal devices that provide the other JTAG signals.   
-### List of Components ##
+### Component Assemly Instructions ##
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors%20Front%20view.jpg)
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors.jpg)   
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/LEDS.jpg)
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Resistors.jpg)   
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Resistors.jpg)  
+### List of Components  
+   
 
 
 
