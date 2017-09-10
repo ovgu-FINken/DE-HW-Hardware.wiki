@@ -1,20 +1,13 @@
 ## Contents:
 ***
   
-### Overview  
-### Microcontroller board Kicad Files  
-### Pin Interfaces on Microcontroller Board  
-### Stm32f446 Microcontroller  
-* I2C  
-* USART/UART  
-* SPI  
-* ADC  
-* NRST  
-* Boot  
-* JTAG and SWD  
-### Component Assemly Instructions  
-### List of Components  
-### Programming the Microcontroller Board  
+* ### Overview  
+* ### Microcontroller board Kicad Files  
+* ### STM32F446RET6 Microcontroller  
+* ### Interfaces of Microcontroller  
+* ### Component Assemly Instructions  
+* ### List of Components  
+* ### Programming the Microcontroller Board  
 * * *  
 
 ### Overview ##  
@@ -31,6 +24,7 @@ List of components along on the Microcontroller Processing Board:
 * Surface Mount Tactile Switch 
 * Pico blade(3Pin)
 * Female Right angled Header connections (1 * 3& 1 * 4).
+***
 ### Microcontroller board Kicad Files  
    
  KICAD schema    
@@ -51,6 +45,7 @@ The Current microcontroller processing board dimensions
 * Back view   
 ![Printed MPB Back view](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Back%20View.png)
 ![Pin functions 2](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20MPU%20interfaces%20backview.jpg)
+***
 ### Stm32f446 Microcontroller   
 
 The STM32F446RET6 microcontroller devices are based on the high-performance ARM Cortex-M4 32-bit
@@ -60,6 +55,7 @@ which has the operating Frequency 168 MHz (uses the internal clock) and Flash 51
 * The STM32 platform provides debugging capability.
 * Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.  
 * Supports a real-time operating system. 
+***
 ## Interfaces of Microcontoller   
 ### I2C ##   
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
@@ -150,7 +146,8 @@ The Led has four pins and the small cut at pin 3 which indicates ground pin and 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/LEDS.jpg)  
   
 
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Resistors.jpg)  
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Resistors.jpg) 
+*** 
 ### List of Components  
    
 
