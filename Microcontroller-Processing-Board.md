@@ -137,7 +137,7 @@ The following figure gives marking the orientation of microcontroller (indicated
 #### LED indication  
 The direction of SMD green, red LEDs are indicated by polarity marker the marker is at the cathode (-) end.the anode is connected to power supply of 3.3v and 5v respectively.   
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/led.jpg)  
-### WS2812 LEDs  
+#### WS2812 LEDs  
 The Led has four pins and the small cut at pin 3 which indicates ground pin and are placed at each corner of the board in the same position.  
 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Untitled.png)
