@@ -1,4 +1,16 @@
-## Power Distribution Board
+## Power Distribution Board  
+
+***
+
+### Content  
+### Overview
+### Design and Dimensions  
+### Assembly Instructions  
+  
+### Power connections  
+### List of Components  
+
+***
 
 
 
@@ -25,8 +37,11 @@
 [PDB.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.sch)   
 [PDB.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.net)   
 [PDB.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20NEW.kicad_pcb)  
+### Assembly Instrutions  
+In Power Distribution Board, we used pololu voltage regulators for 3.3V,5V respectively. In Kicad application, the Pololu Voltage regulators component foot print with 3pins (Vin,Gnd,Vout) is created by our team .The pins are placed in the other way (i.e., Vout,Gnd,Vin) for 3.3V voltage regulator and is complex to connect on the board as it affects the connection of other foot prints (i.e., Battery connecting pin). So, we placed 5V regulator at 3.3V regulator footprint and 3.3V regulator at 5V regulator foot print and the above placement works as per our requirement.  
 
-### The four important power connections are:   
+### power connections  
+   
 
 _GND_ used as the reference potential
 
@@ -42,4 +57,5 @@ _12V_ direct power supply from battery
 |Sl.No.| Part Number | Qty | Schematic Reference | Description | Use|
 |-------|-------|-------|-------|-------|-------|
 |1| [D24V10F3](https://www.pololu.com/product/2830)|1|P2|D24V10F3 is a pololu 3.3v, 1 Amp step down voltage regulator. This regulator offers typical efficiencies between 80% and 90% and has a very low dropout, so it can be used with input voltages as low as a few hundred millivolts above 3.3 V. |The compact(0.5″ × 0.7″)  D24V10F3 synchronous buck voltage regulator takes an input voltage of up to 36 V and efficiently reduces it to 3.3 V while allowing for a maximum output current of 1 A.|
-|2| [D24V10F5](https://www.pololu.com/product/2831)|1|P1|D24V10F5 is a pololu 5v, 1 Amp step down voltage regulator. This regulator offers typical efficiencies between 85% and 90% and has a very low dropout, so it can be used with input voltages as low as a few hundred millivolts above 5 V.|The compact (0.5″ × 0.7″) D24V10F5 synchronous buck voltage regulator takes an input voltage of up to 36 V and efficiently reduces it to 5 V while allowing for a maximum output current of 1 A.|
+|2| [D24V10F5](https://www.pololu.com/product/2831)|1|P1|D24V10F5 is a pololu 5v, 1 Amp step down voltage regulator. This regulator offers typical efficiencies between 85% and 90% and has a very low dropout, so it can be used with input voltages as low as a few hundred millivolts above 5 V.|The compact (0.5″ × 0.7″) D24V10F5 synchronous buck voltage regulator takes an input voltage of up to 36 V and efficiently reduces it to 5 V while allowing for a maximum output current of 1 A.
+***
