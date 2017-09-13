@@ -2,7 +2,8 @@
 
 ***
 
-### Content  
+### Content:  
+  
 ### Overview
 ### Design and Dimensions  
 ### Assembly Instructions  
