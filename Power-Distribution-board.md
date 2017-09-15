@@ -29,8 +29,7 @@
 
 ### Design and Dimensions  #
 
-![Power Distribution Board ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB.png)
-![ PDB layout ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/new%20PDB%20layout%20.jpg)  
+![Power Distribution Board ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB.png)  
 * Board Length - 50.800mm
 * Board Width - 30.400mm   
 **KICAD Files**   
@@ -40,6 +39,9 @@
 [PDB.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20NEW.kicad_pcb)  
 ### Assembly Instrutions  
 In Power Distribution Board, we used pololu voltage regulators for 3.3V,5V respectively. In Kicad application, the Pololu Voltage regulators component foot print with 3pins (Vin,Gnd,Vout) is created by our team .The pins are placed in the other way (i.e., Vout,Gnd,Vin) for 3.3V voltage regulator and is complex to connect on the board as it affects the connection of other foot prints (i.e., Battery connecting pin). So, we placed 5V regulator at 3.3V regulator footprint and 3.3V regulator at 5V regulator foot print and the above placement works as per our requirement.  
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/3.3vpololu%20%20.jpg)  
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/5v%20pololu.jpg)  
+ 
 
 ### power connections  
    
