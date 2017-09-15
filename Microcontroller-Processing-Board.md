@@ -131,7 +131,7 @@ Serial Wire Debug (SWD)provides an easy and risk-free migration from JTAG as the
 ### Component Assembly Instructions ##  
 #### STM32F446RET6 
 The following figure gives marking the orientation of microcontroller (indicated with a small circle) for pin 1 identification which is placed in our Printed Circuit Board.   
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/stm32.jpg)
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/stm32f446.png)
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors%20Front%20view.jpg)
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors.jpg)  
 #### LED indication  
