@@ -132,9 +132,10 @@ Serial Wire Debug (SWD)provides an easy and risk-free migration from JTAG as the
 ### Component Assembly Instructions ##  
 #### STM32F446RET6 
 The following figure gives marking the orientation of microcontroller (indicated with a small circle) for pin 1 identification which is placed in our Printed Circuit Board.   
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/stm32f446.png)
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors%20Front%20view.jpg)
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Capacitors.jpg)  
+
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/22.jpg)
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/33.jpg)
+  
 #### LED indication  
 The direction of SMD green, red LEDs are indicated by polarity marker the marker is at the cathode (-) end.the anode is connected to power supply of 3.3v and 5v respectively.   
  
@@ -148,7 +149,7 @@ The Led has four pins and the small cut at pin 3 which indicates ground pin and 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/LEDS.jpg)  
   
 
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Resistors.jpg) 
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/44.jpg) 
 *** 
 ### List of Components  
    
