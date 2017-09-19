@@ -99,7 +99,8 @@ Analog-to-digital converters (ADCs)there are three 12-bit analog-to-digital conv
 * Interleaved sample and hold.   
 
 The ADC can be served by the DMA controller. An analog watchdog feature allows very precise monitoring of the converted voltage of one, some or all selected channels. An interrupt is generated when the converted voltage is outside the programmed thresholds.
-![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/ADC.jpg)
+   
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/11.jpg)
 ### NRST ##
 * NRST is the reset pin.Nrst button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
 * The NRST pin input driver uses CMOS technology.
