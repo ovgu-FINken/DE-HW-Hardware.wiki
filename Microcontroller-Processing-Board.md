@@ -5,7 +5,7 @@
 * ##### Microcontroller board Kicad Files  
 * ##### STM32F446RET6 Microcontroller  
 * ##### Interfaces of Microcontroller  
-* ##### Component Assemly Instructions  
+* ##### Component Assembly Instructions  
 * ##### List of Components  
 * ##### Programming the Microcontroller Board  
 * * *  
