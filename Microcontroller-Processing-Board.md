@@ -48,7 +48,7 @@ The Current microcontroller processing board dimensions
 ### STM32F446RET6 Microcontroller   
 
 The STM32F446RET6 microcontroller devices are based on the high-performance ARM Cortex-M4 32-bit
-which has the operating Frequency 168 MHz (uses the internal clock) and Flash 512kB  & Ram 128kB.These devices have 64 terminals and support flash programmability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.
+which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB and Ram 128kB.These devices have 64 terminals and support flash programmability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.
 * STM32 provides a massive set of libraries for each of their processors. 
 * STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
 * The STM32 platform provides debugging capability.
