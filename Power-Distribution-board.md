@@ -4,12 +4,12 @@
 
 ### Content:  
   
-### Overview
-### Design and Dimensions  
-### Assembly Instructions  
+#### Overview
+#### Design and Dimensions  
+#### Assembly Instructions  
   
-### Power connections  
-### List of Components  
+#### Power connections  
+#### List of Components  
 
 ***
 
@@ -37,8 +37,8 @@
 [PDB.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.sch)   
 [PDB.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.net)   
 [PDB.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20NEW.kicad_pcb)  
-### Assembly Instrutions  
-In Power Distribution Board, we used pololu voltage regulators for 3.3V,5V respectively. In Kicad application, the Pololu Voltage regulators component foot print with 3pins (Vin,Gnd,Vout) is created by our team .The pins are placed in the other way (i.e., Vout,Gnd,Vin) for 3.3V voltage regulator and is complex to connect on the board as it affects the connection of other foot prints (i.e., Battery connecting pin). So, we placed 5V regulator at 3.3V regulator footprint and 3.3V regulator at 5V regulator foot print and the above placement works as per our requirement.   
+### Assembly Instructions  
+The Power distribution board we designed consists of 3.3V and 5V Voltage regulators. The footprint of the Pololu Voltage regulators we opted consists of Vin,Gnd,Vout. But, in the board we designed the pins are placed on the reverese direction (i.e., Vout,Gnd,Vin) for 3.3V voltage regulator.This design consideration is opted in order to avoid the complexity of connections that effects other footprints.Since both 3.3V and 5V voltage regulators has the same footprints(Except the pin placement direction)we placed 5V regulator at 3.3V regulator footprint and 3.3V regulator at 5V regulator foot print and the above placement works as per our requirement.   
 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/3.3V%20VR.jpg)  
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/5V%20VR.png)  
