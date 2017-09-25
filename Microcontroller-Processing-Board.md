@@ -112,13 +112,23 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
 BOOT pin is for boot loading purpose. It is used to flash the main memory and system memory.
  BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. 
 In order to be high via jumper BOOT0 and BOOT1 are connected to ground via 10K resistors.
-Pins BOOT0 and BOOT1 select how the STM32 starts.   
+Pins BOOT0 and BOOT1 select how the STM32 starts. In schematic diagram, different resistors are used to choose the logic of the boot pin.   
 
 | BOOT1 | BOOT0 | Boot mode |   
 |-----|------|----|
 | X 	| 0 |User Flash memory |
 | 0	| 1 |System memory (bootloader) |
 | 1 	| 1 |Embedded SRAM |
+
+| Resistors|BOOT0 | 
+|----------|------ |
+| R1 |  LOW Level|
+| R2 (3.3V) |HIGH Level|
+
+|Resistors| BOOT1|
+|--------|------ |
+|R14|LOW Level|
+|R13 (3.3V) |HIGH Level|
 
 ### JTAG & SWD ##
 A JTAG interface is a special interface added to a chip.A test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.   
