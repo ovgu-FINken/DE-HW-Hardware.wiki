@@ -4,12 +4,11 @@
 
 ### Content:  
   
-#### Overview
-#### Design and Dimensions  
-#### Assembly Instructions  
-  
-#### Power connections  
-#### List of Components  
+* #### Overview
+* #### Design and Dimensions  
+* #### Assembly Instructions   
+* #### Power connections  
+* #### List of Components  
 
 ***
 
