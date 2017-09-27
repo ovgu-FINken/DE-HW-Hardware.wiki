@@ -111,9 +111,9 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
 ### BOOT ##
 BOOT pin is for boot loading purpose. It fetches the data source to get instructions. BOOT0 and BOOT1 are connected to VDD via 10K resistor. The boot mode is ON when one of the resistors is connected. In schematic diagram, different resistors are used to choose the logic of the boot pin.   
 
-| BOOT1 | BOOT0 | Boot mode |R1||R2||R13|R14|   
-|-----|------|----|----|----|----|-----|
-| X 	| 0 |User Flash memory ||Open|Closed|Open|closed|
+| BOOT1 | BOOT0 | Boot mode | R1 | | R2 || R13 | R14 |   
+|----- | ------ |----|----|----|----|-----|
+| X 	| 0 |User Flash memory |Open|Closed|Open|closed|
 | 0	| 1 |System memory (bootloader) |Closed|Open|Closed|Open|
 | 1 	| 1 |Embedded SRAM |Closed|Open|Closed|Open|
 
