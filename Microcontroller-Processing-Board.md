@@ -109,10 +109,7 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
 * The external capacitor on NRST placed as close as possible to the device.
 * The reset network protects the device against parasitic resets.
 ### BOOT ##
-BOOT pin is for boot loading purpose. It is used to flash the main memory and system memory.
- BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. 
-In order to be high via jumper BOOT0 and BOOT1 are connected to ground via 10K resistors.
-Pins BOOT0 and BOOT1 select how the STM32 starts. In schematic diagram, different resistors are used to choose the logic of the boot pin.   
+BOOT pin is for boot loading purpose. It fetches the data source to get instructions. BOOT0 and BOOT1 are connected to VDD via 10K resistor. In schematic diagram, different resistors are used to choose the logic of the boot pin.   
 
 | BOOT1 | BOOT0 | Boot mode |   
 |-----|------|----|
@@ -120,15 +117,15 @@ Pins BOOT0 and BOOT1 select how the STM32 starts. In schematic diagram, differen
 | 0	| 1 |System memory (bootloader) |
 | 1 	| 1 |Embedded SRAM |
 
-| Resistors|BOOT0 | 
-|----------|------ |
-| R1 |  LOW Level|
-| R2 (3.3V) |HIGH Level|
+| Resistors|BOOT0 |Instructions|
+|----------|------ |----------|
+| R1 |  LOW Level|User Flash Memory|
+| R2 (3.3V) |HIGH Level|System Memory|
 
-|Resistors| BOOT1|
-|--------|------ |
-|R14|LOW Level|
-|R13 (3.3V) |HIGH Level|
+|Resistors| BOOT1|Instructions|
+|--------|------ |------------|
+|R14|LOW Level|User Flash Memory|
+|R13 (3.3V) |HIGH Level|System Memory|
 
 ### JTAG & SWD ##
 A JTAG interface is a special interface added to a chip.A test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.   
