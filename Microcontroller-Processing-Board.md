@@ -119,8 +119,8 @@ BOOT pin is for boot loading purpose. It fetches the data source to get instruct
 
 | Resistors|BOOT0 |Instructions|
 |----------|------ |----------|
-| R1 |  LOW Level|User Flash Memory|
-| R2 (3.3V) |HIGH Level|System Memory|
+| R2 |  LOW Level|User Flash Memory|
+| R1 (3.3V) |HIGH Level|System Memory|
 
 |Resistors| BOOT1|Instructions|
 |--------|------ |------------|
