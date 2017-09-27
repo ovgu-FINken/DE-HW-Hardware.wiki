@@ -109,7 +109,7 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
 * The external capacitor on NRST placed as close as possible to the device.
 * The reset network protects the device against parasitic resets.
 ### BOOT ##
-BOOT pin is for boot loading purpose. It fetches the data source to get instructions. BOOT0 and BOOT1 are connected to VDD via 10K resistor. In schematic diagram, different resistors are used to choose the logic of the boot pin.   
+BOOT pin is for boot loading purpose. It fetches the data source to get instructions. BOOT0 and BOOT1 are connected to VDD via 10K resistor. The boot mode is ON when one of the resistors is connected. In schematic diagram, different resistors are used to choose the logic of the boot pin.   
 
 | BOOT1 | BOOT0 | Boot mode |   
 |-----|------|----|
@@ -125,7 +125,7 @@ BOOT pin is for boot loading purpose. It fetches the data source to get instruct
 |Resistors| BOOT1|Instructions|
 |--------|------ |------------|
 |R14|LOW Level|User Flash Memory|
-|R13 (3.3V) |HIGH Level|System Memory|
+|R13 (3.3V) |HIGH Level|Embedded SRAM|
 
 ### JTAG & SWD ##
 A JTAG interface is a special interface added to a chip.A test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.   
