@@ -41,6 +41,8 @@ The Power distribution board we designed consists of 3.3V and 5V Voltage regulat
 ### Front view  
 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/3.3V%20VR.jpg)   
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/3.3V%20pcb.jpg)   
+   
 ### Back view  
   
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/5V%20VR.png)   
