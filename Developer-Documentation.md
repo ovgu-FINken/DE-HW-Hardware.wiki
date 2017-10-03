@@ -34,7 +34,7 @@ The board is designed in this way because it exactly fits into the layout provid
 [Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
 [Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
 [Extension Board .Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)   
-## Micro contoller   
+## Micro controller   
 **Factors for selecting microcontroller**   
 * The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor,optical flow sensor, IR distance sensor, auto pilot board.   
 * Software implementation is convenient and fast.      
