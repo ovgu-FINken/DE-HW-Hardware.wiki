@@ -56,7 +56,7 @@ which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB
 * Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.  
 * Supports a real-time operating system. 
 ***
-## Interfaces of Microcontoller   
+## Interfaces of Microcontroller   
 ### I2C ##   
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
 * Out of four I2C bus interfaces two are used that can operate in multi mate and slave modes. These support the standard fast (up to 400 kHz) modes.   
