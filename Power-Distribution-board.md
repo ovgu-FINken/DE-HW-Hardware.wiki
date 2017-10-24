@@ -53,13 +53,13 @@ The Power distribution board we designed consists of 3.3V and 5V Voltage regulat
 ### power connections  
    
 
-_GND_ used as the reference potential
+_GND_ used as the reference potential.
 
-_3V_ used for autopilot,ranging sensor,IR distance sensor and also JTAG ,BOOT configuration.
+_3V_ used for autopilot,ranging sensor, JTAG, BOOT configuration and microcontroller.
 
-_5V_ used for sonar sensor and Optical flow sensor and powers RGB Leds
+_5V_ used for sonar sensor and powers RGB Leds.
 
-_12V_ direct power supply from battery   
+_12V_ direct power supply from battery and also used for IR distance sensor.
 
 
 ## List of Components ##
