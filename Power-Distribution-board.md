@@ -59,7 +59,7 @@ _3V_ used for autopilot,ranging sensor, JTAG, BOOT configuration and microcontro
 
 _5V_ used for sonar sensor and powers RGB Leds.
 
-_12V_ direct power supply from battery and also used for IR distance sensor.
+_12V_ direct power supply from battery and also used for motors and IR distance sensor.
 
 
 ## List of Components ##
