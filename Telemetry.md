@@ -21,7 +21,7 @@ Telemetry board is a device used to operate remotely from ground station.Telemet
 [Telemetry.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.kicad_pcb)  
 ### Assembly Instructions  
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele%20sch.jpg)  
-The above figure shows the deRFmega128-22A02 placement, indicating the position and direction placement of radi0 module on the telemetry board.  
+The above figure shows the deRFmega128-22A02 placement, indicating the position and direction placement of radio module on the telemetry board.  
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetrynognd.jpg)  
 As stated in the deRFmega128-22A02 user Manual , donot place ground plane near the chip antenna and radio module.
 ### Features
