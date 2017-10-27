@@ -8,7 +8,7 @@
 ***
  
 ## Overview ##
-A telemetry board is a device used to remotely measure any quantity. It consists of a sensor, a transmission path, and a display, recording, or control device. Telemeters are the physical devices used in telemetry. Electronic devices are widely used in telemetry and can be wireless and analog or digital.
+Telemetry board is a device used to operate remotely from ground station.Telemetry records and transmits the output of the measured data from the radio module to the instrument.
 [deRFmega128-22A02](http://people.inf.ethz.ch/mkovatsc/wiki/_media/general:atmel:derfmega128_22a00.pdf) is the radio module used in the telemetry board.
 ## Design and Dimensions  ##
 ![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/newtelemetry.jpg)
