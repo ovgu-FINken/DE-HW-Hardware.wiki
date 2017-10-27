@@ -1,7 +1,8 @@
 ### Content:  
   
 * #### Overview
-* #### Design and Dimensions  
+* #### Design and Dimensions   
+* #### Assembly Instuctions 
 * #### Features 
 
 ***
@@ -18,12 +19,15 @@ A telemetry board is a device used to remotely measure any quantity. It consists
 [Telemetry.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele.sch)   
 [Telemtry.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.net)   
 [Telemetry.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.kicad_pcb)  
+### Assembly Instructions  
+![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele%20sch.jpg)  
+The above figure shows the deRFmega128-22A02 placement, indicating the position and direction placement of radi0 module on the telemetry board.  
 ### Features
 
 * Compact size: 30 x 22.7 mm 
 * Pluggable: 2 male connectors,23 pins per row, 1.27mm pitch
 * RF shielding
-* Usable signals: power supply, peripheral, programming, debugging, tracing, ADC,GPIO
+* Usable signals: power supply, peripheral, programming, debugging, tracing, ADC, GPIO
 * Application interfaces: 2xUART, 1xTWI
 * Debug/Programming interfaces: 1 x SPI, 1 x JTAG
 * Onboard a coaxial receptacle (U.FL) for connecting an external antenna 2.4GHz
