@@ -7,9 +7,7 @@ Specifications:
 * Power distribution board for power supply to the whole copter   
 * Telemetry board for communication   
 ## Design ##
-PCB design :A printed circuit board (PCB) mechanically supports and electrically connects electronic components. It is made of fiber glass or other laminate material. PCB works on  copper films, assembly, circuit that provide way to connect different electric components.
-    
-### Designing procedure ##    
+PCB design :A printed circuit board (PCB) mechanically supports and electrically connects electronic components. It is made of fiber glass or other laminate material. PCB works on  copper films, assembly, circuit that provide way to connect different electric components.  
   _Schematic Design using KIcad:_ Schematic design is the first phase of the PCB which describes the conceptual design of the project along with the components. It is mainly designed for the general overview of the components and shows the electrical interconnections between them.   
  _Assembly:_ An assembly is a manufacturing process in which parts (usually interchangeable parts) are added to the board  until the final product is produced.
 _Soldering_  is a process in which two or more items  are joined together by melting and putting a filler metal (solder) into the joint, the filler metal having a lower melting point than the adjoining metal. Soldering differs from welding in that soldering does not involve melting the work pieces.Components (e.g. capacitors, resistors or active devices) are soldered on the PCB.   
