@@ -1,4 +1,4 @@
-## [Hardware Development of Finken Robot](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki)
+## [Design and Hardware Integration of Quad Copter](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki)
 ### [User Documentation](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/User-Documentation)
 * [Microcontroller Processing Board](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Microcontroller-Processing-Board)
 * [Power Distribution board](https://github.com/ovgu-FINken/DE-HW-Hardware/wiki/Power-Distribution-board)
