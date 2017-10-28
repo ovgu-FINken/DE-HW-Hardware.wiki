@@ -1,4 +1,4 @@
-## Hardware Development of Finken Robot
+## Design and Hardware Intergration of FINken Robot
 
 
 
