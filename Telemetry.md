@@ -23,7 +23,8 @@ Telemetry board is a device used to operate remotely from ground station.Telemet
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele%20sch.jpg)  
 The above figure shows the deRFmega128-22A02 placement, indicating the position and direction placement of radio module on the telemetry board.  
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Telemetrynognd.jpg)  
-As stated in the deRFmega128-22A02 user Manual , donot place ground plane near the chip antenna and radio module.
+As stated in the deRFmega128-22A02 user Manual , ground plane should not be placed near radio module and the chip antenna.  
+
 ### Features
 
 * Compact size: 30 x 22.7 mm 
