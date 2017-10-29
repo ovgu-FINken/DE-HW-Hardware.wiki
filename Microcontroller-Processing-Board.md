@@ -48,7 +48,7 @@ The Current microcontroller processing board dimensions
 ***
 ### STM32F446RET6 Microcontroller   
 
-The STM32F446RET6 microcontroller devices are based on the high-performance ARM Cortex-M4 32-bit
+The STM32F446RET6 **[1]**  microcontroller devices are based on the high-performance ARM Cortex-M4 32-bit
 which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB and Ram 128kB.These devices have 64 terminals and support flash programmability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.
 * STM32 provides a massive set of libraries for each of their processors. 
 * STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
@@ -60,7 +60,7 @@ which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB
 ### I2C ##   
 * I2C is connected to  Sonar sensor and Optical flow sensor.   
 * Out of four I2C bus interfaces two are used that can operate in multi mate and slave modes. These support the standard fast (up to 400 kHz) modes.   
-* I2C can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
+* I2C **[2]** can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
 * Resistors of  2k ohms are connected between SCL, SDA, and 5V. 
 * I2C requires a mere two wires but those two wires can support up to 1008 slave devices.
 * _Gnd_ (ground) is the reference potential
@@ -74,7 +74,7 @@ which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB
 * UART4 is connected to Autopilot board.
 * The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
 * Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
-* USART provides the interface necessary for communication with other serial devices. 
+* USART **[3]** provides the interface necessary for communication with other serial devices. 
 * Synchronous mode requires both data and a clock. 
 * Asynchronous mode requires only data. 
 * _Gnd_ (ground) is the reference potential
@@ -82,7 +82,7 @@ which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB
 * _RX_: Receiver   
 * _TX_: Transmitter 
 ### SPI ##
-Serial Peripheral Interface Bus (SPI) is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1 and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s. 
+Serial Peripheral Interface Bus (SPI) **[4]** is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1 and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s. 
  * SPI1 is connected to Ranging Sensor.
 * Extremely simple hardware interfacing & software implementation
 * Typically lower power requirements, no need of Transceivers
@@ -95,7 +95,7 @@ Serial Peripheral Interface Bus (SPI) is a synchronous serial communication inte
 * _MOSI_ Master Output Slave Input, or Master Out Slave In (data output from master).
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Buttons.jpg)
 ### ADC ##
-Analog-to-digital converters (ADCs)there are three 12-bit analog-to-digital converters are embedded and each ADC shares up to 16 external channels, performing conversions in the single-shot or scan mode. In scan mode, automatic conversion is performed on a selected group of analog inputs. Additional logic functions embedded in the ADC interface allow:
+Analog-to-digital converters (ADCs) **[5]** there are three 12-bit analog-to-digital converters are embedded and each ADC shares up to 16 external channels, performing conversions in the single-shot or scan mode. In scan mode, automatic conversion is performed on a selected group of analog inputs. Additional logic functions embedded in the ADC interface allow:
 * Simultaneous sample and hold
 * Interleaved sample and hold.   
 
@@ -103,14 +103,14 @@ The ADC can be served by the DMA controller. An analog watchdog feature allows v
    
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/11.jpg)
 ### NRST ##
-* NRST is the reset pin.Nrst button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
+* NRST **[6]** is the reset pin.Nrst button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
 * The NRST pin input driver uses CMOS technology.
 * It is connected to a permanent pull-up resistor, RPU
 * NRST connection includes a 100nF capacitor to ground.
 * The external capacitor on NRST placed as close as possible to the device.
 * The reset network protects the device against parasitic resets.
 ### BOOT ##
-BOOT pin is for boot loading purpose. It fetches the data source to get instructions. BOOT0 and BOOT1 are connected to VDD via 10K resistor. The boot mode is ON when one of the resistors is connected. In schematic diagram, different resistors are used to choose the logic of the boot pin.   
+BOOT **[7]** pin is for boot loading purpose. It fetches the data source to get instructions. BOOT0 and BOOT1 are connected to VDD via 10K resistor. The boot mode is ON when one of the resistors is connected. In schematic diagram, different resistors are used to choose the logic of the boot pin.   
 
 | BOOT1 | BOOT0 | Boot mode | R1  | R2 | R13 | R14 |   
 |----- | ------ |----|----|----|----|-----|
@@ -121,14 +121,14 @@ BOOT pin is for boot loading purpose. It fetches the data source to get instruct
 
 
 ### JTAG & SWD ##
-A JTAG interface is a special interface added to a chip.A test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.   
+A JTAG **[8]** interface is a special interface added to a chip.A test probe need only connect to a single "JTAG port" to have access to all chips on a circuit board.   
 * _VCC_ supplies power 3.3v
 * _GND_(ground) is the reference potential
 * _TDO_ is Test Data Out
 * _TCK_ is the Test Clock
 * _TMS_ is the Test Mode Select
 * _TRST_ is the  Test Reset) optional.   
-Serial Wire Debug (SWD)provides an easy and risk-free migration from JTAG as the two signals, SWDIO and SWCLK, are overlaid on the TMS and TCK pins, allowing for bi-modal devices that provide the other JTAG signals.   
+Serial Wire Debug (SWD) **[9]** provides an easy and risk-free migration from JTAG as the two signals, SWDIO and SWCLK, are overlaid on the TMS and TCK pins, allowing for bi-modal devices that provide the other JTAG signals.   
 ### Component Assembly Instructions ##  
 #### STM32F446RET6 
 The following figure gives marking the orientation of microcontroller (indicated with a small circle) for pin 1 identification which is placed in our Printed Circuit Board.   
