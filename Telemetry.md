@@ -33,7 +33,11 @@ As stated in the deRFmega128-22A02 user Manual , donot place ground plane near t
 * Application interfaces: 2xUART, 1xTWI
 * Debug/Programming interfaces: 1 x SPI, 1 x JTAG
 * Onboard a coaxial receptacle (U.FL) for connecting an external antenna 2.4GHz
-* Onboard EEPROM for firmware update over-the-air and/or process data storing.   
+* Onboard EEPROM for firmware update over-the-air and/or process data storing.  
+Radio Modules deRFmega128
+Dresden Elektronik's radio modules have an onboard chip-antenna   
+[Online]. Available:[https://www.digikey.de/en/product-highlight/d/dresden-elektronik/radio-modules-derfmega128)   
+](https://www.digikey.de/en/product-highlight/d/dresden-elektronik/radio-modules-derfmega128)   
 
 The deRFmega128-22A02 devices are  programmable over JTAG(Joint Test Action Group) interface (TDI, TDO, TCK, TMS). If the JTAG-ICE mkII programmer will be used, no external pull-up resistors are necessary.     
 ###### JTAG ###
