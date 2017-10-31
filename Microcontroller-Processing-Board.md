@@ -12,7 +12,7 @@
 
 ### Overview ##  
 
-The Microcontroller processing board is the main unit in which micro controller along with electrical components is placed.This documentation is aimed to provide the basic understanding of the Microcontroller processing board in which the detailed description of Microcontroller and its interfaces,pins and switches explained.This documentation also provides the list of components we used on MPB and what are the advantages of using only those specified components.
+The Microcontroller processing board is the main unit in which micro controller along with electrical components is placed.This documentation is aimed to provide the basic understanding of the Microcontroller processing board. In this the detailed description of Microcontroller and its interfaces,pins and switches explained.This documentation also provides the list of components we used on MPB and its advantages.
 List of components along on the Microcontroller Processing Board:  
 * STM32F446RET6
 * Polarised capacitor(4.7u)
