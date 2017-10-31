@@ -60,9 +60,9 @@ which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB
 ***
 ## Interfaces of Microcontroller   
 ### I2C ##   
-* I2C is connected to  Sonar sensor and Optical flow sensor.   
+* I2C **[2]** is connected to  Sonar sensor and Optical flow sensor.   
 * Out of four I2C bus interfaces two are used that can operate in multi mate and slave modes. These support the standard fast (up to 400 kHz) modes.   
-* I2C **[2]** can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
+* I2C can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
 * Resistors of  2k ohms are connected between SCL, SDA, and 5V. 
 * I2C requires a mere two wires but those two wires can support up to 1008 slave devices.
 * _Gnd_ (ground) is the reference potential
