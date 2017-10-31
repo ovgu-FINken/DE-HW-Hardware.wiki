@@ -217,6 +217,5 @@ http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/
 Page-22    
 http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf     
 
-**[8]**    
-Page-39 {http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf }
+**[8]**Page-39 {http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf }
 https://en.wikipedia.org/wiki/JTAG    
