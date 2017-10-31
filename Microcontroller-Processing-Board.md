@@ -2,17 +2,17 @@
 *************************************************
   
 * ##### Overview  
-* ##### Microcontroller board Kicad Files  
+* ##### Microcontroller board Design and Kicad Files  
 * ##### STM32F446RET6 Microcontroller  
 * ##### Interfaces of Microcontroller  
 * ##### Component Assembly Instructions  
-* ##### List of Components  
+* ##### List of Components  and their description 
 * ##### Programming the Microcontroller Board  
 * * *  
 
 ### Overview ##  
 
-The Microcontroller processing board is the main unit in which micro controller along with electrical components is placed.The STM32F446RET6 Micro controller is the main functional unit combined with appropriate capacitors, resistors, and some important components.
+The Microcontroller processing board is the main unit in which micro controller along with electrical components is placed.This documentation is aimed to provide the basic understanding of the Microcontroller processing board in which the detailed description of Microcontroller and its interfaces,pins and switches explained.This documentation also provides the list of components we used on MPB and what are the advantages of using only those specified components.
 List of components along on the Microcontroller Processing Board:  
 * STM32F446RET6
 * Polarised capacitor(4.7u)
@@ -25,13 +25,16 @@ List of components along on the Microcontroller Processing Board:
 * Pico blade(3Pin)
 * Female Right angled Header connections (1 * 3& 1 * 4).
 ***
-### Microcontroller board Kicad Files  
+### Microcontroller board Design and Kicad Files  
 ##### KICAD schema    
+The entire Schematic design is carried out using the KICAD software.    
+THe below picture shows how the overall schematic of MPB looks like.   
 ![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
 The Current microcontroller processing board dimensions   
 * Board length = 60.000 mm  
 * Board width = 45.000 mm    
 **KICAD Files**  
+The following are the KICAD files which we have created.   
 [Extension Board .Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pro)   
 [Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
 [Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
