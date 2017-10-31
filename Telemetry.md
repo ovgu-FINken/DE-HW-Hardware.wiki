@@ -49,7 +49,7 @@ _RXDO_ Receive Data
 _TXDO_ Transmit Data   
 _XCKO_ Serial Clock   
 ### References  
-[1] "telemetry". The American Heritage® Science Dictionary. Houghton Mifflin Company. 30 Oct. 2017. <Dictionary.com http://www.dictionary.com/browse/telemetry>. 
+**[1]** "telemetry" http://www.dictionary.com/browse/telemetry>. 
   
-[2] [Online]. Available:[https://www.yumpu.com/en/document/view/8226944/user-manual-radio-modules-derfmega128-22a00-22a02-22c00-]
+**[2]** Available:[https://www.yumpu.com/en/document/view/8226944/user-manual-radio-modules-derfmega128-22a00-22a02-22c00-]
 
