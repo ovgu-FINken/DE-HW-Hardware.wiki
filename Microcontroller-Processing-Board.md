@@ -198,9 +198,13 @@ Interface pin names for components which are used in software programming and ha
 # References
 **[1]** STM32F446RE 
 http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf
-### [2]
-### [3]
-### [4]
+**[2]** I2C
+Page33 http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf
+https://en.wikipedia.org/wiki/I%C2%B2C
+**[3]**
+Page34 http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf
+**[4]**
+Page34 http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf
 ### [5]
 ### [6]
 ### [7]
