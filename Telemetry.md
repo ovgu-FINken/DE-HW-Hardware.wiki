@@ -51,5 +51,5 @@ _XCKO_ Serial Clock
 ### References  
 **[1]** "telemetry" http://www.dictionary.com/browse/telemetry>. 
   
-**[2]** Available:[https://www.yumpu.com/en/document/view/8226944/user-manual-radio-modules-derfmega128-22a00-22a02-22c00-]
+**[2]** https://www.yumpu.com/en/document/view/8226944/user-manual-radio-modules-derfmega128-22a00-22a02-22c00
 
