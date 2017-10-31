@@ -100,8 +100,6 @@ Serial Peripheral Interface Bus (SPI) **[4]** is a synchronous serial communicat
 Analog-to-digital converters (ADCs) **[5]** there are three 12-bit analog-to-digital converters are embedded and each ADC shares up to 16 external channels, performing conversions in the single-shot or scan mode. In scan mode, automatic conversion is performed on a selected group of analog inputs. Additional logic functions embedded in the ADC interface allow:
 * Simultaneous sample and hold
 * Interleaved sample and hold.   
-
-The ADC can be served by the DMA controller. An analog watchdog feature allows very precise monitoring of the converted voltage of one, some or all selected channels. An interrupt is generated when the converted voltage is outside the programmed thresholds.
    
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/11.jpg)
 ### NRST ##
