@@ -28,7 +28,7 @@ List of components along on the Microcontroller Processing Board:
 ### Microcontroller board Design and Kicad Files  
 ##### KICAD schema    
 The entire Schematic design is carried out using the KICAD software.    
-THe below picture shows how the overall schematic of MPB looks like.   
+The below picture shows how the overall schematic of MPB looks like.   
 ![MPU Schema ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/MPU%20Schema.jpg)
 The Current microcontroller processing board dimensions   
 * Board length = 60.000 mm  
@@ -74,9 +74,9 @@ which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB
 * The STM32F446RET6 embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3, and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
 * USART1 is connected to IR Distance Sensor 
 * UART4 is connected to Autopilot board.
-* The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
+* The USART1 **[3]** is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
 * Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
-* USART **[3]** provides the interface necessary for communication with other serial devices. 
+* USART  provides the interface necessary for communication with other serial devices. 
 * Synchronous mode requires both data and a clock. 
 * Asynchronous mode requires only data. 
 * _Gnd_ (ground) is the reference potential
