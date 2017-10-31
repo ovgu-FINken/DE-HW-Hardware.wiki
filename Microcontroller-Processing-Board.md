@@ -72,9 +72,9 @@ which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/I2C1%2CUSART-SPI.jpg)
 ### USART/UART ##
 * The STM32F446RET6 embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3, and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
-* USART1 is connected to IR Distance Sensor 
+* USART1 **[3]** is connected to IR Distance Sensor 
 * UART4 is connected to Autopilot board.
-* The USART1 **[3]** is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
+* The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
 * Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
 * USART  provides the interface necessary for communication with other serial devices. 
 * Synchronous mode requires both data and a clock. 
