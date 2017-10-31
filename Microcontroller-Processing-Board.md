@@ -193,3 +193,17 @@ Interface pin names for components which are used in software programming and ha
 |Sonar sensor|I2C1_SDA|I2C1_SDA|
 |WS2812 LED's|Analogin|RGB_OUT|
 |IR sensor|Analogin|ADC1_IN0|
+
+***
+# References
+**[1]** STM32F446RE 
+http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf
+### [2]
+### [3]
+### [4]
+### [5]
+### [6]
+### [7]
+### [8]
+### [9]
+### [10]
