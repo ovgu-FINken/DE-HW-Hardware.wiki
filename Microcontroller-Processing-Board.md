@@ -191,8 +191,8 @@ Interface pin names for components which are used in software programming and ha
 |----------|----------|-----------|
 |Sonar sensor|I2C1_SCL|I2C1_SCL|
 |Sonar sensor|I2C1_SDA|I2C1_SDA|
-|WS2812 LED's|Analogin|RGB_OUT|
-|IR sensor|Analogin|ADC1_IN0|
+|WS2812 LED's|pc_5|RGB_OUT|
+|IR sensor|A0|ADC1_IN0|
 
 ***
 # References
