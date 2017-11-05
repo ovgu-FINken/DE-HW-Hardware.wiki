@@ -72,11 +72,11 @@ This microcontroller which we used has the operating Frequency 168 MHz (uses the
 * _SDA_ is the data line, which is the line carrying the data exchanged between the two units.
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/I2C1%2CUSART-SPI.jpg)
 ### USART/UART ##
-* The STM32F446RET6 embed four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3, and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
+* The STM32F446RET6 has four universal synchronous/asynchronous receiver transmitters (USART1, USART2, USART3, and USART6) and two universal asynchronous receiver transmitters (UART4, and UART5).   
 * USART1 **[3]** is connected to IR Distance Sensor 
 * UART4 is connected to Autopilot board.
-* The USART1 is able to communicate at speeds from 5.62 Mbit/s to 11.25 Mbit/s.
-* Then UART4 is able to communicate at speeds from 2.81 Mbit/s to 5.62 Mbit/s.
+* The USART1 communicates with speeds from 5.62 Mbit/s to 11.25 Mbit/s.
+* Then UART4 communicates with speeds from 2.81 Mbit/s to 5.62 Mbit/s.
 * USART  provides the interface necessary for communication with other serial devices. 
 * Synchronous mode requires both data and a clock. 
 * Asynchronous mode requires only data. 
@@ -85,7 +85,7 @@ This microcontroller which we used has the operating Frequency 168 MHz (uses the
 * _RX_: Receiver   
 * _TX_: Transmitter 
 ### SPI ##
-Serial Peripheral Interface Bus (SPI) **[4]** is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master modes in full-duplex and simplex communication modes. SPI1 and SPI4 can communicate at up to 45 Mbits/s, SPI2 and SPI3 can communicate at up to 22.5 Mbit/s. 
+Serial Peripheral Interface Bus (SPI) **[4]** is a synchronous serial communication interface specification used for short distance communication.The devices feature up to four SPIs in slave and master mode. SPI1 and SPI4 can communicate at up to the speed of 45 Mbits/s, SPI2 and SPI3 can communicate at up the speed to 22.5 Mbit/s. 
  * SPI1 is connected to Ranging Sensor.
 * Extremely simple hardware interfacing & software implementation
 * Typically lower power requirements, no need of Transceivers
@@ -98,13 +98,14 @@ Serial Peripheral Interface Bus (SPI) **[4]** is a synchronous serial communicat
 * _MOSI_ Master Output Slave Input, or Master Out Slave In (data output from master).
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/Buttons.jpg)
 ### ADC ##
-Analog-to-digital converters (ADCs) **[5]** there are three 12-bit analog-to-digital converters are embedded and each ADC shares up to 16 external channels, performing conversions in the single-shot or scan mode. In scan mode, automatic conversion is performed on a selected group of analog inputs. Additional logic functions embedded in the ADC interface allow:
+Analog-to-digital converters (ADCs) **[5]** performs conversation in the single-shot or scan mode.There are three ADC converters which share up to 16 external channels. Each ADC consists of a 12Bit analog to digital converters.
+In scan mode, automatic conversion is performed on a selected group of analog inputs. Additional logic functions embedded in the ADC interface allow:
 * Simultaneous sample and hold
 * Interleaved sample and hold.   
    
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/11.jpg)
 ### NRST ##
-* NRST **[6]** is the reset pin.NRST button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
+* NRST **[6]** is the reset pin.NRST button is pushed to Reset at the end.A capacitor is connected along the RST line to ground in order to ensure the unwanted resets and stability.
 * The NRST pin input driver uses CMOS technology.
 * It is connected to a permanent pull-up resistor, RPU
 * NRST connection includes a 100nF capacitor to ground.
@@ -166,7 +167,7 @@ The Led has four pins and the small cut at pin 3 which indicates ground pin and 
 | 53261-0371| 1 | P7| It is a 3 pin Picoblade.| The plug-in is fixed i.e. mechanically secured and it cannot be reversed. In order to avoid damage to the components, this Picoblade is used.| 
 | FTSH-105-01-L-DV| 1 |  P9   | JTAG is used to provide access to the programming functions.|It is a programmer’s interface.| 
 | [B3S-1000P](http://datasheet.octopart.com/B3S-1000P-Omron-datasheet-10854676.pdf)| 2 | SW1,SW2|It is a Surface Mount Tactile Switch for High Density Packaging.| These switch buttons are pressed according to the program and are used to interact with the board.| 
-| [1655](http://datasheet.octopart.com/ADA1655-Adafruit-Industries-datasheet-32028139.pdf)| 4 |D5, D6, D7, D8| WS2812B is an intelligent control LED light source that the control circuit and RGB chip are integrated in a package of 5050 components.|LED with low driving voltage, high brightness, scattering angle is large, good consistency, low power and easily programmable.| 
+| [1655](http://datasheet.octopart.com/ADA1655-Adafruit-Industries-datasheet-32028139.pdf)| 4 |D5, D6, D7, D8| WS2812B is an intelligent control LED light source that the control circuit and RGB chip are integrated in a package of 5050 components.|LED has low driving voltage and provides high brightness, utilizes  low power and easy to  program.| 
 | [598-8120-107F](http://datasheet.octopart.com/598-8120-107F-Dialight-datasheet-547183.pdf)| 2 |D1, D3|It is a surface mount Red LED. It has the maximum forward voltage of 2.6v. | Incorporates latest LED technology, specially designed for surface mounting.| 
 | [598-8170-107F](http://datasheet.octopart.com/5988170107F-Dialight-datasheet-8392194.pdf)|2|D2, D4|It is a surface mount micro Green LED . It provides maximum forward voltage of 2.4V.|Uses latest AllnGaP and InGaN technology.| 
 | [RC0603FR-0768R1L](http://datasheet.octopart.com/RC0603FR-0768R1L-Yageo-datasheet-118562.pdf)|3|R7, R8, R10| It is a 68.1 Ohms resistor and provides resistance of 3.3V for LED. Maximum working voltage is 50V.| It is used for 3.3V LEDS| 
