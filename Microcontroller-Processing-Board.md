@@ -14,7 +14,7 @@
 
 ### Overview ##  
 
-The Microcontroller processing board is the main unit in which micro controller along with electrical components is placed.This documentation is aimed to provide the basic understanding of the Microcontroller processing board. In this the detailed description of Microcontroller and its interfaces,pins and switches explained.This documentation also provides the list of components we used on MPB and its advantages.
+The Microcontroller processing board is the main unit in which microcontroller along with electrical components is placed.This documentation is aimed to provide the basic understanding of the Microcontroller processing board. In this, the detailed description of Microcontroller and its interfaces, pins and switches explained.This documentation also provides the list of components we used on MPB and its advantages.
 List of components along on the Microcontroller Processing Board:  
 * STM32F446RET6
 * Polarised capacitor(4.7u)
@@ -54,10 +54,10 @@ The following are the KICAD files which we have created.
 ### STM32F446RET6 Microcontroller   
 
 The STM32F446RET6 **[1]**  microcontroller devices are based on the high-performance ARM Cortex-M4 32-bit
-which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB and Ram 128kB.These devices have 64 terminals and support flash programmability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, auto pilot board.
+which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB and Ram 128kB.These devices have 64 terminals and support flash programmability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, autopilot board.
 * STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
 * The STM32 platform provides debugging capability.
-* Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quad copter autopilots.  
+* Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quadcopter autopilots.  
 * Supports a real-time operating system. 
 ***
 ## Interfaces of Microcontroller   
@@ -105,14 +105,14 @@ Analog-to-digital converters (ADCs) **[5]** there are three 12-bit analog-to-dig
    
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/11.jpg)
 ### NRST ##
-* NRST **[6]** is the reset pin.Nrst button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
+* NRST **[6]** is the reset pin.NRST button is pushed to Reset at the end.The only necessary part is a capacitor on the RST line connected to ground that ensures that the line is stable, to prevent unwanted resets of the chip.   
 * The NRST pin input driver uses CMOS technology.
 * It is connected to a permanent pull-up resistor, RPU
 * NRST connection includes a 100nF capacitor to ground.
 * The external capacitor on NRST placed as close as possible to the device.
 * The reset network protects the device against parasitic resets.
 ### BOOT ##
-BOOT **[7]** pin is for boot loading purpose. It fetches the data source to get instructions. BOOT0 and BOOT1 are connected to VDD via 10K resistor. The boot mode is ON when one of the resistors is connected. In schematic diagram, different resistors are used to choose the logic of the boot pin.   
+BOOT **[7]** pin is for boot loading purpose. It fetches the data source to get instructions. BOOT0 and BOOT1 are connected to VDD via 10K resistor. The boot mode is ON when one of the resistors is connected. In the schematic diagram, different resistors are used to choose the logic of the boot pin.   
 
 | BOOT1 | BOOT0 | Boot mode | R1  | R2 | R13 | R14 |   
 |----- | ------ |----|----|----|----|-----|
@@ -177,7 +177,7 @@ The Led has four pins and the small cut at pin 3 which indicates ground pin and 
 | CC0603KRX7R9BB104|12 |C1, C2, C3, C4, C5, C7, C8, C9, C10, C12, C13, C14|It is a 100nF surface mount general purpose ceramic multilayer capacitor. This capacitor tolerates voltage from 6.3v to 50v. It has a capacitance range of 100 pF to 22 µF.| It has high capacitance value.| 
 |[PPTC041LGBN-RC](http://datasheet.octopart.com/PPTC041LGBN-RC-Sullins-datasheet-41308905.pdf)| 4| P1, P2, P3, P8| It is a  1*4 female right angle conn header having 3 Amps current rating. These connectors having pin pitch 2.5 mm. Available in straight, right angle and SMT.|These connectors are used for UART and I2C.| 
 |[PPTC031LGBN-RC](http://datasheet.octopart.com/PPTC031LGBN-RC-Sullins-datasheet-11567.pdf)|4|P4, P5, P6, P7|It is a 1*3 female right angle conn header with 2.54mm spacing and having 3 Amps current rating.| These connectors are used for ADC, RGB and power.      | 
-|[MCP1700T-3002E/TT](http://ww1.microchip.com/downloads/en/DeviceDoc/20001826D.pdf)|1|Voltage Regulator |The voltage regulator is used to convert 5V to 3.3v |The voltage regulator regulates the power and supplies it to Micro controller.       |   
+|[MCP1700T-3002E/TT](http://ww1.microchip.com/downloads/en/DeviceDoc/20001826D.pdf)|1|Voltage Regulator |The voltage regulator is used to convert 5V to 3.3v |The voltage regulator regulates the power and supplies it to Microcontroller.       |   
 
 ## Programming the board   
 
