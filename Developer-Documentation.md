@@ -2,15 +2,15 @@
 Microcontroller should be able to  provide interfaces such that:   
 * Sonar sensor should be connected I2C and support frequency of 50KHz.   
 * Optical Flow sensor should be connected to I2C or UART and support frequency of >=100KHz.    
-* IR-Distance sensor should be connected to I2C or USART and  support frequency of 30MHz.   
+* IR-Distance sensor should be connected to I2C or USART and support frequency of 30MHz.   
 * Telemetry should be connected to UART or I2C or SPI and support speed of >=2Mbps.   
 * Ranging sensor should be connected to SPI.      
 
-Microcontroller should support programmer's to program in easy and efficient way. It should provide enough speed for complex software development.   
-Microcontroller should be able to provide  interface for connecting WS2812 Led's and RGB Led's (indicates the power supply and working of the board).   
-Microcontroller should be cost efficient and use low-power consumption.         
+Microcontroller should support programmer's to program in an easy and efficient way. It should provide enough speed for complex software development.   
+Microcontroller should be able to provide the interface for connecting WS2812 Led's and RGB Led's (indicates the power supply and working of the board).   
+Microcontroller should be cost-efficient and use low-power consumption.         
 The microcontroller board should be able to support extra components that are needed to be connected for efficient working.     
-The microcontroller processing board should be designed with minimum length and width (according to provided layout) so that all  components should fit  into the board in parallel without disturbing the other components working on the copter (without disturbing airflow from the motors).  
+The microcontroller processing board should be designed with minimum length and width (according to provided layout) so that all components should fit into the board in parallel without disturbing the other components working on the copter (without disturbing airflow from the motors).  
 The wiring from the board should not be complex and it should be easy to connect.   
 ## Board Design
 According to the frame layout of the copter we designed Microcontroller processing board, Power distribution board and Telemetry board.   
@@ -18,7 +18,7 @@ These boards are placed in the order such that
 Microcontroller board is placed on the top of the layout.   
 Telemetry board is placed under the microcontroller board.   
 The Power distribution board is placed at the bottom of the layout.      
-The shape of the micro controller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimize the size of the microcontroller board, we designed the telemetry board separately. 
+The shape of the microcontroller board is bigger ( measurements as mentioned above) compared to the power distribution board and telemetry. We have chosen such specified measurement board in order to fit all the components on the board. In order to avoid complexity and to minimize the size of the microcontroller board, we designed the telemetry board separately. 
 ****
 # **Microcontroller Processing Board**
 ## Dimensions    
@@ -28,17 +28,17 @@ The Current microcontroller processing board dimensions
 Distance between the holes are placed equally in square shape on microcontroller processing board   
 * Length =30.50 mm  
 * Width  =30.50 mm     
-The board is designed in this way because it exactly fits into the layout provided and doesn't effect the working of copter motors airflow .   
+The board is designed in this way because it exactly fits into the layout provided and doesn't effect the working of copter motors airflow.   
 **KICAD Files**  
-[Extension Board .Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pro)   
-[Extension Board .Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
+[Extension Board.Pro](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.pro)   
+[Extension Board.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.sch)   
 [Extension Board .net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.net)   
-[Extension Board .Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)   
-## Micro controller   
+[Extension Board.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/extensionBoard.kicad_pcb)   
+## Microcontroller   
 **Factors for selecting microcontroller**   
-* The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor,optical flow sensor, IR distance sensor, auto pilot board.   
+* The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, autopilot board.   
 * Software implementation is convenient and fast.      
-* This micro controller can flash Led's.   
+* This microcontroller can flash LEDs.   
 * Consumes low power providing high performance.     
 * It uses low-power consumption.    
 * Low cost (less than 10$).    
@@ -46,8 +46,8 @@ The board is designed in this way because it exactly fits into the layout provid
 ### Why internal Clock?
 We opted for internal clock because if we use external clock then it has the following conditions: 
 * The oscillator frequency only ranges between 4 MHz to 26 MHz.
-* Need for one Resistor , two Capacitors and a crystal to design.
-* Need more efforts to connect near to the Micro controller.
+* Need for one Resistor, two Capacitors and a crystal to design.
+* Need more efforts to connect near to the Microcontroller.
 ## Components   
 For the efficient working of microcontroller we have to connect some additional components.   
 ### Capacitors    
@@ -57,7 +57,7 @@ VCAP1 pin is connected to one 4.7 μF ceramic capacitor.
 To ensure good operation of the device we placed these capacitors as close as possible or below, the appropriate pins on the underside of the PCB. If we do not use these capacitors it may cause incorrect operation of the device.   
 _Note:- All values from Datasheet_ [STM32F446RET6](http://www.st.com/content/ccc/resource/technical/document/datasheet/65/cb/75/50/53/d6/48/24/DM00141306.pdf/files/DM00141306.pdf/jcr:content/translations/en.DM00141306.pdf) 
 ### BOOT
-We used BOOT pin  for boot loading purpose. It is used to flash the main memory and system memory. BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. In order to be high via jumper BOOT0 and BOOT1 are connected to ground via 10K resistors.
+We used BOOT pin for boot loading purpose. It is used to flash the main memory and system memory. BOOT0 and BOOT1 are connected to VDD via 10K resistor in order to never leave them floating. In order to be high via jumper BOOT0 and BOOT1 are connected to ground via 10K resistors.
 ### Debug management
 JTAG connector is used for programming and debugging Microcontroller and Telemetry boards. JTAG connection uses 3.3v. It connects the host and application on board.
 ### NRST
