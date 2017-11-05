@@ -53,8 +53,8 @@ The following are the KICAD files which we have created.
 ***
 ### STM32F446RET6 Microcontroller   
 
-The STM32F446RET6 **[1]**  microcontroller devices are based on the high-performance ARM Cortex-M4 32-bit
-which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB and Ram 128kB.These devices have 64 terminals and support flash programmability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, autopilot board.
+The STM32F446RET6 **[1]**  microcontroller devices are based on ARM Cortex-M4 processor.
+This microcontroller which we used has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB and Ram 128kB.These devices have 64 terminals and support flash programmability, can be surface mounted and uses CMOS technology. The STM32F446RET6 provides required interfaces like I2C, UART, SPI for connecting the devices like sonar sensor, optical flow sensor, IR distance sensor, autopilot board.
 * STM32 is more of a very low power optimized processor, capable of running at very low speeds at low power.
 * The STM32 platform provides debugging capability.
 * Provides a foundation for building a vast range of embedded systems from simple battery powered dongles to complex real-time systems such as Quadcopter autopilots.  
@@ -65,8 +65,7 @@ which has the operating Frequency 168 MHz (uses the internal clock), Flash 512kB
 * I2C **[2]** is connected to  Sonar sensor and Optical flow sensor.   
 * Out of four I2C bus interfaces two are used that can operate in multi mate and slave modes. These support the standard fast (up to 400 kHz) modes.   
 * I2C can support a multi-master system, allowing more than one master to communicate with all devices on the bus.
-* Resistors of  2k ohms are connected between SCL, SDA, and 5V. 
-* I2C requires a mere two wires but those two wires can support up to 1008 slave devices.
+* Resistors of  2k ohms are connected between SCL, SDA, and 5V.
 * _Gnd_ (ground) is the reference potential
 * _5V_ supplies power to the sensor.
 * _SCL_ is the clock line, synchronizing the transaction between the two units.
