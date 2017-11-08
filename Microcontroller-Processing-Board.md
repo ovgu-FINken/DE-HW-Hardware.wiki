@@ -199,8 +199,8 @@ Interface pin names for components which are used in software programming and ha
 | RGB2 LED|PA_5|PC5|
 | RGB3 LED|PA_5|PC5|
 | RGB4 LED|PA_5|PC5|
-| USART_TX|PA_2|PA9|
-| USART_RX|PA_3|PA10|
+| UART4_TX|PA_2|PC10|
+| UART4_RX|PA_3|PC11|
 
 
 
