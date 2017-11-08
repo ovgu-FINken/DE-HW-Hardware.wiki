@@ -192,6 +192,13 @@ Interface pin names for components which are used in software programming and ha
 | SPI1_SCK|PA_5|PA5|
 | SPI1_MISO|PA_6|PA6|
 | SPI1_MOSI|PA_7|PA7|
+| I2C1_SCL|PB_8|PB6|
+| I2C1_SDA|PB_9|PB7|
+| RGB1 LED|PA_5|PC5|
+| RGB2 LED|PA_5|PC5|
+| RGB3 LED|PA_5|PC5|
+| RGB4 LED|PA_5|PC5|
+
 
 
 ***
