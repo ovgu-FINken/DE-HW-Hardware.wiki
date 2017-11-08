@@ -190,6 +190,7 @@ Interface pin names for components which are used in software programming and ha
 |Interface| Software pins| Hardware pins |
 |--------|----------|-----------|
 | SPI1_SCK|PA_5|PA5|
+| SPI1_NSS|PB_6|PA4
 | SPI1_MISO|PA_6|PA6|
 | SPI1_MOSI|PA_7|PA7|
 | I2C1_SCL|PB_8|PB6|
@@ -198,6 +199,8 @@ Interface pin names for components which are used in software programming and ha
 | RGB2 LED|PA_5|PC5|
 | RGB3 LED|PA_5|PC5|
 | RGB4 LED|PA_5|PC5|
+| USART_TX|PA_2|PA9|
+| USART_RX|PA_3|PA10|
 
 
 
