@@ -18,7 +18,7 @@
 * The board then powers Microcontroller processing board, Telemetry board and Motors.
 * The board is designed with six ports.
 * The board is designed in a way such that each connecting port has all the four important connections such that any of the boards can be connected to one of the port.   
-
+***
 ### Design and Dimensions  #
 
 ![Power Distribution Board ](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB.png)  
@@ -32,7 +32,7 @@
 
 The footprints of two Pololu step-down voltage regulators (3.3v, 5v) is unavailable in Kicad footprint library. So we designed the voltage regulator footprint with 5 pins (PG, SHDN, VIN, GND, VOUT) in which only three pins (VIN, GND, VOUT) are required for our application.
 In Power distribution Board, the footprints of the voltage regulator are placed on the bottom (3.3v)and top side (5V) of the board.
-
+***
 ### Assembly Instructions  
 The footprint of the Pololu Voltage regulators that we designed are placed in the reverse direction (i.e., Vout, GND, Vin) for the 3.3V voltage regulator.This design consideration has opted in order to avoid the complexity of connections that effects other footprints.Since both 3.3V and 5V voltage regulators have the same footprints(Except the pin placement direction)we placed 5V regulator at 3.3V regulator footprint and vice-versa.
  
@@ -54,7 +54,7 @@ The footprint of the Pololu Voltage regulators that we designed are placed in th
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/5v%20on%20pcb.png)  
  
 
-### power connections  
+### Power Connections  
    
 
 _GND_ used as the reference potential.
@@ -65,7 +65,7 @@ _5V_ used for sonar sensor and powers RGB LEDs.
 
 _12V_ direct power supply from the battery and also used for motors and IR distance sensor.
 
-
+***
 ## List of Components ##
 
 |Sl.No.| Part Number | Qty | Schematic Reference | Description | Use|
