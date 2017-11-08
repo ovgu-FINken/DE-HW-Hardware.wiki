@@ -11,6 +11,7 @@
 ## Overview ##
 Telemetry[1] board is a device used to operate remotely from ground station.Telemetry records and transmits the output of the measured data from the radio module to the instrument.
 [deRFmega128-22A02](http://people.inf.ethz.ch/mkovatsc/wiki/_media/general:atmel:derfmega128_22a00.pdf) is the radio module used in the telemetry board.
+***
 ## Design and Dimensions  ##
 ![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/newtelemetry.jpg)
 * Board Length – 49.530 mm
@@ -20,6 +21,7 @@ Telemetry[1] board is a device used to operate remotely from ground station.Tele
 [Telemetry.Sch](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/tele.sch)   
 [Telemtry.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.net)   
 [Telemetry.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/telem.kicad_pcb)  
+***
 ### Assembly Instructions   
    
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/TELES.png)  
@@ -30,7 +32,7 @@ The above figure shows the deRFmega128-22A02 placement, indicating the position 
 ![](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/TELENG.png)  
   
 As stated in the deRFmega128-22A02 user Manual, ground plane should not be placed near radio module and the chip antenna [2].  
-  
+***      
 ### Technical Specifications 
 The technical specification which we use for the radio module is taken from the datasheet of [deRFmega128-22A02](http://people.inf.ethz.ch/mkovatsc/wiki/_media/general:atmel:derfmega128_22a00.pdf)
 
