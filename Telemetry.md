@@ -9,7 +9,7 @@
 ***
  
 ## Overview ##
-Telemetry board is a device used to operate remotely from ground station.Telemetry records and transmits the output of the measured data from the radio module to the instrument [1].
+Telemetry[1] board is a device used to operate remotely from ground station.Telemetry records and transmits the output of the measured data from the radio module to the instrument.
 [deRFmega128-22A02](http://people.inf.ethz.ch/mkovatsc/wiki/_media/general:atmel:derfmega128_22a00.pdf) is the radio module used in the telemetry board.
 ## Design and Dimensions  ##
 ![Telemetry board](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/newtelemetry.jpg)
@@ -33,8 +33,6 @@ As stated in the deRFmega128-22A02 user Manual, ground plane should not be place
   
 ### Technical Specifications 
 The technical specification which we use for the radio module is taken from the datasheet of [deRFmega128-22A02](http://people.inf.ethz.ch/mkovatsc/wiki/_media/general:atmel:derfmega128_22a00.pdf)
-
-  
 
 The deRFmega128-22A02 devices are  programmable over JTAG(Joint Test Action Group) interface (TDI, TDO, TCK, TMS). If the JTAG-ICE mkII programmer will be used, no external pull-up resistors are necessary.     
 ###### JTAG ###
