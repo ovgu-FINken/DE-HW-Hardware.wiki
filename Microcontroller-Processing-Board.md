@@ -187,12 +187,12 @@ Link to software programming:- https://github.com/ovgu-FINken/DE-HW-Software.git
 
 Interface pin names for components which are used in software programming and hardware part are different but the functioning of it is same. In order, to avoid the confusion, the pin names are mentioned below:
 
-|Components| Software| Hardware |
-|----------|----------|-----------|
-|Sonar sensor|I2C1_SCL|I2C1_SCL|
-|Sonar sensor|I2C1_SDA|I2C1_SDA|
-|WS2812 LED's|PC_5|RGB_OUT|
-|IR sensor|A0|ADC1_IN0|
+|Interface| Software pins| Hardware pins |
+|--------|----------|-----------|
+| SPI1_SCK|PA_5|PA5|
+| SPI1_MISO|PA_6|PA6|
+| SPI1_MOSI|PA_7|PA7|
+
 
 ***
 # References
