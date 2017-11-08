@@ -30,7 +30,7 @@
 [PDB.net](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PGP.net)   
 [PDB.Kicadpcb](https://github.com/ovgu-FINken/DE-HW-Hardware/blob/master/PDB%20NEW.kicad_pcb)  
 
-The footprints of two Pololu step-down voltage regulators (3.3v, 5v)is unavailable in Kicad footprint library. So we designed the voltage regulator footprint with 5 pins (PG, SHDN, VIN, GND, VOUT) in which only three pins (VIN, GND, VOUT) are required for our application.
+The footprints of two Pololu step-down voltage regulators (3.3v, 5v) is unavailable in Kicad footprint library. So we designed the voltage regulator footprint with 5 pins (PG, SHDN, VIN, GND, VOUT) in which only three pins (VIN, GND, VOUT) are required for our application.
 In Power distribution Board, the footprints of the voltage regulator are placed on the bottom (3.3v)and top side (5V) of the board.
 
 ### Assembly Instructions  
